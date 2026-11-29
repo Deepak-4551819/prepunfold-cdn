@@ -121,8 +121,9 @@ def validate():
             latex_errors.append(f"Control char in {qid} {field_name} in {file_path}")
 
         # 2. Check for unbalanced unescaped $ counts
-        # (We DO NOT strip inline code backticks here since they don't protect $ from KaTeX in the app)
-        t = text.replace(r'\$', '').replace('$$', '')
+        # Strip inline code backticks as they protect text from KaTeX in the app now
+        t = re.sub(r'`[^`]+`', '', text)
+        t = t.replace(r'\$', '').replace('$$', '')
         if len(re.findall(r'(?<!\\)\$', t)) % 2 != 0:
             latex_errors.append(f"Unbalanced unescaped $ in {qid} {field_name} in {file_path}")
 
