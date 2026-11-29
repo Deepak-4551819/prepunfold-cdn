@@ -284,7 +284,7 @@
       "natMax": 2.0,
       "questionTextEn": "For the grammar `S -> a S b | ε`, how many symbols are in `FOLLOW(S)`?",
       "optionsEn": [],
-      "explanationEn": "`$` is in `FOLLOW(S)` because `S` is the start symbol, and `b` is in `FOLLOW(S)` from `S -> a S b`. Thus `FOLLOW(S) = {$, b}` — 2 symbols."
+      "explanationEn": "$\\$$ is in `FOLLOW(S)` because `S` is the start symbol, and `b` is in `FOLLOW(S)` from `S -> a S b`. Thus `FOLLOW(S)` = { $\\$$ , b } — 2 symbols."
     },
     {
       "questionId": "gate_cs_topic_cd_02_q11",

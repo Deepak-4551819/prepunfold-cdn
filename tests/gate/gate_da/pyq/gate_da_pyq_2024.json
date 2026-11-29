@@ -1766,7 +1766,7 @@
       "correct_indices": [],
       "natMin": 0.5,
       "natMax": 0.5,
-      "questionTextEn": "Evaluate the following limit:\n\n$$\\lim_{x \\to 0} \\frac{\\ln((x^2 + 1)\\cos x)}{x^2} = \\text{________}.$$",
+      "questionTextEn": "Evaluate the following limit:\n\n$$\\lim_{x \\to 0} \\frac{\\ln((x^2 + 1)\\cos x)}{x^2} = \\text{\\_\\_\\_\\_\\_\\_\\_\\_}.$$",
       "optionsEn": [],
       "explanationEn": "Split the logarithm as $\\ln(1 + x^2) + \\ln(\\cos x)$ and use Taylor expansions around $x = 0$:\n- $\\ln(1 + x^2) = x^2 + O(x^4)$\n- $\\cos x = 1 - \\frac{x^2}{2} + O(x^4) \\implies \\ln(\\cos x) = -\\frac{x^2}{2} + O(x^4)$\nSumming gives $\\ln((1 + x^2)\\cos x) = \\frac{x^2}{2} + O(x^4)$. Dividing by $x^2$ and taking $x \\to 0$ yields $0.5$."
     },

@@ -94,6 +94,15 @@ def validate():
                 errors.append(f"TOPIC test {tid} has part_id '{part_id}' not found in category {cid} parts[] ({valid_parts})")
 
     import re
+    import subprocess
+
+    # Run KaTeX validation via Node script
+    print("Running KaTeX validation...")
+    try:
+        subprocess.run(["node", "scripts/validate_katex.mjs"], check=True)
+    except subprocess.CalledProcessError:
+        errors.append("KaTeX validation failed. Check katex_errors.json for details.")
+
     # 3. Check all JSON files on disk for corruption and LaTeX formatting
     disk_json_files = glob.glob("tests/**/*.json", recursive=True)
     broken_files = []
@@ -111,9 +120,9 @@ def validate():
         if any(c in text for c in ['\x09', '\x08', '\x0c', '\x0d']):
             latex_errors.append(f"Control char in {qid} {field_name} in {file_path}")
 
-        # 2. Check for unbalanced unescaped $ counts (ignoring markdown inline code `...`)
-        t = re.sub(r'`[^`]+`', '', text)
-        t = t.replace(r'\$', '').replace('$$', '')
+        # 2. Check for unbalanced unescaped $ counts
+        # (We DO NOT strip inline code backticks here since they don't protect $ from KaTeX in the app)
+        t = text.replace(r'\$', '').replace('$$', '')
         if len(re.findall(r'(?<!\\)\$', t)) % 2 != 0:
             latex_errors.append(f"Unbalanced unescaped $ in {qid} {field_name} in {file_path}")
 

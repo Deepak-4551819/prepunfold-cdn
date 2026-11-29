@@ -987,7 +987,7 @@
       "correct_indices": [],
       "natMin": 0.5,
       "natMax": 0.5,
-      "questionTextEn": "$$\\lim_{t \\to +\\infty} \\sqrt{t^2 + t} - t = \\text{__________}$$\n\n(Round off to one decimal place)",
+      "questionTextEn": "$$\\lim_{t \\to +\\infty} \\sqrt{t^2 + t} - t = \\text{\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_}$$\n\n(Round off to one decimal place)",
       "optionsEn": [],
       "explanationEn": "Multiply and divide by the conjugate $\\sqrt{t^2 + t} + t$:\n$$\\lim_{t \\to +\\infty} \\frac{(t^2 + t) - t^2}{\\sqrt{t^2 + t} + t} = \\lim_{t \\to +\\infty} \\frac{t}{t\\sqrt{1 + 1/t} + t} = \\lim_{t \\to +\\infty} \\frac{1}{\\sqrt{1 + 1/t} + 1} = \\frac{1}{1 + 1} = 0.5$$"
     },
@@ -1808,7 +1808,7 @@
       "correct_indices": [],
       "natMin": 100.0,
       "natMax": 100.0,
-      "questionTextEn": "Let $D = \\{x^{(1)}, \\dots, x^{(n)}\\}$ be a dataset of $n$ observations where each $x^{(i)} \\in \\mathbb{R}^{100}$. It is given that $\\displaystyle\\sum_{i=1}^{n} x^{(i)} = 0$. The covariance matrix computed from $D$ has eigenvalues $\\lambda_i = 100^{2-i}$, $1 \\le i \\le 100$. Let $u \\in \\mathbb{R}^{100}$ be the direction of maximum variance with $u^\\top u = 1$.\n\nThe value of\n\n$$\\frac{1}{n} \\sum_{i=1}^{n} \\left(u^\\top x^{(i)}\\right)^2 = \\text{__________}$$\n\n(Answer in integer)",
+      "questionTextEn": "Let $D = \\{x^{(1)}, \\dots, x^{(n)}\\}$ be a dataset of $n$ observations where each $x^{(i)} \\in \\mathbb{R}^{100}$. It is given that $\\displaystyle\\sum_{i=1}^{n} x^{(i)} = 0$. The covariance matrix computed from $D$ has eigenvalues $\\lambda_i = 100^{2-i}$, $1 \\le i \\le 100$. Let $u \\in \\mathbb{R}^{100}$ be the direction of maximum variance with $u^\\top u = 1$.\n\nThe value of\n\n$$\\frac{1}{n} \\sum_{i=1}^{n} \\left(u^\\top x^{(i)}\\right)^2 = \\text{\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_}$$\n\n(Answer in integer)",
       "optionsEn": [],
       "explanationEn": "Since the data is zero-centered ($\\sum x^{(i)} = 0$), the sample covariance matrix is $S = \\frac{1}{n} \\sum_{i=1}^n x^{(i)}(x^{(i)})^\\top$. The projected variance along unit vector $u$ is $\\frac{1}{n} \\sum_{i=1}^n (u^\\top x^{(i)})^2 = u^\\top S u$. In PCA, the maximum variance over unit vectors $u$ equals the largest eigenvalue of $S$. For $\\lambda_i = 100^{2-i}$ ($1 \\le i \\le 100$), the maximum occurs at $i = 1$: $\\lambda_1 = 100^{2-1} = 100$."
     },
