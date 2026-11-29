@@ -49,14 +49,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A Bayesian network has directed edges $A \\\\to B$, $A \\\\to C$, $B \\\\to D$, and $C \\\\to D$. Which expression is the exact joint probability distribution $P(A, B, C, D)$?",
+      "questionTextEn": "A Bayesian network has directed edges $A \\to B$, $A \\to C$, $B \\to D$, and $C \\to D$. Which expression is the exact joint probability distribution $P(A, B, C, D)$?",
       "optionsEn": [
         "$P(A)P(B)P(C)P(D \\mid B, C)$",
         "$P(A)P(B \\mid A)P(C \\mid A, B)P(D \\mid B, C)$",
         "$P(A \\mid B, C)P(B)P(C)P(D \\mid B, C)$",
         "$P(A)P(B \\mid A)P(C \\mid A)P(D \\mid B, C)$"
       ],
-      "explanationEn": "By the Bayesian network chain rule $P(X_1, \\dots, X_n) = \\prod_i P(X_i \\mid \\\\text{Pa}(X_i))$: $\\\\text{Pa}(A)=\\emptyset$, $\\\\text{Pa}(B)=\\{A\\}$, $\\\\text{Pa}(C)=\\{A\\}$, $\\\\text{Pa}(D)=\\{B, C\\}$, yielding $P(A)P(B\\mid A)P(C\\mid A)P(D\\mid B, C)$. Hence, option (D) is correct."
+      "explanationEn": "By the Bayesian network chain rule $P(X_1, \\dots, X_n) = \\prod_i P(X_i \\mid \\text{Pa}(X_i))$: $\\text{Pa}(A)=\\emptyset$, $\\text{Pa}(B)=\\{A\\}$, $\\text{Pa}(C)=\\{A\\}$, $\\text{Pa}(D)=\\{B, C\\}$, yielding $P(A)P(B\\mid A)P(C\\mid A)P(D\\mid B, C)$. Hence, option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q02",
@@ -111,12 +111,12 @@
       "natMax": null,
       "questionTextEn": "In **Gibbs Sampling** (an MCMC approximate inference algorithm) for a Bayesian network with evidence $\\mathbf{e}$, each non-evidence variable $X_i$ is iteratively resampled from which conditional distribution?",
       "optionsEn": [
-        "$P(X_i \\mid \\\\text{MB}(X_i))$, where $\\\\text{MB}(X_i)$ is the Markov blanket of $X_i$",
-        "$P(X_i \\mid \\\\text{Pa}(X_i))$, where $\\\\text{Pa}(X_i)$ are the parents of $X_i$",
+        "$P(X_i \\mid \\text{MB}(X_i))$, where $\\text{MB}(X_i)$ is the Markov blanket of $X_i$",
+        "$P(X_i \\mid \\text{Pa}(X_i))$, where $\\text{Pa}(X_i)$ are the parents of $X_i$",
         "$P(X_i)$, the marginal prior of $X_i$",
         "$P(\\mathbf{e} \\mid X_i)$, the evidence likelihood"
       ],
-      "explanationEn": "Gibbs sampling samples $X_i$ conditioned on all other variables $\\mathbf{X}_{-i}$. By the Markov blanket property, $P(X_i \\mid \\mathbf{X}_{-i}) = P(X_i \\mid \\\\text{MB}(X_i))$. Hence, option (A) is correct."
+      "explanationEn": "Gibbs sampling samples $X_i$ conditioned on all other variables $\\mathbf{X}_{-i}$. By the Markov blanket property, $P(X_i \\mid \\mathbf{X}_{-i}) = P(X_i \\mid \\text{MB}(X_i))$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q04",
@@ -169,14 +169,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "For a two-player game tree with uniform branching factor $b$ and maximum depth $m$, what is the asymptotic number of leaf nodes examined by Minimax with $\\alpha$-$\\\\beta$ pruning under **optimal move ordering**?",
+      "questionTextEn": "For a two-player game tree with uniform branching factor $b$ and maximum depth $m$, what is the asymptotic number of leaf nodes examined by Minimax with $\\alpha$-$\\beta$ pruning under **optimal move ordering**?",
       "optionsEn": [
         "$O(b^m)$",
         "$O(b^{m-1})$",
         "$O(b^{m/2})$",
         "$O(m \\log b)$"
       ],
-      "explanationEn": "Under perfect move ordering (best moves evaluated first), $\\alpha$-$\\\\beta$ pruning cuts the effective branching factor from $b$ to $\\sqrt{b}$, reducing worst-case time complexity from $O(b^m)$ to $O(b^{m/2})$. Hence, option (C) is correct."
+      "explanationEn": "Under perfect move ordering (best moves evaluated first), $\\alpha$-$\\beta$ pruning cuts the effective branching factor from $b$ to $\\sqrt{b}$, reducing worst-case time complexity from $O(b^m)$ to $O(b^{m/2})$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q06",
@@ -203,14 +203,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider a Bayesian network with four variables and directed edges $B \\\\to A$, $B \\\\to C$, and $C \\\\to D$. Which of the following conditional independence statements is/are guaranteed by d-separation?",
+      "questionTextEn": "Consider a Bayesian network with four variables and directed edges $B \\to A$, $B \\to C$, and $C \\to D$. Which of the following conditional independence statements is/are guaranteed by d-separation?",
       "optionsEn": [
         "$A \\perp C \\mid B$",
         "$A \\perp D \\mid B$",
         "$A \\perp D$ (marginally, with no evidence)",
         "$A \\perp D \\mid C$"
       ],
-      "explanationEn": "The single trail between $A$ and $D$ is $A \\leftarrow B \\\\to C \\\\to D$, which has a fork at $B$ and a chain at $C$ (no colliders). Conditioning on $B$ blocks both $A \\leftarrow B \\\\to C$ (A true) and $A \\leftarrow B \\\\to C \\\\to D$ (B true). Conditioning on $C$ also blocks the chain $B \\\\to C \\\\to D$, separating $A$ and $D$ (D true). Without evidence, the trail is active (C false). Hence, options (A), (B), and (D) are correct."
+      "explanationEn": "The single trail between $A$ and $D$ is $A \\leftarrow B \\to C \\to D$, which has a fork at $B$ and a chain at $C$ (no colliders). Conditioning on $B$ blocks both $A \\leftarrow B \\to C$ (A true) and $A \\leftarrow B \\to C \\to D$ (B true). Conditioning on $C$ also blocks the chain $B \\to C \\to D$, separating $A$ and $D$ (D true). Without evidence, the trail is active (C false). Hence, options (A), (B), and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q07",
@@ -261,9 +261,9 @@
       "correct_indices": [],
       "natMin": 5.0,
       "natMax": 5.0,
-      "questionTextEn": "A directed weighted graph has start node $S$, goal node $G$, and edges $S \\\\to A$ (cost $2$), $S \\\\to B$ (cost $5$), $A \\\\to B$ (cost $1$), $A \\\\to G$ (cost $6$), and $B \\\\to G$ (cost $2$). The optimal path cost found by Uniform-Cost Search from $S$ to $G$ is ________ (answer in integer).",
+      "questionTextEn": "A directed weighted graph has start node $S$, goal node $G$, and edges $S \\to A$ (cost $2$), $S \\to B$ (cost $5$), $A \\to B$ (cost $1$), $A \\to G$ (cost $6$), and $B \\to G$ (cost $2$). The optimal path cost found by Uniform-Cost Search from $S$ to $G$ is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Comparing all $S$-to-$G$ paths: $S \\\\to A \\\\to G$ has cost $2 + 6 = 8$; $S \\\\to B \\\\to G$ has cost $5 + 2 = 7$; $S \\\\to A \\\\to B \\\\to G$ has cost $2 + 1 + 2 = 5$. Thus Uniform-Cost Search returns cost $5$."
+      "explanationEn": "Comparing all $S$-to-$G$ paths: $S \\to A \\to G$ has cost $2 + 6 = 8$; $S \\to B \\to G$ has cost $5 + 2 = 7$; $S \\to A \\to B \\to G$ has cost $2 + 1 + 2 = 5$. Thus Uniform-Cost Search returns cost $5$."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q09",
@@ -358,14 +358,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider a directed graph with edges $S \\\\to A\\,(1)$, $A \\\\to G\\,(2)$, $S \\\\to B\\,(10)$, and $B \\\\to G\\,(1)$, and heuristic values $h(S)=3, h(A)=5, h(B)=1, h(G)=0$. What path costs are returned by **Greedy Best-First Search** and **Uniform-Cost Search** from $S$ to $G$, respectively?",
+      "questionTextEn": "Consider a directed graph with edges $S \\to A\\,(1)$, $A \\to G\\,(2)$, $S \\to B\\,(10)$, and $B \\to G\\,(1)$, and heuristic values $h(S)=3, h(A)=5, h(B)=1, h(G)=0$. What path costs are returned by **Greedy Best-First Search** and **Uniform-Cost Search** from $S$ to $G$, respectively?",
       "optionsEn": [
         "Greedy: $3$; UCS: $3$",
         "Greedy: $3$; UCS: $11$",
         "Greedy: $11$; UCS: $11$",
         "Greedy: $11$; UCS: $3$"
       ],
-      "explanationEn": "Greedy Best-First Search orders solely by $h(n)$: from $S$, it picks $B$ ($h(B)=1 < h(A)=5$) and reaches $G$ via $S \\\\to B \\\\to G$ with cost $10 + 1 = 11$. Uniform-Cost Search orders by $g(n)$: it expands $A$ ($g=1$) and reaches $G$ via $S \\\\to A \\\\to G$ with optimal cost $1 + 2 = 3$. Hence, option (D) is correct."
+      "explanationEn": "Greedy Best-First Search orders solely by $h(n)$: from $S$, it picks $B$ ($h(B)=1 < h(A)=5$) and reaches $G$ via $S \\to B \\to G$ with cost $10 + 1 = 11$. Uniform-Cost Search orders by $g(n)$: it expands $A$ ($g=1$) and reaches $G$ via $S \\to A \\to G$ with optimal cost $1 + 2 = 3$. Hence, option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q13",
@@ -395,7 +395,7 @@
         "$0.40$",
         "$0.30$"
       ],
-      "explanationEn": "Likelihood Weighting normalizes the sum of weights for $Q=1$ by the total weight: $\\hat{P}(Q=1\\mid\\mathbf{e}) = \\\\frac{0.2 + 0.4}{0.2 + 0.3 + 0.4 + 0.1} = \\\\frac{0.6}{1.0} = 0.60$. Hence, option (A) is correct."
+      "explanationEn": "Likelihood Weighting normalizes the sum of weights for $Q=1$ by the total weight: $\\hat{P}(Q=1\\mid\\mathbf{e}) = \\frac{0.2 + 0.4}{0.2 + 0.3 + 0.4 + 0.1} = \\frac{0.6}{1.0} = 0.60$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q14",
@@ -418,7 +418,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider a star-shaped Bayesian network of $6$ binary variables where central hub $C$ has outgoing edges to $X_1, X_2, X_3, X_4,$ and $X_5$ ($C \\\\to X_i$ for $i=1,\\dots,5$). To compute the marginal $P(X_5)$ via Variable Elimination, what is the number of variables in the largest intermediate factor (before summing out) if $C$ is eliminated **first** versus if $X_1, X_2, X_3, X_4$ are eliminated **before** $C$?",
+      "questionTextEn": "Consider a star-shaped Bayesian network of $6$ binary variables where central hub $C$ has outgoing edges to $X_1, X_2, X_3, X_4,$ and $X_5$ ($C \\to X_i$ for $i=1,\\dots,5$). To compute the marginal $P(X_5)$ via Variable Elimination, what is the number of variables in the largest intermediate factor (before summing out) if $C$ is eliminated **first** versus if $X_1, X_2, X_3, X_4$ are eliminated **before** $C$?",
       "optionsEn": [
         "$C$ first: $2$ variables; $C$ last: $6$ variables",
         "$C$ first: $6$ variables; $C$ last: $2$ variables",
@@ -544,7 +544,7 @@
       "correct_indices": [],
       "natMin": 6.0,
       "natMax": 6.0,
-      "questionTextEn": "Consider a propositional Horn knowledge base over variables $\\{A, B, C, D, E, F, G, H\\}$ consisting of facts $A, B$ and definite clauses $A \\land B \\\\to C$, $C \\\\to D$, $D \\land E \\\\to F$, $C \\land B \\\\to G$, and $G \\\\to H$. In the unique minimal satisfying assignment (where a variable is True if and only if it is entailed by the KB), the number of variables assigned True is ________ (answer in integer).",
+      "questionTextEn": "Consider a propositional Horn knowledge base over variables $\\{A, B, C, D, E, F, G, H\\}$ consisting of facts $A, B$ and definite clauses $A \\land B \\to C$, $C \\to D$, $D \\land E \\to F$, $C \\land B \\to G$, and $G \\to H$. In the unique minimal satisfying assignment (where a variable is True if and only if it is entailed by the KB), the number of variables assigned True is ________ (answer in integer).",
       "optionsEn": [],
       "explanationEn": "Forward chaining from $\\{A, B\\}$ infers $C$ (from $A, B$), $D$ (from $C$), $G$ (from $C, B$), and $H$ (from $G$). Variables $E$ and $F$ are never derived. Thus the minimal model sets $\\{A, B, C, D, G, H\\}$ to True — exactly $6$ variables."
     },
@@ -565,9 +565,9 @@
       "correct_indices": [],
       "natMin": 0.85,
       "natMax": 0.87,
-      "questionTextEn": "In a binary Bayesian network $A \\\\to B \\\\to C$, both $A = 1$ and $C = 1$ are observed evidence. Given $P(B=1 \\mid A=1) = 0.4$, $P(C=1 \\mid B=1) = 0.9$, and $P(C=1 \\mid B=0) = 0.1$, the conditional probability $P(B = 1 \\mid A = 1, C = 1)$ used by Gibbs sampling to resample $B$ is ________ (rounded off to two decimal places).",
+      "questionTextEn": "In a binary Bayesian network $A \\to B \\to C$, both $A = 1$ and $C = 1$ are observed evidence. Given $P(B=1 \\mid A=1) = 0.4$, $P(C=1 \\mid B=1) = 0.9$, and $P(C=1 \\mid B=0) = 0.1$, the conditional probability $P(B = 1 \\mid A = 1, C = 1)$ used by Gibbs sampling to resample $B$ is ________ (rounded off to two decimal places).",
       "optionsEn": [],
-      "explanationEn": "By the Markov blanket of $B$ ($\\{A, C\\}$), $P(B \\mid A=1, C=1) \\propto P(B \\mid A=1)P(C=1 \\mid B)$. For $B=1$: $0.4 \\\\times 0.9 = 0.36$; for $B=0$: $0.6 \\\\times 0.1 = 0.06$. Thus $P(B=1 \\mid A=1, C=1) = \\\\frac{0.36}{0.36 + 0.06} = \\\\frac{6}{7} \\approx 0.86$."
+      "explanationEn": "By the Markov blanket of $B$ ($\\{A, C\\}$), $P(B \\mid A=1, C=1) \\propto P(B \\mid A=1)P(C=1 \\mid B)$. For $B=1$: $0.4 \\times 0.9 = 0.36$; for $B=0$: $0.6 \\times 0.1 = 0.06$. Thus $P(B=1 \\mid A=1, C=1) = \\frac{0.36}{0.36 + 0.06} = \\frac{6}{7} \\approx 0.86$."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_02_q20",
@@ -586,7 +586,7 @@
       "correct_indices": [],
       "natMin": 4.0,
       "natMax": 4.0,
-      "questionTextEn": "Consider a directed graph with edges $S \\\\to A\\,(2)$, $S \\\\to B\\,(3)$, $A \\\\to C\\,(3)$, $A \\\\to D\\,(6)$, $B \\\\to D\\,(2)$, $B \\\\to E\\,(4)$, $C \\\\to G\\,(5)$, $D \\\\to G\\,(3)$, and $E \\\\to G\\,(2)$. The consistent heuristic values are $h(S)=7, h(A)=7, h(B)=4, h(C)=4, h(D)=2, h(E)=2, h(G)=0$. Including both the start node $S$ and the goal node $G$, the total number of nodes expanded by $A^*$ search before terminating at $G$ is ________ (answer in integer).",
+      "questionTextEn": "Consider a directed graph with edges $S \\to A\\,(2)$, $S \\to B\\,(3)$, $A \\to C\\,(3)$, $A \\to D\\,(6)$, $B \\to D\\,(2)$, $B \\to E\\,(4)$, $C \\to G\\,(5)$, $D \\to G\\,(3)$, and $E \\to G\\,(2)$. The consistent heuristic values are $h(S)=7, h(A)=7, h(B)=4, h(C)=4, h(D)=2, h(E)=2, h(G)=0$. Including both the start node $S$ and the goal node $G$, the total number of nodes expanded by $A^*$ search before terminating at $G$ is ________ (answer in integer).",
       "optionsEn": [],
       "explanationEn": "Tracing $f(n)=g(n)+h(n)$: (1) Expand $S$: push $A(f=2+7=9)$, $B(f=3+4=7)$. (2) Expand $B$ ($f=7$): push $D(f=5+2=7)$, $E(f=7+2=9)$. (3) Expand $D$ ($f=7$): push $G(f=8+0=8)$. (4) Expand $G$ ($f=8 < 9$) and terminate. Expanded nodes: $S, B, D, G$ — a total of $4$ nodes."
     }

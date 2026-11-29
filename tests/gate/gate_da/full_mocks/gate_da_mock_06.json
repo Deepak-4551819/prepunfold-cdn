@@ -63,7 +63,7 @@
         "$41$",
         "$51$"
       ],
-      "explanationEn": "$17$, $29$, and $41$ are prime numbers, whereas $51 = 3 \\\\times 17$ is composite. Option (D) is correct."
+      "explanationEn": "$17$, $29$, and $41$ are prime numbers, whereas $51 = 3 \\times 17$ is composite. Option (D) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q02",
@@ -123,7 +123,7 @@
         "$32.5\\%$",
         "$35.0\\%$"
       ],
-      "explanationEn": "Total annual revenue $= 120 + 150 + 135 + 195 = 600$ crore. The share of Q4 is $\\\\frac{195}{600} \\\\times 100\\% = 32.5\\%$. Option (C) is correct."
+      "explanationEn": "Total annual revenue $= 120 + 150 + 135 + 195 = 600$ crore. The share of Q4 is $\\frac{195}{600} \\times 100\\% = 32.5\\%$. Option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q04",
@@ -183,7 +183,7 @@
         "$1/6$",
         "$5/36$"
       ],
-      "explanationEn": "There are $6 \\\\times 6 = 36$ equally likely outcomes. The outcomes summing to $9$ are $(3,6), (4,5), (5,4), (6,3)$ — a total of $4$ outcomes. Hence the probability is $\\\\frac{4}{36} = \\\\frac{1}{9}$. Option (B) is correct."
+      "explanationEn": "There are $6 \\times 6 = 36$ equally likely outcomes. The outcomes summing to $9$ are $(3,6), (4,5), (5,4), (6,3)$ — a total of $4$ outcomes. Hence the probability is $\\frac{4}{36} = \\frac{1}{9}$. Option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q06",
@@ -363,7 +363,7 @@
         "Indefinite",
         "Negative definite"
       ],
-      "explanationEn": "The symmetric matrix associated with $q$ is $A = \\\\begin{bmatrix} 3 & -2 \\\\ -2 & 5 \\end{bmatrix}$. Its leading principal minors are $\\Delta_1 = 3 > 0$ and $\\Delta_2 = \\det(A) = 15 - 4 = 11 > 0$. By Sylvester's criterion, $q$ is positive definite. Hence, option (A) is correct."
+      "explanationEn": "The symmetric matrix associated with $q$ is $A = \\begin{bmatrix} 3 & -2 \\\\ -2 & 5 \\end{bmatrix}$. Its leading principal minors are $\\Delta_1 = 3 > 0$ and $\\Delta_2 = \\det(A) = 15 - 4 = 11 > 0$. By Sylvester's criterion, $q$ is positive definite. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q12",
@@ -393,7 +393,7 @@
         "$\\dfrac{n - 1}{2}$",
         "$\\log_2 n$"
       ],
-      "explanationEn": "If the target is at 1-based position $k$, linear search makes $k$ comparisons. Averaging uniformly over $k = 1, 2, \\dots, n$ gives $\\\\frac{1}{n} \\sum_{k=1}^n k = \\\\frac{n + 1}{2}$."
+      "explanationEn": "If the target is at 1-based position $k$, linear search makes $k$ comparisons. Averaging uniformly over $k = 1, 2, \\dots, n$ gives $\\frac{1}{n} \\sum_{k=1}^n k = \\frac{n + 1}{2}$."
     },
     {
       "questionId": "gate_da_mock_06_q13",
@@ -509,11 +509,11 @@
       "questionTextEn": "If two relations $R(A, B)$ with $m$ tuples and $S(C, D)$ with $n$ tuples share **no** common attribute names, what does their natural join $R \\bowtie S$ produce?",
       "optionsEn": [
         "An empty relation",
-        "A relation identical to the Cartesian product $R \\\\times S$ with $mn$ tuples",
+        "A relation identical to the Cartesian product $R \\times S$ with $mn$ tuples",
         "A syntax error because natural join requires at least one common attribute",
         "A relation with $\\min(m, n)$ tuples"
       ],
-      "explanationEn": "When $R$ and $S$ have disjoint attribute sets, the equality condition on common attributes is vacuously true for every pair of tuples, so $R \\bowtie S = R \\\\times S$ with $mn$ tuples."
+      "explanationEn": "When $R$ and $S$ have disjoint attribute sets, the equality condition on common attributes is vacuously true for every pair of tuples, so $R \\bowtie S = R \\times S$ with $mn$ tuples."
     },
     {
       "questionId": "gate_da_mock_06_q17",
@@ -596,14 +596,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In a soft-margin SVM minimizing $\\\\frac{1}{2}\\|\\mathbf{w}\\|_2^2 + C\\sum_{i=1}^n \\xi_i$ subject to $y_i(\\mathbf{w}^T\\mathbf{x}_i + b) \\ge 1 - \\xi_i$ and $\\xi_i \\ge 0$, what is the effect of making the hyperparameter $C$ very large ($C \\\\to \\infty$) on a linearly separable dataset?",
+      "questionTextEn": "In a soft-margin SVM minimizing $\\frac{1}{2}\\|\\mathbf{w}\\|_2^2 + C\\sum_{i=1}^n \\xi_i$ subject to $y_i(\\mathbf{w}^T\\mathbf{x}_i + b) \\ge 1 - \\xi_i$ and $\\xi_i \\ge 0$, what is the effect of making the hyperparameter $C$ very large ($C \\to \\infty$) on a linearly separable dataset?",
       "optionsEn": [
         "The margin becomes wider and more margin violations are tolerated",
         "All slack variables $\\xi_i$ become strictly positive",
         "The solution approaches the hard-margin SVM with zero margin violations",
         "The weight vector $\\mathbf{w}$ shrinks to the zero vector"
       ],
-      "explanationEn": "A very large $C$ heavily penalizes any positive slack variable $\\xi_i > 0$. On linearly separable data, as $C \\\\to \\infty$, the optimizer forces all $\\xi_i = 0$, recovering the hard-margin SVM. Hence, option (C) is correct."
+      "explanationEn": "A very large $C$ heavily penalizes any positive slack variable $\\xi_i > 0$. On linearly separable data, as $C \\to \\infty$, the optimizer forces all $\\xi_i = 0$, recovering the hard-margin SVM. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q20",
@@ -626,14 +626,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X \\sim \\\\text{Poisson}(3)$ and $Y \\sim \\\\text{Poisson}(5)$ be independent random variables. What is the value of $E[(X + Y)^2]$?",
+      "questionTextEn": "Let $X \\sim \\text{Poisson}(3)$ and $Y \\sim \\text{Poisson}(5)$ be independent random variables. What is the value of $E[(X + Y)^2]$?",
       "optionsEn": [
         "$64$",
         "$68$",
         "$70$",
         "$72$"
       ],
-      "explanationEn": "Since $X$ and $Y$ are independent, $S = X + Y \\sim \\\\text{Poisson}(3 + 5) = \\\\text{Poisson}(8)$, so $E[S] = 8$ and $\\\\text{Var}(S) = 8$. Therefore, $E[S^2] = \\\\text{Var}(S) + (E[S])^2 = 8 + 64 = 72$. Option (D) is correct."
+      "explanationEn": "Since $X$ and $Y$ are independent, $S = X + Y \\sim \\text{Poisson}(3 + 5) = \\text{Poisson}(8)$, so $E[S] = 8$ and $\\text{Var}(S) = 8$. Therefore, $E[S^2] = \\text{Var}(S) + (E[S])^2 = 8 + 64 = 72$. Option (D) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q21",
@@ -656,14 +656,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "For a Binomial random variable $X \\sim \\\\text{Binomial}(n, p)$, the mean is $12$ and the variance is $9$. What is the value of $n$?",
+      "questionTextEn": "For a Binomial random variable $X \\sim \\text{Binomial}(n, p)$, the mean is $12$ and the variance is $9$. What is the value of $n$?",
       "optionsEn": [
         "$36$",
         "$40$",
         "$48$",
         "$64$"
       ],
-      "explanationEn": "Using $E[X] = np = 12$ and $\\\\text{Var}(X) = np(1 - p) = 9$, dividing gives $1 - p = \\\\frac{9}{12} = \\\\frac{3}{4} \\implies p = \\\\frac{1}{4}$. Thus $n = \\\\frac{12}{1/4} = 48$. Option (C) is correct."
+      "explanationEn": "Using $E[X] = np = 12$ and $\\text{Var}(X) = np(1 - p) = 9$, dividing gives $1 - p = \\frac{9}{12} = \\frac{3}{4} \\implies p = \\frac{1}{4}$. Thus $n = \\frac{12}{1/4} = 48$. Option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q22",
@@ -686,7 +686,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "If $N \\in \\mathbb{R}^{4 \\\\times 4}$ satisfies $N^3 = 0$, what is $\\det(I_4 + N)$?",
+      "questionTextEn": "If $N \\in \\mathbb{R}^{4 \\times 4}$ satisfies $N^3 = 0$, what is $\\det(I_4 + N)$?",
       "optionsEn": [
         "$0$",
         "$-1$",
@@ -789,7 +789,7 @@
         "$\\{(x_1, x_2, x_3)^T \\in \\mathbb{R}^3 : x_1 \\ge 0, x_2 \\ge 0, x_3 \\ge 0\\}$",
         "$\\{(t, 2t, -t)^T : t \\in \\mathbb{R}\\}$"
       ],
-      "explanationEn": "(A) is the null space of $[1, -3, 2]$, hence a subspace. (B) is not closed under addition: $(1,0,0)^T$ and $(0,1,0)^T$ are in the set, but $(1,1,0)^T$ is not. (C) is not closed under multiplication by negative scalars. (D) is $\\\\text{span}\\{(1, 2, -1)^T\\}$, hence a 1D subspace. Thus, options (A) and (D) are correct."
+      "explanationEn": "(A) is the null space of $[1, -3, 2]$, hence a subspace. (B) is not closed under addition: $(1,0,0)^T$ and $(0,1,0)^T$ are in the set, but $(1,1,0)^T$ is not. (C) is not closed under multiplication by negative scalars. (D) is $\\text{span}\\{(1, 2, -1)^T\\}$, hence a 1D subspace. Thus, options (A) and (D) are correct."
     },
     {
       "questionId": "gate_da_mock_06_q26",
@@ -942,7 +942,7 @@
       "natMax": 17.0,
       "questionTextEn": "A Naïve Bayes classifier is trained for a $3$-class classification problem with $5$ binary-valued features. The minimum number of independent probability parameters that must be estimated is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "We need $3 - 1 = 2$ independent class prior probabilities and $3 \\\\times 5 = 15$ class-conditional probabilities $P(X_j = 1 \\mid Y = c)$. Total $= 2 + 15 = 17$."
+      "explanationEn": "We need $3 - 1 = 2$ independent class prior probabilities and $3 \\times 5 = 15$ class-conditional probabilities $P(X_j = 1 \\mid Y = c)$. Total $= 2 + 15 = 17$."
     },
     {
       "questionId": "gate_da_mock_06_q31",
@@ -963,7 +963,7 @@
       "natMax": 0.0,
       "questionTextEn": "An attribute has minimum value $10$ and maximum value $60$. Using min-max normalization to map the attribute into the interval $[-1, 1]$, what is the normalized value of $x = 35$?",
       "optionsEn": [],
-      "explanationEn": "Using $x' = \\\\frac{x - \\min}{\\max - \\min}(\\\\text{new\\_max} - \\\\text{new\\_min}) + \\\\text{new\\_min} = \\\\frac{35 - 10}{60 - 10}(1 - (-1)) + (-1) = 0.5 \\\\times 2 - 1 = 0$."
+      "explanationEn": "Using $x' = \\frac{x - \\min}{\\max - \\min}(\\text{new\\_max} - \\text{new\\_min}) + \\text{new\\_min} = \\frac{35 - 10}{60 - 10}(1 - (-1)) + (-1) = 0.5 \\times 2 - 1 = 0$."
     },
     {
       "questionId": "gate_da_mock_06_q32",
@@ -984,7 +984,7 @@
       "natMax": 2.0,
       "questionTextEn": "A four-sided die is rolled $80$ times to test whether it is fair, yielding observed frequencies $24, 16, 22,$ and $18$ for the four faces. The value of the Pearson chi-squared goodness-of-fit test statistic is ________. (Answer in integer)",
       "optionsEn": [],
-      "explanationEn": "Under fairness, the expected frequency for each face is $E_i = \\\\frac{80}{4} = 20$. Thus $\\chi^2 = \\\\frac{(24-20)^2 + (16-20)^2 + (22-20)^2 + (18-20)^2}{20} = \\\\frac{16 + 16 + 4 + 4}{20} = 2$."
+      "explanationEn": "Under fairness, the expected frequency for each face is $E_i = \\frac{80}{4} = 20$. Thus $\\chi^2 = \\frac{(24-20)^2 + (16-20)^2 + (22-20)^2 + (18-20)^2}{20} = \\frac{16 + 16 + 4 + 4}{20} = 2$."
     },
     {
       "questionId": "gate_da_mock_06_q33",
@@ -1005,7 +1005,7 @@
       "natMax": 1.0,
       "questionTextEn": "The vectors $(2, -1, 3)^T$, $(1, 3, -2)^T$, and $(5, k, 4)^T$ in $\\mathbb{R}^3$ are linearly dependent. The value of $k$ is ________ (Answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Setting the determinant of $\\\\begin{bmatrix} 2 & 1 & 5 \\\\ -1 & 3 & k \\\\ 3 & -2 & 4 \\end{bmatrix}$ to zero gives $2(12 + 2k) - 1(-4 - 3k) + 5(2 - 9) = 7k - 7 = 0$, so $k = 1$."
+      "explanationEn": "Setting the determinant of $\\begin{bmatrix} 2 & 1 & 5 \\\\ -1 & 3 & k \\\\ 3 & -2 & 4 \\end{bmatrix}$ to zero gives $2(12 + 2k) - 1(-4 - 3k) + 5(2 - 9) = 7k - 7 = 0$, so $k = 1$."
     },
     {
       "questionId": "gate_da_mock_06_q34",
@@ -1070,7 +1070,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A $5 \\\\times 3$ matrix $A$ has singular values $\\sigma_1 = 6$, $\\sigma_2 = 4$, and $\\sigma_3 = 3$. If $A_1$ is the best rank-$1$ approximation to $A$ in the Frobenius norm, what is $\\|A - A_1\\|_F$?",
+      "questionTextEn": "A $5 \\times 3$ matrix $A$ has singular values $\\sigma_1 = 6$, $\\sigma_2 = 4$, and $\\sigma_3 = 3$. If $A_1$ is the best rank-$1$ approximation to $A$ in the Frobenius norm, what is $\\|A - A_1\\|_F$?",
       "optionsEn": [
         "$4$",
         "$5$",
@@ -1100,14 +1100,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Relation $R(A, B, C)$ with FD set $F = \\{AB \\\\to C,\\; C \\\\to B\\}$ is decomposed into $R_1(C, B)$ and $R_2(C, A)$. Which statement accurately characterizes this decomposition?",
+      "questionTextEn": "Relation $R(A, B, C)$ with FD set $F = \\{AB \\to C,\\; C \\to B\\}$ is decomposed into $R_1(C, B)$ and $R_2(C, A)$. Which statement accurately characterizes this decomposition?",
       "optionsEn": [
         "Lossless-join and dependency-preserving",
         "Lossless-join but **NOT** dependency-preserving",
         "Lossy-join and dependency-preserving",
         "Lossy-join and **NOT** dependency-preserving"
       ],
-      "explanationEn": "Common attribute $R_1 \\cap R_2 = \\{C\\}$. Since $C \\\\to B$, $C$ is a superkey of $R_1(C, B)$, so the decomposition is **lossless-join**. However, $R_1$ only enforces $C \\\\to B$ and $R_2$ has no non-trivial FDs, so $AB \\\\to C$ cannot be derived from $F_{R_1} \\cup F_{R_2}$ (not dependency-preserving)."
+      "explanationEn": "Common attribute $R_1 \\cap R_2 = \\{C\\}$. Since $C \\to B$, $C$ is a superkey of $R_1(C, B)$, so the decomposition is **lossless-join**. However, $R_1$ only enforces $C \\to B$ and $R_2$ has no non-trivial FDs, so $AB \\to C$ cannot be derived from $F_{R_1} \\cup F_{R_2}$ (not dependency-preserving)."
     },
     {
       "questionId": "gate_da_mock_06_q38",
@@ -1137,7 +1137,7 @@
         "$44/120$",
         "$40/120$"
       ],
-      "explanationEn": "The number of derangements of $n = 5$ items is $D_5 = 5!\\sum_{k=0}^5 \\\\frac{(-1)^k}{k!} = 120\\left(1 - 1 + \\\\frac{1}{2} - \\\\frac{1}{6} + \\\\frac{1}{24} - \\\\frac{1}{120}\\\\right) = 44$. Out of $5! = 120$ permutations, the probability is $\\\\frac{44}{120}$. Option (C) is correct."
+      "explanationEn": "The number of derangements of $n = 5$ items is $D_5 = 5!\\sum_{k=0}^5 \\frac{(-1)^k}{k!} = 120\\left(1 - 1 + \\frac{1}{2} - \\frac{1}{6} + \\frac{1}{24} - \\frac{1}{120}\\right) = 44$. Out of $5! = 120$ permutations, the probability is $\\frac{44}{120}$. Option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q39",
@@ -1167,7 +1167,7 @@
         "`S, A, B, D, C`",
         "`S, B, C, A, D`"
       ],
-      "explanationEn": "Start: `d(S)=0`. Finalize `S` $\\\\to$ `d(B)=2, d(A)=4`. Finalize `B (2)` $\\\\to$ relax `B->A`: `d(A)=min(4, 3)=3`, `d(C)=7`. Finalize `A (3)` $\\\\to$ `d(C)=min(7, 6)=6`, `d(D)=5`. Finalize `D (5)`. Finalize `C (6)`. Order: `S, B, A, D, C`."
+      "explanationEn": "Start: `d(S)=0`. Finalize `S` $\\to$ `d(B)=2, d(A)=4`. Finalize `B (2)` $\\to$ relax `B->A`: `d(A)=min(4, 3)=3`, `d(C)=7`. Finalize `A (3)` $\\to$ `d(C)=min(7, 6)=6`, `d(D)=5`. Finalize `D (5)`. Finalize `C (6)`. Order: `S, B, A, D, C`."
     },
     {
       "questionId": "gate_da_mock_06_q40",
@@ -1220,14 +1220,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "What is the value of $\\lim_{x \\\\to \\infty} x \\ln\\left(1 + \\\\frac{2}{x}\\\\right)$?",
+      "questionTextEn": "What is the value of $\\lim_{x \\to \\infty} x \\ln\\left(1 + \\frac{2}{x}\\right)$?",
       "optionsEn": [
         "$0$",
         "$1$",
         "$2$",
         "$e^2$"
       ],
-      "explanationEn": "Substitute $t = \\\\frac{1}{x} \\\\to 0^+$: $\\lim_{t \\\\to 0^+} \\\\frac{\\ln(1 + 2t)}{t} = 2 \\lim_{t \\\\to 0^+} \\\\frac{\\ln(1 + 2t)}{2t} = 2$. Hence, option (C) is correct."
+      "explanationEn": "Substitute $t = \\frac{1}{x} \\to 0^+$: $\\lim_{t \\to 0^+} \\frac{\\ln(1 + 2t)}{t} = 2 \\lim_{t \\to 0^+} \\frac{\\ln(1 + 2t)}{2t} = 2$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q42",
@@ -1250,14 +1250,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $P_2(x) = 1 + x + \\\\frac{x^2}{2}$ be the degree-$2$ Maclaurin polynomial of $f(x) = e^x$. Using Lagrange's form of the remainder on $[0, 1]$, which of the following is the tightest standard upper bound for $|e^x - P_2(x)|$ for all $x \\in [0, 1]$?",
+      "questionTextEn": "Let $P_2(x) = 1 + x + \\frac{x^2}{2}$ be the degree-$2$ Maclaurin polynomial of $f(x) = e^x$. Using Lagrange's form of the remainder on $[0, 1]$, which of the following is the tightest standard upper bound for $|e^x - P_2(x)|$ for all $x \\in [0, 1]$?",
       "optionsEn": [
-        "$\\\\frac{1}{6}$",
-        "$\\\\frac{e}{2}$",
-        "$\\\\frac{1}{2}$",
-        "$\\\\frac{e}{6}$"
+        "$\\frac{1}{6}$",
+        "$\\frac{e}{2}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{e}{6}$"
       ],
-      "explanationEn": "By Taylor's theorem, $R_2(x) = \\\\frac{f^{(3)}(\\xi)}{3!}x^3 = \\\\frac{e^\\xi}{6}x^3$ for some $\\xi \\in (0, x)$. On $[0, 1]$, $e^\\xi \\le e^1 = e$ and $x^3 \\le 1$, yielding $|R_2(x)| \\le \\\\frac{e}{6}$. Hence, option (D) is correct."
+      "explanationEn": "By Taylor's theorem, $R_2(x) = \\frac{f^{(3)}(\\xi)}{3!}x^3 = \\frac{e^\\xi}{6}x^3$ for some $\\xi \\in (0, x)$. On $[0, 1]$, $e^\\xi \\le e^1 = e$ and $x^3 \\le 1$, yielding $|R_2(x)| \\le \\frac{e}{6}$. Hence, option (D) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q43",
@@ -1280,14 +1280,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X$ and $Y$ be independent random variables with $\\\\text{Var}(X) = 9$ and $\\\\text{Var}(Y) = 16$. What is the correlation coefficient $\\\\rho(X, X + Y)$?",
+      "questionTextEn": "Let $X$ and $Y$ be independent random variables with $\\text{Var}(X) = 9$ and $\\text{Var}(Y) = 16$. What is the correlation coefficient $\\rho(X, X + Y)$?",
       "optionsEn": [
         "$0.36$",
         "$0.60$",
         "$0.75$",
         "$0.80$"
       ],
-      "explanationEn": "By independence, $\\\\text{Cov}(X, X + Y) = \\\\text{Var}(X) + \\\\text{Cov}(X, Y) = 9$ and $\\\\text{Var}(X + Y) = 9 + 16 = 25$. Therefore, $\\\\rho(X, X + Y) = \\\\frac{9}{\\sqrt{9}\\sqrt{25}} = \\\\frac{9}{15} = 0.60$. Option (B) is correct."
+      "explanationEn": "By independence, $\\text{Cov}(X, X + Y) = \\text{Var}(X) + \\text{Cov}(X, Y) = 9$ and $\\text{Var}(X + Y) = 9 + 16 = 25$. Therefore, $\\rho(X, X + Y) = \\frac{9}{\\sqrt{9}\\sqrt{25}} = \\frac{9}{15} = 0.60$. Option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_06_q44",
@@ -1310,14 +1310,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider relation $R(A, B, C, D)$ with functional dependencies $\\{A \\\\to B, B \\\\to C, A \\\\to D\\}$. What is the **highest** normal form satisfied by $R$?",
+      "questionTextEn": "Consider relation $R(A, B, C, D)$ with functional dependencies $\\{A \\to B, B \\to C, A \\to D\\}$. What is the **highest** normal form satisfied by $R$?",
       "optionsEn": [
         "1NF only",
         "2NF",
         "3NF",
         "BCNF"
       ],
-      "explanationEn": "The only candidate key is $A$ (single attribute), so no partial dependencies exist and $R$ is in 2NF. However, $B \\\\to C$ is a transitive dependency where $B$ is not a superkey and $C$ is non-prime, violating 3NF. Thus the highest normal form is 2NF."
+      "explanationEn": "The only candidate key is $A$ (single attribute), so no partial dependencies exist and $R$ is in 2NF. However, $B \\to C$ is a transitive dependency where $B$ is not a superkey and $C$ is non-prime, violating 3NF. Thus the highest normal form is 2NF."
     },
     {
       "questionId": "gate_da_mock_06_q45",
@@ -1447,7 +1447,7 @@
         "Optimized Bubble Sort performs $n - 1$ comparisons.",
         "All three algorithms perform zero swaps."
       ],
-      "explanationEn": "On a sorted array: Selection Sort still scans the full remaining suffix each pass ($\\\\frac{n(n-1)}{2} = \\Theta(n^2)$ comparisons, 0 swaps if self-swaps are skipped); Insertion Sort checks each element against its predecessor once ($n - 1$ comparisons, 0 swaps); Optimized Bubble Sort runs 1 pass of $n - 1$ comparisons with 0 swaps and terminates. All four statements are TRUE."
+      "explanationEn": "On a sorted array: Selection Sort still scans the full remaining suffix each pass ($\\frac{n(n-1)}{2} = \\Theta(n^2)$ comparisons, 0 swaps if self-swaps are skipped); Insertion Sort checks each element against its predecessor once ($n - 1$ comparisons, 0 swaps); Optimized Bubble Sort runs 1 pass of $n - 1$ comparisons with 0 swaps and terminates. All four statements are TRUE."
     },
     {
       "questionId": "gate_da_mock_06_q49",
@@ -1474,7 +1474,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $A, B \\in \\mathbb{R}^{n \\\\times n}$ be similar matrices, i.e., $B = S^{-1} A S$ for some invertible matrix $S$. Which of the following quantities **MUST** be identical for $A$ and $B$?",
+      "questionTextEn": "Let $A, B \\in \\mathbb{R}^{n \\times n}$ be similar matrices, i.e., $B = S^{-1} A S$ for some invertible matrix $S$. Which of the following quantities **MUST** be identical for $A$ and $B$?",
       "optionsEn": [
         "Characteristic polynomial",
         "Rank",
@@ -1542,14 +1542,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider the centered 2D dataset $\\{(-2, -2), (-1, -1), (1, 1), (2, 2)\\}$ with sample covariance matrix $\\mathbf{S} = \\\\frac{1}{4}\\mathbf{X}^T\\mathbf{X}$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Consider the centered 2D dataset $\\{(-2, -2), (-1, -1), (1, 1), (2, 2)\\}$ with sample covariance matrix $\\mathbf{S} = \\frac{1}{4}\\mathbf{X}^T\\mathbf{X}$. Which of the following statements is/are TRUE?",
       "optionsEn": [
         "The first principal component explains $100\\%$ of the total variance.",
         "The largest eigenvalue of $\\mathbf{S}$ is $5.0$.",
-        "The vector $\\\\frac{1}{\\sqrt{2}}[1, -1]^T$ is the first principal component direction.",
+        "The vector $\\frac{1}{\\sqrt{2}}[1, -1]^T$ is the first principal component direction.",
         "Projecting onto the first principal component incurs zero reconstruction error."
       ],
-      "explanationEn": "Compute $\\mathbf{S} = \\\\frac{1}{4}\\\\begin{bmatrix} 10 & 10 \\\\ 10 & 10 \\end{bmatrix} = \\\\begin{bmatrix} 2.5 & 2.5 \\\\ 2.5 & 2.5 \\end{bmatrix}$. Its eigenvalues are $\\lambda_1 = 5.0$ (eigenvector $\\\\frac{1}{\\sqrt{2}}[1, 1]^T$) and $\\lambda_2 = 0.0$ (eigenvector $\\\\frac{1}{\\sqrt{2}}[1, -1]^T$). Thus PC1 explains $100\\%$ of variance (A, B true) with $0$ reconstruction error (D true), while $[1, -1]^T/\\sqrt{2}$ is PC2 (C false). Hence, options (A), (B), and (D) are correct."
+      "explanationEn": "Compute $\\mathbf{S} = \\frac{1}{4}\\begin{bmatrix} 10 & 10 \\\\ 10 & 10 \\end{bmatrix} = \\begin{bmatrix} 2.5 & 2.5 \\\\ 2.5 & 2.5 \\end{bmatrix}$. Its eigenvalues are $\\lambda_1 = 5.0$ (eigenvector $\\frac{1}{\\sqrt{2}}[1, 1]^T$) and $\\lambda_2 = 0.0$ (eigenvector $\\frac{1}{\\sqrt{2}}[1, -1]^T$). Thus PC1 explains $100\\%$ of variance (A, B true) with $0$ reconstruction error (D true), while $[1, -1]^T/\\sqrt{2}$ is PC2 (C false). Hence, options (A), (B), and (D) are correct."
     },
     {
       "questionId": "gate_da_mock_06_q52",
@@ -1577,11 +1577,11 @@
       "questionTextEn": "Let $X \\sim \\mathcal{N}(2, 9)$ and $Y \\sim \\mathcal{N}(-1, 16)$ be independent random variables. Define $U = X + Y$ and $V = X - Y$. Which of the following statements is/are TRUE?",
       "optionsEn": [
         "$U \\sim \\mathcal{N}(1, 25)$",
-        "$\\\\text{Cov}(U, V) = -7$",
+        "$\\text{Cov}(U, V) = -7$",
         "$U$ and $V$ are statistically independent.",
         "$V \\sim \\mathcal{N}(3, 7)$"
       ],
-      "explanationEn": "For independent normals, $U = X + Y \\sim \\mathcal{N}(2 - 1, 9 + 16) = \\mathcal{N}(1, 25)$ (A true) and $V = X - Y \\sim \\mathcal{N}(3, 9 + 16) = \\mathcal{N}(3, 25)$ (D false). Also $\\\\text{Cov}(U, V) = \\\\text{Var}(X) - \\\\text{Var}(Y) = 9 - 16 = -7 \\neq 0$ (B true), so $U$ and $V$ are not independent (C false). Hence (A) and (B) are correct."
+      "explanationEn": "For independent normals, $U = X + Y \\sim \\mathcal{N}(2 - 1, 9 + 16) = \\mathcal{N}(1, 25)$ (A true) and $V = X - Y \\sim \\mathcal{N}(3, 9 + 16) = \\mathcal{N}(3, 25)$ (D false). Also $\\text{Cov}(U, V) = \\text{Var}(X) - \\text{Var}(Y) = 9 - 16 = -7 \\neq 0$ (B true), so $U$ and $V$ are not independent (C false). Hence (A) and (B) are correct."
     },
     {
       "questionId": "gate_da_mock_06_q53",
@@ -1608,7 +1608,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider binary classification with true label $y \\in \\{-1, +1\\}$ and real-valued margin score $m = y f(\\mathbf{x})$. Compare the hinge loss $\\ell_{\\\\text{hinge}}(m) = \\max(0, 1 - m)$, logistic loss $\\ell_{\\\\text{log}}(m) = \\ln(1 + e^{-m})$, and squared loss $\\ell_{\\\\text{sq}}(m) = (1 - m)^2$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Consider binary classification with true label $y \\in \\{-1, +1\\}$ and real-valued margin score $m = y f(\\mathbf{x})$. Compare the hinge loss $\\ell_{\\text{hinge}}(m) = \\max(0, 1 - m)$, logistic loss $\\ell_{\\text{log}}(m) = \\ln(1 + e^{-m})$, and squared loss $\\ell_{\\text{sq}}(m) = (1 - m)^2$. Which of the following statements is/are TRUE?",
       "optionsEn": [
         "All three loss functions are convex functions of $m$.",
         "Unlike logistic loss and squared loss, hinge loss is exactly $0$ for all $m \\ge 1$.",
@@ -1642,14 +1642,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider $f(x) = \\\\begin{cases} \\\\frac{\\sin x}{|x|}, & x \\neq 0 \\\\ 0, & x = 0 \\end{cases}$. Which of the following statements is/are **TRUE**?",
+      "questionTextEn": "Consider $f(x) = \\begin{cases} \\frac{\\sin x}{|x|}, & x \\neq 0 \\\\ 0, & x = 0 \\end{cases}$. Which of the following statements is/are **TRUE**?",
       "optionsEn": [
-        "$\\lim_{x \\\\to 0^+} f(x) = 1$",
-        "$\\lim_{x \\\\to 0^-} f(x) = -1$",
+        "$\\lim_{x \\to 0^+} f(x) = 1$",
+        "$\\lim_{x \\to 0^-} f(x) = -1$",
         "$f$ has a jump discontinuity at $x = 0$",
         "Redefining $f(0) = 1$ makes $f$ continuous at $x = 0$"
       ],
-      "explanationEn": "For $x > 0$, $\\\\frac{\\sin x}{x} \\\\to 1$ (A); for $x < 0$, $\\\\frac{\\sin x}{-x} \\\\to -1$ (B). Since the one-sided limits exist and are unequal, $x = 0$ is a jump discontinuity (C) that cannot be removed by changing $f(0)$ (D false). Hence, options (A), (B), and (C) are correct."
+      "explanationEn": "For $x > 0$, $\\frac{\\sin x}{x} \\to 1$ (A); for $x < 0$, $\\frac{\\sin x}{-x} \\to -1$ (B). Since the one-sided limits exist and are unequal, $x = 0$ is a jump discontinuity (C) that cannot be removed by changing $f(0)$ (D false). Hence, options (A), (B), and (C) are correct."
     },
     {
       "questionId": "gate_da_mock_06_q55",
@@ -1736,7 +1736,7 @@
       "natMax": 0.23,
       "questionTextEn": "A binary logistic regression model outputs predicted probabilities $p_1 = 0.8$ and $p_2 = 0.2$ for two test examples with true labels $y_1 = 1$ and $y_2 = 0$, respectively. The average binary cross-entropy loss (using natural logarithm) over these two examples is ________ (rounded off to two decimal places; use $\\ln(0.8) \\approx -0.2231$).",
       "optionsEn": [],
-      "explanationEn": "Average BCE $= -\\\\frac{1}{2}[1\\cdot\\ln(0.8) + 1\\cdot\\ln(1 - 0.2)] = -\\ln(0.8) \\approx 0.2231 \\approx 0.22$."
+      "explanationEn": "Average BCE $= -\\frac{1}{2}[1\\cdot\\ln(0.8) + 1\\cdot\\ln(1 - 0.2)] = -\\ln(0.8) \\approx 0.2231 \\approx 0.22$."
     },
     {
       "questionId": "gate_da_mock_06_q58",
@@ -1755,9 +1755,9 @@
       "correct_indices": [],
       "natMin": 6.0,
       "natMax": 6.0,
-      "questionTextEn": "Uniform-Cost Search (graph search) is executed from $S$ to $G$ on a directed weighted graph with edges $S \\\\to A\\,(1)$, $S \\\\to B\\,(4)$, $A \\\\to C\\,(2)$, $A \\\\to D\\,(5)$, $B \\\\to G\\,(2)$, $C \\\\to E\\,(1)$, $C \\\\to G\\,(4)$, and $E \\\\to G\\,(1)$. Including both $S$ and $G$, the total number of nodes expanded before UCS terminates at $G$ is ________ (answer in integer).",
+      "questionTextEn": "Uniform-Cost Search (graph search) is executed from $S$ to $G$ on a directed weighted graph with edges $S \\to A\\,(1)$, $S \\to B\\,(4)$, $A \\to C\\,(2)$, $A \\to D\\,(5)$, $B \\to G\\,(2)$, $C \\to E\\,(1)$, $C \\to G\\,(4)$, and $E \\to G\\,(1)$. Including both $S$ and $G$, the total number of nodes expanded before UCS terminates at $G$ is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "UCS expands nodes in non-decreasing order of shortest path cost $g(n)$: $S(0)$, $A(1)$, $C(3)$, $B(4)$ and $E(4)$ (both $< 5$), and then $G(5)$ via $S \\\\to A \\\\to C \\\\to E \\\\to G$ (since $D$ has $g=6 > 5$, $D$ is not expanded). Total expanded nodes $= 6$."
+      "explanationEn": "UCS expands nodes in non-decreasing order of shortest path cost $g(n)$: $S(0)$, $A(1)$, $C(3)$, $B(4)$ and $E(4)$ (both $< 5$), and then $G(5)$ via $S \\to A \\to C \\to E \\to G$ (since $D$ has $g=6 > 5$, $D$ is not expanded). Total expanded nodes $= 6$."
     },
     {
       "questionId": "gate_da_mock_06_q59",
@@ -1776,9 +1776,9 @@
       "correct_indices": [],
       "natMin": 2.0,
       "natMax": 2.0,
-      "questionTextEn": "A random sample of size $n = 9$ from a normal population with unknown variance yields sample mean $\\\\bar{x} = 54$ and unbiased sample standard deviation $S = 6$. To test $H_0: \\mu = 50$ against $H_1: \\mu > 50$, the value of the one-sample $t$-test statistic is ________. (Answer in integer)",
+      "questionTextEn": "A random sample of size $n = 9$ from a normal population with unknown variance yields sample mean $\\bar{x} = 54$ and unbiased sample standard deviation $S = 6$. To test $H_0: \\mu = 50$ against $H_1: \\mu > 50$, the value of the one-sample $t$-test statistic is ________. (Answer in integer)",
       "optionsEn": [],
-      "explanationEn": "The $t$-statistic is $t = \\\\frac{\\\\bar{x} - \\mu_0}{S / \\sqrt{n}} = \\\\frac{54 - 50}{6 / \\sqrt{9}} = \\\\frac{4}{2} = 2$."
+      "explanationEn": "The $t$-statistic is $t = \\frac{\\bar{x} - \\mu_0}{S / \\sqrt{n}} = \\frac{54 - 50}{6 / \\sqrt{9}} = \\frac{4}{2} = 2$."
     },
     {
       "questionId": "gate_da_mock_06_q60",
@@ -1797,9 +1797,9 @@
       "correct_indices": [],
       "natMin": 4.0,
       "natMax": 4.0,
-      "questionTextEn": "The $2$-norm condition number $\\kappa_2(A)$ of the matrix $A = \\\\begin{bmatrix} 5 & 3 \\\\ 3 & 5 \\end{bmatrix}$ is ________ (Answer in integer).",
+      "questionTextEn": "The $2$-norm condition number $\\kappa_2(A)$ of the matrix $A = \\begin{bmatrix} 5 & 3 \\\\ 3 & 5 \\end{bmatrix}$ is ________ (Answer in integer).",
       "optionsEn": [],
-      "explanationEn": "$A$ is symmetric positive definite with eigenvalues $5 + 3 = 8$ and $5 - 3 = 2$. Thus $\\sigma_{\\max} = 8$, $\\sigma_{\\min} = 2$, and $\\kappa_2(A) = \\\\frac{8}{2} = 4$."
+      "explanationEn": "$A$ is symmetric positive definite with eigenvalues $5 + 3 = 8$ and $5 - 3 = 2$. Thus $\\sigma_{\\max} = 8$, $\\sigma_{\\min} = 2$, and $\\kappa_2(A) = \\frac{8}{2} = 4$."
     },
     {
       "questionId": "gate_da_mock_06_q61",
@@ -1818,7 +1818,7 @@
       "correct_indices": [],
       "natMin": 1.0,
       "natMax": 1.0,
-      "questionTextEn": "In $\\mathbb{R}^4$, let $U = \\{(x_1, x_2, x_3, x_4)^T : x_1 + x_2 + x_3 + x_4 = 0\\}$ and $W = \\{(x_1, x_2, x_3, x_4)^T : x_1 = x_2 \\\\text{ and } x_3 = x_4\\}$. The dimension of $U \\cap W$ is ________ (Answer in integer).",
+      "questionTextEn": "In $\\mathbb{R}^4$, let $U = \\{(x_1, x_2, x_3, x_4)^T : x_1 + x_2 + x_3 + x_4 = 0\\}$ and $W = \\{(x_1, x_2, x_3, x_4)^T : x_1 = x_2 \\text{ and } x_3 = x_4\\}$. The dimension of $U \\cap W$ is ________ (Answer in integer).",
       "optionsEn": [],
       "explanationEn": "Vectors in $U \\cap W$ satisfy $x_2 = x_1$, $x_4 = x_3$, and $2x_1 + 2x_3 = 0 \\implies x_3 = -x_1$. Hence every vector in $U \\cap W$ is a scalar multiple of $(1, 1, -1, -1)^T$, so $\\dim(U \\cap W) = 1$."
     },
@@ -1860,9 +1860,9 @@
       "correct_indices": [],
       "natMin": 1.5,
       "natMax": 1.5,
-      "questionTextEn": "A centered design matrix $\\mathbf{X} \\in \\mathbb{R}^{50 \\\\times 3}$ has singular values $\\sigma_1 = 4, \\sigma_2 = 2,$ and $\\sigma_3 = 1$. For Ridge regression with $\\lambda = 4$, the effective degrees of freedom $\\\\text{df}(\\lambda) = \\\\text{tr}\\left(\\mathbf{X}(\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I})^{-1}\\mathbf{X}^T\\\\right)$ is ________ (rounded off to one decimal place).",
+      "questionTextEn": "A centered design matrix $\\mathbf{X} \\in \\mathbb{R}^{50 \\times 3}$ has singular values $\\sigma_1 = 4, \\sigma_2 = 2,$ and $\\sigma_3 = 1$. For Ridge regression with $\\lambda = 4$, the effective degrees of freedom $\\text{df}(\\lambda) = \\text{tr}\\left(\\mathbf{X}(\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I})^{-1}\\mathbf{X}^T\\right)$ is ________ (rounded off to one decimal place).",
       "optionsEn": [],
-      "explanationEn": "Using $\\\\text{df}(\\lambda) = \\sum_{j=1}^3 \\\\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}$: $\\\\frac{16}{16+4} + \\\\frac{4}{4+4} + \\\\frac{1}{1+4} = 0.8 + 0.5 + 0.2 = 1.5$."
+      "explanationEn": "Using $\\text{df}(\\lambda) = \\sum_{j=1}^3 \\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}$: $\\frac{16}{16+4} + \\frac{4}{4+4} + \\frac{1}{1+4} = 0.8 + 0.5 + 0.2 = 1.5$."
     },
     {
       "questionId": "gate_da_mock_06_q64",
@@ -1881,9 +1881,9 @@
       "correct_indices": [],
       "natMin": 8.0,
       "natMax": 8.0,
-      "questionTextEn": "In a directed weighted graph with vertices $\\{1, 2, 3, 4, 5\\}$ and edges $1\\\\to 2 (3)$, $1\\\\to 3 (8)$, $2\\\\to 3 (2)$, $2\\\\to 4 (6)$, $3\\\\to 4 (1)$, $3\\\\to 5 (7)$, $4\\\\to 5 (2)$, what is the shortest path distance from vertex $1$ to vertex $5$?",
+      "questionTextEn": "In a directed weighted graph with vertices $\\{1, 2, 3, 4, 5\\}$ and edges $1\\to 2 (3)$, $1\\to 3 (8)$, $2\\to 3 (2)$, $2\\to 4 (6)$, $3\\to 4 (1)$, $3\\to 5 (7)$, $4\\to 5 (2)$, what is the shortest path distance from vertex $1$ to vertex $5$?",
       "optionsEn": [],
-      "explanationEn": "Shortest distances from 1: $d(1)=0$, $d(2)=3$, $d(3) = \\min(8, 3+2) = 5$ (via $1\\\\to 2\\\\to 3$), $d(4) = \\min(3+6, 5+1) = 6$ (via $1\\\\to 2\\\\to 3\\\\to 4$), and $d(5) = \\min(5+7, 6+2) = 8$ (via $1\\\\to 2\\\\to 3\\\\to 4\\\\to 5$)."
+      "explanationEn": "Shortest distances from 1: $d(1)=0$, $d(2)=3$, $d(3) = \\min(8, 3+2) = 5$ (via $1\\to 2\\to 3$), $d(4) = \\min(3+6, 5+1) = 6$ (via $1\\to 2\\to 3\\to 4$), and $d(5) = \\min(5+7, 6+2) = 8$ (via $1\\to 2\\to 3\\to 4\\to 5$)."
     },
     {
       "questionId": "gate_da_mock_06_q65",
@@ -1902,9 +1902,9 @@
       "correct_indices": [],
       "natMin": 6.0,
       "natMax": 6.0,
-      "questionTextEn": "If $\\lim_{x \\\\to 0} \\\\frac{\\sin(3x) + ax + bx^3}{x^3} = 0$ for real constants $a$ and $b$, then the value of $a + 2b$ is ________ (Answer in integer).",
+      "questionTextEn": "If $\\lim_{x \\to 0} \\frac{\\sin(3x) + ax + bx^3}{x^3} = 0$ for real constants $a$ and $b$, then the value of $a + 2b$ is ________ (Answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Expanding $\\sin(3x) = 3x - \\\\frac{27x^3}{6} + O(x^5) = 3x - \\\\frac{9}{2}x^3 + O(x^5)$, the numerator is $(3 + a)x + \\left(b - \\\\frac{9}{2}\\\\right)x^3 + O(x^5)$. For the limit to be $0$, both coefficients must vanish: $a = -3$ and $b = \\\\frac{9}{2}$. Thus $a + 2b = -3 + 9 = 6$."
+      "explanationEn": "Expanding $\\sin(3x) = 3x - \\frac{27x^3}{6} + O(x^5) = 3x - \\frac{9}{2}x^3 + O(x^5)$, the numerator is $(3 + a)x + \\left(b - \\frac{9}{2}\\right)x^3 + O(x^5)$. For the limit to be $0$, both coefficients must vanish: $a = -3$ and $b = \\frac{9}{2}$. Thus $a + 2b = -3 + 9 = 6$."
     }
   ]
 }

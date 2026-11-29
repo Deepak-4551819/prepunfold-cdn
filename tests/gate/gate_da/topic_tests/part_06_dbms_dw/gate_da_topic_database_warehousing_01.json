@@ -52,7 +52,7 @@
       "questionTextEn": "A relation $R$ with FD set $F$ is decomposed into two relations $R_1$ and $R_2$. This decomposition is guaranteed to be **lossless-join** if and only if:",
       "optionsEn": [
         "$R_1 \\cap R_2 = \\emptyset$",
-        "$(R_1 \\cap R_2) \\\\to R_1 \\in F^+$ or $(R_1 \\cap R_2) \\\\to R_2 \\in F^+$",
+        "$(R_1 \\cap R_2) \\to R_1 \\in F^+$ or $(R_1 \\cap R_2) \\to R_2 \\in F^+$",
         "$R_1 \\cup R_2 \\subset R$",
         "All functional dependencies in $F$ are preserved in $R_1$"
       ],
@@ -146,7 +146,7 @@
         "`HAVING` can be used only without `GROUP BY`.",
         "`WHERE` and `HAVING` are evaluated in the exact same phase and are always interchangeable."
       ],
-      "explanationEn": "SQL evaluates `FROM` $\\\\to$ `WHERE` (row-level filtering) $\\\\to$ `GROUP BY` $\\\\to$ `HAVING` (group-level filtering, allowing aggregate functions) $\\\\to$ `SELECT` $\\\\to$ `ORDER BY`."
+      "explanationEn": "SQL evaluates `FROM` $\\to$ `WHERE` (row-level filtering) $\\to$ `GROUP BY` $\\to$ `HAVING` (group-level filtering, allowing aggregate functions) $\\to$ `SELECT` $\\to$ `ORDER BY`."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_01_q05",
@@ -176,7 +176,7 @@
         "$0.60$",
         "$0.75$"
       ],
-      "explanationEn": "Using $x' = \\\\frac{x - \\min}{\\max - \\min} = \\\\frac{60 - 20}{100 - 20} = \\\\frac{40}{80} = 0.50$."
+      "explanationEn": "Using $x' = \\frac{x - \\min}{\\max - \\min} = \\frac{60 - 20}{100 - 20} = \\frac{40}{80} = 0.50$."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_01_q06",
@@ -263,7 +263,7 @@
       "correct_indices": [],
       "natMin": 50.0,
       "natMax": 50.0,
-      "questionTextEn": "In a $B^+$ tree index, each disk block is $1024\\\\text{ bytes}$. A search key is $12\\\\text{ bytes}$, a data record pointer is $8\\\\text{ bytes}$, and a block pointer (used to link to the next leaf node) is $8\\\\text{ bytes}$. What is the maximum number of `(key, record pointer)` entries that can fit in a single **leaf node**?",
+      "questionTextEn": "In a $B^+$ tree index, each disk block is $1024\\text{ bytes}$. A search key is $12\\text{ bytes}$, a data record pointer is $8\\text{ bytes}$, and a block pointer (used to link to the next leaf node) is $8\\text{ bytes}$. What is the maximum number of `(key, record pointer)` entries that can fit in a single **leaf node**?",
       "optionsEn": [],
       "explanationEn": "A leaf node stores $n$ `(key, record pointer)` pairs plus $1$ block pointer to the next leaf: $n(12 + 8) + 8 \\le 1024 \\implies 20n \\le 1016 \\implies n \\le 50.8$. Thus, at most $50$ entries fit in a leaf node."
     },
@@ -286,7 +286,7 @@
       "natMax": 2.0,
       "questionTextEn": "A feature in a dataset has mean $\\mu = 50$ and standard deviation $\\sigma = 12$. What is the z-score normalized value of $x = 74$?",
       "optionsEn": [],
-      "explanationEn": "The z-score is $z = \\\\frac{x - \\mu}{\\sigma} = \\\\frac{74 - 50}{12} = \\\\frac{24}{12} = 2$."
+      "explanationEn": "The z-score is $z = \\frac{x - \\mu}{\\sigma} = \\frac{74 - 50}{12} = \\frac{24}{12} = 2$."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_01_q10",
@@ -305,9 +305,9 @@
       "correct_indices": [],
       "natMin": 17.0,
       "natMax": 17.0,
-      "questionTextEn": "A disk block has size $2048\\\\text{ bytes}$ and each fixed-length database record occupies $120\\\\text{ bytes}$. Using unspanned record organization, what is the blocking factor (maximum number of records per block)?",
+      "questionTextEn": "A disk block has size $2048\\text{ bytes}$ and each fixed-length database record occupies $120\\text{ bytes}$. Using unspanned record organization, what is the blocking factor (maximum number of records per block)?",
       "optionsEn": [],
-      "explanationEn": "For unspanned records, the blocking factor is $\\lfloor \\\\text{Block Size} / \\\\text{Record Size} \\rfloor = \\lfloor 2048 / 120 \\rfloor = 17$ records per block."
+      "explanationEn": "For unspanned records, the blocking factor is $\\lfloor \\text{Block Size} / \\text{Record Size} \\rfloor = \\lfloor 2048 / 120 \\rfloor = 17$ records per block."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_01_q11",
@@ -330,7 +330,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Given disk block size $= 512\\\\text{ bytes}$, search key size $= 10\\\\text{ bytes}$, child block pointer $= 6\\\\text{ bytes}$, and data record pointer $= 8\\\\text{ bytes}$, what are the maximum orders (maximum child pointers in an internal node) of a **B-tree** and a **$B^+$ tree**, respectively?",
+      "questionTextEn": "Given disk block size $= 512\\text{ bytes}$, search key size $= 10\\text{ bytes}$, child block pointer $= 6\\text{ bytes}$, and data record pointer $= 8\\text{ bytes}$, what are the maximum orders (maximum child pointers in an internal node) of a **B-tree** and a **$B^+$ tree**, respectively?",
       "optionsEn": [
         "$22$ and $32$",
         "$21$ and $31$",
@@ -550,7 +550,7 @@
       "natMax": 100.0,
       "questionTextEn": "A $B^+$ tree has internal node order $p = 5$ (at most $5$ child pointers per internal node) and each leaf node can store at most $4$ search keys. What is the maximum number of search keys that can be stored in this $B^+$ tree if its height is $2$ (i.e., root at level $0$, internal nodes at level $1$, and leaves at level $2$)?",
       "optionsEn": [],
-      "explanationEn": "At level 0, the root has at most $5$ children (level-1 internal nodes). Each of those $5$ nodes has at most $5$ leaf children, giving at most $5 \\\\times 5 = 25$ leaves at level 2. With at most $4$ keys per leaf, the tree holds at most $25 \\\\times 4 = 100$ keys."
+      "explanationEn": "At level 0, the root has at most $5$ children (level-1 internal nodes). Each of those $5$ nodes has at most $5$ leaf children, giving at most $5 \\times 5 = 25$ leaves at level 2. With at most $4$ keys per leaf, the tree holds at most $25 \\times 4 = 100$ keys."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_01_q19",
@@ -590,7 +590,7 @@
       "correct_indices": [],
       "natMin": 103.0,
       "natMax": 103.0,
-      "questionTextEn": "In a $B^+$ tree index, disk block size is $2048\\\\text{ bytes}$, search key size is $14\\\\text{ bytes}$, child block pointer size is $6\\\\text{ bytes}$, and data record pointer size is $10\\\\text{ bytes}$. What is the maximum number of child block pointers (order $p$) in a **non-leaf** node?",
+      "questionTextEn": "In a $B^+$ tree index, disk block size is $2048\\text{ bytes}$, search key size is $14\\text{ bytes}$, child block pointer size is $6\\text{ bytes}$, and data record pointer size is $10\\text{ bytes}$. What is the maximum number of child block pointers (order $p$) in a **non-leaf** node?",
       "optionsEn": [],
       "explanationEn": "A non-leaf node of a $B^+$ tree contains only $p$ child pointers and $p - 1$ search keys (no record pointers): $6p + 14(p - 1) \\le 2048 \\implies 20p \\le 2062 \\implies p \\le 103.1$. Thus $p = 103$."
     }

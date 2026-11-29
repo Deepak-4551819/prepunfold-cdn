@@ -56,7 +56,7 @@
         "$d - 1$",
         "$\\min(d, C)$"
       ],
-      "explanationEn": "The between-class scatter matrix $S_B = \\sum_{c=1}^C n_c (\\\\boldsymbol{\\mu}_c - \\\\boldsymbol{\\mu})(\\\\boldsymbol{\\mu}_c - \\\\boldsymbol{\\mu})^T$ is a sum of $C$ rank-1 matrices subject to the linear constraint $\\sum_{c=1}^C n_c(\\\\boldsymbol{\\mu}_c - \\\\boldsymbol{\\mu}) = \\mathbf{0}$, so $\\\\text{rank}(S_B) \\le C - 1$. Hence at most $C - 1$ discriminant directions exist. Hence, option (B) is correct."
+      "explanationEn": "The between-class scatter matrix $S_B = \\sum_{c=1}^C n_c (\\boldsymbol{\\mu}_c - \\boldsymbol{\\mu})(\\boldsymbol{\\mu}_c - \\boldsymbol{\\mu})^T$ is a sum of $C$ rank-1 matrices subject to the linear constraint $\\sum_{c=1}^C n_c(\\boldsymbol{\\mu}_c - \\boldsymbol{\\mu}) = \\mathbf{0}$, so $\\text{rank}(S_B) \\le C - 1$. Hence at most $C - 1$ discriminant directions exist. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q02",
@@ -109,7 +109,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In binary logistic regression where $P(y=1 \\mid \\mathbf{x}) = \\sigma(\\mathbf{w}^T\\mathbf{x} + b)$ with $\\sigma(z) = \\\\frac{1}{1+e^{-z}}$, the decision boundary corresponding to $P(y=1 \\mid \\mathbf{x}) = 0.5$ is given by which condition on the log-odds $\\ln\\\\frac{P(y=1\\mid \\mathbf{x})}{P(y=0\\mid \\mathbf{x})}$?",
+      "questionTextEn": "In binary logistic regression where $P(y=1 \\mid \\mathbf{x}) = \\sigma(\\mathbf{w}^T\\mathbf{x} + b)$ with $\\sigma(z) = \\frac{1}{1+e^{-z}}$, the decision boundary corresponding to $P(y=1 \\mid \\mathbf{x}) = 0.5$ is given by which condition on the log-odds $\\ln\\frac{P(y=1\\mid \\mathbf{x})}{P(y=0\\mid \\mathbf{x})}$?",
       "optionsEn": [
         "Log-odds equals $0.5$",
         "Log-odds equals $1$",
@@ -303,9 +303,9 @@
       "correct_indices": [],
       "natMin": 1.3,
       "natMax": 1.3,
-      "questionTextEn": "Consider minimizing the $L_2$-regularized squared loss $J(w) = \\\\frac{1}{2}(wx - y)^2 + \\\\frac{\\lambda}{2}w^2$ using gradient descent with learning rate $\\eta = 0.1$ and $\\lambda = 0.5$. Starting at $w = 2.0$, after one update on the training point $(x, y) = (3, 4)$, the updated weight $w_{\\\\text{new}}$ is ________ (rounded off to one decimal place).",
+      "questionTextEn": "Consider minimizing the $L_2$-regularized squared loss $J(w) = \\frac{1}{2}(wx - y)^2 + \\frac{\\lambda}{2}w^2$ using gradient descent with learning rate $\\eta = 0.1$ and $\\lambda = 0.5$. Starting at $w = 2.0$, after one update on the training point $(x, y) = (3, 4)$, the updated weight $w_{\\text{new}}$ is ________ (rounded off to one decimal place).",
       "optionsEn": [],
-      "explanationEn": "The gradient is $\\\\frac{dJ}{dw} = (wx - y)x + \\lambda w = (2\\cdot 3 - 4)(3) + 0.5(2) = 6 + 1 = 7$. Thus $w_{\\\\text{new}} = 2.0 - 0.1(7) = 1.3$."
+      "explanationEn": "The gradient is $\\frac{dJ}{dw} = (wx - y)x + \\lambda w = (2\\cdot 3 - 4)(3) + 0.5(2) = 6 + 1 = 7$. Thus $w_{\\text{new}} = 2.0 - 0.1(7) = 1.3$."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q11",
@@ -335,7 +335,7 @@
         "$\\mathbf{w} = [2, 0]^T,\\; b = -2,\\; M = 1$",
         "$\\mathbf{w} = [0.5, 0.5]^T,\\; b = -1,\\; M = 2\\sqrt{2}$"
       ],
-      "explanationEn": "The convex hull of the positive class is the vertical segment joining $(2,0)$ and $(2,2)$, whose closest point to the negative point $(0,0)$ is $(2,0)$ at distance $2$. Thus the maximum-margin hyperplane is the perpendicular bisector $x_1 = 1$, giving $\\mathbf{w} = [1, 0]^T$, $b = -1$ (so $x_1 - 1 = +1$ at $(2,0)$ and $(2,2)$, and $-1$ at $(0,0)$), and margin $M = \\\\frac{2}{\\|\\mathbf{w}\\|_2} = 2$. Hence, option (B) is correct."
+      "explanationEn": "The convex hull of the positive class is the vertical segment joining $(2,0)$ and $(2,2)$, whose closest point to the negative point $(0,0)$ is $(2,0)$ at distance $2$. Thus the maximum-margin hyperplane is the perpendicular bisector $x_1 = 1$, giving $\\mathbf{w} = [1, 0]^T$, $b = -1$ (so $x_1 - 1 = +1$ at $(2,0)$ and $(2,2)$, and $-1$ at $(0,0)$), and margin $M = \\frac{2}{\\|\\mathbf{w}\\|_2} = 2$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q12",
@@ -365,7 +365,7 @@
         "$15$",
         "$8$"
       ],
-      "explanationEn": "Parent mean is $\\\\bar{y} = 7$, so parent $\\\\text{MSE} = \\\\frac{1}{4}[(-5)^2 + (-3)^2 + 3^2 + 5^2] = \\\\frac{68}{4} = 17$. Left child $\\{2, 4\\}$ has mean $3$ and $\\\\text{MSE}_L = 1$; right child $\\\\text{MSE}_R$ for $\\{10, 12\\}$ (mean $11$) is also $1$. Weighted child MSE $= 0.5(1) + 0.5(1) = 1$, so MSE reduction $= 17 - 1 = 16$. Hence, option (A) is correct."
+      "explanationEn": "Parent mean is $\\bar{y} = 7$, so parent $\\text{MSE} = \\frac{1}{4}[(-5)^2 + (-3)^2 + 3^2 + 5^2] = \\frac{68}{4} = 17$. Left child $\\{2, 4\\}$ has mean $3$ and $\\text{MSE}_L = 1$; right child $\\text{MSE}_R$ for $\\{10, 12\\}$ (mean $11$) is also $1$. Weighted child MSE $= 0.5(1) + 0.5(1) = 1$, so MSE reduction $= 17 - 1 = 16$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q13",
@@ -388,14 +388,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A Multinomial Naïve Bayes spam filter uses a vocabulary of size $V = 4$ with Laplace (add-one) smoothing and equal class priors $P(\\\\text{Spam}) = P(\\\\text{Ham}) = 0.5$. In the training corpus:\n- Spam has $6$ total word tokens with $\\\\text{count}(\\\\text{free}) = 3$ and $\\\\text{count}(\\\\text{meet}) = 0$.\n- Ham has $6$ total word tokens with $\\\\text{count}(\\\\text{free}) = 1$ and $\\\\text{count}(\\\\text{meet}) = 2$.\n\nFor a new message containing the two words `\"free meet\"`, what is the posterior probability $P(\\\\text{Ham} \\mid \\\\text{\"free meet\"})$?",
+      "questionTextEn": "A Multinomial Naïve Bayes spam filter uses a vocabulary of size $V = 4$ with Laplace (add-one) smoothing and equal class priors $P(\\text{Spam}) = P(\\text{Ham}) = 0.5$. In the training corpus:\n- Spam has $6$ total word tokens with $\\text{count}(\\text{free}) = 3$ and $\\text{count}(\\text{meet}) = 0$.\n- Ham has $6$ total word tokens with $\\text{count}(\\text{free}) = 1$ and $\\text{count}(\\text{meet}) = 2$.\n\nFor a new message containing the two words `\"free meet\"`, what is the posterior probability $P(\\text{Ham} \\mid \\text{\"free meet\"})$?",
       "optionsEn": [
         "$0.60$",
         "$0.40$",
         "$0.75$",
         "$0.50$"
       ],
-      "explanationEn": "With add-one smoothing, denominator is $6 + 4 = 10$ for both classes. For Spam: $P(\\\\text{free}\\mid S) = 4/10$, $P(\\\\text{meet}\\mid S) = 1/10 \\implies P(S)P(d\\mid S) = 0.5 \\\\times 0.04 = 0.02$. For Ham: $P(\\\\text{free}\\mid H) = 2/10$, $P(\\\\text{meet}\\mid H) = 3/10 \\implies P(H)P(d\\mid H) = 0.5 \\\\times 0.06 = 0.03$. Thus $P(H\\mid d) = \\\\frac{0.03}{0.02 + 0.03} = 0.60$. Hence, option (A) is correct."
+      "explanationEn": "With add-one smoothing, denominator is $6 + 4 = 10$ for both classes. For Spam: $P(\\text{free}\\mid S) = 4/10$, $P(\\text{meet}\\mid S) = 1/10 \\implies P(S)P(d\\mid S) = 0.5 \\times 0.04 = 0.02$. For Ham: $P(\\text{free}\\mid H) = 2/10$, $P(\\text{meet}\\mid H) = 3/10 \\implies P(H)P(d\\mid H) = 0.5 \\times 0.06 = 0.03$. Thus $P(H\\mid d) = \\frac{0.03}{0.02 + 0.03} = 0.60$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q14",
@@ -418,14 +418,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A centered 2D dataset has sample covariance matrix $\\mathbf{S} = \\\\begin{bmatrix} 5 & 2 \\\\ 2 & 2 \\end{bmatrix}$. Which unit vector represents the first principal component (direction of maximum variance)?",
+      "questionTextEn": "A centered 2D dataset has sample covariance matrix $\\mathbf{S} = \\begin{bmatrix} 5 & 2 \\\\ 2 & 2 \\end{bmatrix}$. Which unit vector represents the first principal component (direction of maximum variance)?",
       "optionsEn": [
-        "$\\\\frac{1}{\\sqrt{5}}[1, -2]^T$",
-        "$\\\\frac{1}{\\sqrt{2}}[1, 1]^T$",
-        "$\\\\frac{1}{\\sqrt{5}}[2, 1]^T$",
-        "$\\\\frac{1}{\\sqrt{5}}[1, 2]^T$"
+        "$\\frac{1}{\\sqrt{5}}[1, -2]^T$",
+        "$\\frac{1}{\\sqrt{2}}[1, 1]^T$",
+        "$\\frac{1}{\\sqrt{5}}[2, 1]^T$",
+        "$\\frac{1}{\\sqrt{5}}[1, 2]^T$"
       ],
-      "explanationEn": "The characteristic equation of $\\mathbf{S}$ is $\\lambda^2 - 7\\lambda + 6 = 0$, giving eigenvalues $\\lambda_1 = 6$ and $\\lambda_2 = 1$. For $\\lambda_1 = 6$, $(\\mathbf{S} - 6\\mathbf{I})\\mathbf{v} = \\\\begin{bmatrix} -1 & 2 \\\\ 2 & -4 \\end{bmatrix}\\mathbf{v} = \\mathbf{0} \\implies v_1 = 2v_2$. Normalizing gives $\\\\frac{1}{\\sqrt{5}}[2, 1]^T$. Hence, option (C) is correct."
+      "explanationEn": "The characteristic equation of $\\mathbf{S}$ is $\\lambda^2 - 7\\lambda + 6 = 0$, giving eigenvalues $\\lambda_1 = 6$ and $\\lambda_2 = 1$. For $\\lambda_1 = 6$, $(\\mathbf{S} - 6\\mathbf{I})\\mathbf{v} = \\begin{bmatrix} -1 & 2 \\\\ 2 & -4 \\end{bmatrix}\\mathbf{v} = \\mathbf{0} \\implies v_1 = 2v_2$. Normalizing gives $\\frac{1}{\\sqrt{5}}[2, 1]^T$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q15",
@@ -518,14 +518,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Suppose two predictor columns $\\mathbf{x}_1$ and $\\mathbf{x}_2$ in the design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\\\times p}$ are exact duplicates ($\\mathbf{x}_1 = \\mathbf{x}_2$). Which of the following statements is/are TRUE?",
+      "questionTextEn": "Suppose two predictor columns $\\mathbf{x}_1$ and $\\mathbf{x}_2$ in the design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\times p}$ are exact duplicates ($\\mathbf{x}_1 = \\mathbf{x}_2$). Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "The matrix $\\mathbf{X}^T\\mathbf{X}$ is singular, so the OLS estimator $\\hat{\\\\boldsymbol{\\\\beta}}_{\\\\text{OLS}}$ is not unique.",
+        "The matrix $\\mathbf{X}^T\\mathbf{X}$ is singular, so the OLS estimator $\\hat{\\boldsymbol{\\beta}}_{\\text{OLS}}$ is not unique.",
         "Ridge regression with $\\lambda > 0$ also fails to have a unique solution.",
         "Ridge regression with $\\lambda > 0$ has a unique solution and assigns equal weights $\\hat{w}_1 = \\hat{w}_2$ to the two identical predictors.",
-        "The OLS fitted vector $\\hat{\\mathbf{y}} = \\mathbf{X}\\hat{\\\\boldsymbol{\\\\beta}}_{\\\\text{OLS}}$ remains unique even though $\\hat{\\\\boldsymbol{\\\\beta}}_{\\\\text{OLS}}$ is not unique."
+        "The OLS fitted vector $\\hat{\\mathbf{y}} = \\mathbf{X}\\hat{\\boldsymbol{\\beta}}_{\\text{OLS}}$ remains unique even though $\\hat{\\boldsymbol{\\beta}}_{\\text{OLS}}$ is not unique."
       ],
-      "explanationEn": "Exact collinearity makes $\\mathbf{X}^T\\mathbf{X}$ singular so infinitely many $\\hat{\\\\boldsymbol{\\\\beta}}$ achieve the same projection $\\hat{\\mathbf{y}}$ onto $\\\\text{Col}(\\mathbf{X})$ (A, D true). In Ridge regression ($\\lambda > 0$), $\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I}$ is strictly positive definite, yielding a unique solution; by convexity of $w_1^2 + w_2^2$ for fixed $w_1 + w_2$, the penalty is minimized at $w_1 = w_2$ (C true; B false). Hence, options (A), (C), and (D) are correct."
+      "explanationEn": "Exact collinearity makes $\\mathbf{X}^T\\mathbf{X}$ singular so infinitely many $\\hat{\\boldsymbol{\\beta}}$ achieve the same projection $\\hat{\\mathbf{y}}$ onto $\\text{Col}(\\mathbf{X})$ (A, D true). In Ridge regression ($\\lambda > 0$), $\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I}$ is strictly positive definite, yielding a unique solution; by convexity of $w_1^2 + w_2^2$ for fixed $w_1 + w_2$, the penalty is minimized at $w_1 = w_2$ (C true; B false). Hence, options (A), (C), and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q18",
@@ -565,9 +565,9 @@
       "correct_indices": [],
       "natMin": 4.0,
       "natMax": 4.0,
-      "questionTextEn": "After projecting a binary dataset onto a 1D direction $\\mathbf{u}$, the projected points are $C_1 = \\{1, 3\\}$ and $C_2 = \\{5, 7\\}$. Using the Fisher criterion $J(\\mathbf{u}) = \\\\frac{(\\\\tilde{\\mu}_1 - \\\\tilde{\\mu}_2)^2}{\\\\tilde{s}_1^2 + \\\\tilde{s}_2^2}$ where $\\\\tilde{s}_k^2 = \\sum_{z \\in C_k}(z - \\\\tilde{\\mu}_k)^2$, the value of $J(\\mathbf{u})$ is ________ (answer in integer).",
+      "questionTextEn": "After projecting a binary dataset onto a 1D direction $\\mathbf{u}$, the projected points are $C_1 = \\{1, 3\\}$ and $C_2 = \\{5, 7\\}$. Using the Fisher criterion $J(\\mathbf{u}) = \\frac{(\\tilde{\\mu}_1 - \\tilde{\\mu}_2)^2}{\\tilde{s}_1^2 + \\tilde{s}_2^2}$ where $\\tilde{s}_k^2 = \\sum_{z \\in C_k}(z - \\tilde{\\mu}_k)^2$, the value of $J(\\mathbf{u})$ is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Compute $\\\\tilde{\\mu}_1 = 2$, $\\\\tilde{\\mu}_2 = 6$, $\\\\tilde{s}_1^2 = (1-2)^2 + (3-2)^2 = 2$, and $\\\\tilde{s}_2^2 = (5-6)^2 + (7-6)^2 = 2$. Thus $J(\\mathbf{u}) = \\\\frac{(2 - 6)^2}{2 + 2} = \\\\frac{16}{4} = 4$."
+      "explanationEn": "Compute $\\tilde{\\mu}_1 = 2$, $\\tilde{\\mu}_2 = 6$, $\\tilde{s}_1^2 = (1-2)^2 + (3-2)^2 = 2$, and $\\tilde{s}_2^2 = (5-6)^2 + (7-6)^2 = 2$. Thus $J(\\mathbf{u}) = \\frac{(2 - 6)^2}{2 + 2} = \\frac{16}{4} = 4$."
     },
     {
       "questionId": "gate_da_topic_machine_learning_01_q20",
@@ -588,7 +588,7 @@
       "natMax": 4.0,
       "questionTextEn": "In agglomerative hierarchical clustering using Euclidean distance, compute the **average linkage** (UPGMA) distance between cluster $C_1 = \\{(0, 0), (0, 4)\\}$ and cluster $C_2 = \\{(3, 0), (3, 4)\\}$. The average linkage distance is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "The four pairwise Euclidean distances between $C_1$ and $C_2$ are $d((0,0),(3,0)) = 3$, $d((0,0),(3,4)) = 5$, $d((0,4),(3,0)) = 5$, and $d((0,4),(3,4)) = 3$. Their average is $\\\\frac{3 + 5 + 5 + 3}{4} = 4$."
+      "explanationEn": "The four pairwise Euclidean distances between $C_1$ and $C_2$ are $d((0,0),(3,0)) = 3$, $d((0,0),(3,4)) = 5$, $d((0,4),(3,0)) = 5$, and $d((0,4),(3,4)) = 3$. Their average is $\\frac{3 + 5 + 5 + 3}{4} = 4$."
     }
   ],
   "partId": "part_07_ml",

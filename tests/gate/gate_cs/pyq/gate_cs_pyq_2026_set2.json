@@ -1514,12 +1514,12 @@
       "natMax": null,
       "questionTextEn": "Consider three processes P1, P2, and P3 running identical code, as shown in the\npseudocode below. A and B are two binary semaphores initialized to 1 and 0,\nrespectively. X is a shared variable initialized to 0. Each line in the pseudocode is\nexecuted atomically.\nPseudocode of P1, P2, and P3\nWait(A);\nPrint(*);\nX = X+1;\nIf (X == 2)\n{\nPrint(\\$);\nSignal(B);\n}\nSignal(A);\nWait(B);\nPrint(#);\nSignal(B);\nAssume that any of the three processes can start to execute first and context\nswitching can happen between these processes at any arbitrary time and in any\narbitrary order.\nWhich of the following patterns is/are possible to be generated as an outcome of the\nexecution of these three processes?",
       "optionsEn": [
-        "\\*\\*\\$\\*###",
-        "\\*\\*\\$#\\*##",
-        "\\*\\*\\$##\\*#",
-        "\\*\\*\\*\\$###"
+        "`**$*###`",
+        "`**$#*##`",
+        "`**$##*#`",
+        "`***$###`"
       ],
-      "explanationEn": "Wait(A) and Signal(A) enforce mutual exclusion around Print(*), X = X+1, and Print(\\$) (when X == 2). Thus the 2nd process prints '\\$' before releasing A, so the 3rd process can only print its '*' AFTER '\\$' (allowing A, B, and C), whereas '***\\$###' (D) is impossible."
+      "explanationEn": "Wait(A) and Signal(A) enforce mutual exclusion around `Print(*)`, `X = X+1`, and `Print($)` (when `X == 2`). Thus the 2nd process prints ` before releasing A, so the 3rd process can only print its `*` AFTER ` (allowing A, B, and C), whereas `***$###` (D) is impossible."
     },
     {
       "questionId": "gate_cs_2026_s2_q52",

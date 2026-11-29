@@ -51,12 +51,12 @@
       "natMax": null,
       "questionTextEn": "What is the coefficient of $x^3$ in the Maclaurin series expansion of $f(x) = e^{2x}$?",
       "optionsEn": [
-        "$\\\\frac{1}{6}$",
-        "$\\\\frac{2}{3}$",
-        "$\\\\frac{4}{3}$",
-        "$\\\\frac{8}{3}$"
+        "$\\frac{1}{6}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{4}{3}$",
+        "$\\frac{8}{3}$"
       ],
-      "explanationEn": "Since $e^u = \\sum_{n=0}^\\infty \\\\frac{u^n}{n!}$, substituting $u = 2x$ gives the $x^3$ term as $\\\\frac{(2x)^3}{3!} = \\\\frac{8}{6}x^3 = \\\\frac{4}{3}x^3$. Hence, option (C) is correct."
+      "explanationEn": "Since $e^u = \\sum_{n=0}^\\infty \\frac{u^n}{n!}$, substituting $u = 2x$ gives the $x^3$ term as $\\frac{(2x)^3}{3!} = \\frac{8}{6}x^3 = \\frac{4}{3}x^3$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q02",
@@ -81,12 +81,12 @@
       "natMax": null,
       "questionTextEn": "What is the degree-$3$ Taylor polynomial of $f(x) = \\ln(1 + x)$ centered at $x = 0$?",
       "optionsEn": [
-        "$x + \\\\frac{x^2}{2} + \\\\frac{x^3}{3}$",
-        "$x - \\\\frac{x^2}{2} + \\\\frac{x^3}{3}$",
-        "$x - \\\\frac{x^2}{2} + \\\\frac{x^3}{6}$",
-        "$1 + x - \\\\frac{x^2}{2} + \\\\frac{x^3}{3}$"
+        "$x + \\frac{x^2}{2} + \\frac{x^3}{3}$",
+        "$x - \\frac{x^2}{2} + \\frac{x^3}{3}$",
+        "$x - \\frac{x^2}{2} + \\frac{x^3}{6}$",
+        "$1 + x - \\frac{x^2}{2} + \\frac{x^3}{3}$"
       ],
-      "explanationEn": "The Maclaurin series of $\\ln(1 + x)$ is $\\sum_{n=1}^\\infty (-1)^{n-1} \\\\frac{x^n}{n} = x - \\\\frac{x^2}{2} + \\\\frac{x^3}{3} - \\cdots$. Hence, option (B) is correct."
+      "explanationEn": "The Maclaurin series of $\\ln(1 + x)$ is $\\sum_{n=1}^\\infty (-1)^{n-1} \\frac{x^n}{n} = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q03",
@@ -111,12 +111,12 @@
       "natMax": null,
       "questionTextEn": "What is the coefficient of $x^4$ in the Maclaurin series of $f(x) = \\cos(x)$?",
       "optionsEn": [
-        "$-\\\\frac{1}{24}$",
-        "$\\\\frac{1}{12}$",
-        "$\\\\frac{1}{24}$",
-        "$\\\\frac{1}{4}$"
+        "$-\\frac{1}{24}$",
+        "$\\frac{1}{12}$",
+        "$\\frac{1}{24}$",
+        "$\\frac{1}{4}$"
       ],
-      "explanationEn": "The Maclaurin series is $\\cos(x) = 1 - \\\\frac{x^2}{2!} + \\\\frac{x^4}{4!} - \\cdots$. Thus the coefficient of $x^4$ is $\\\\frac{1}{4!} = \\\\frac{1}{24}$. Hence, option (C) is correct."
+      "explanationEn": "The Maclaurin series is $\\cos(x) = 1 - \\frac{x^2}{2!} + \\frac{x^4}{4!} - \\cdots$. Thus the coefficient of $x^4$ is $\\frac{1}{4!} = \\frac{1}{24}$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q04",
@@ -141,12 +141,12 @@
       "natMax": null,
       "questionTextEn": "At what value of $x$ does the function $f(x) = 2x^3 - 9x^2 + 12x - 5$ have an inflection point?",
       "optionsEn": [
-        "$x = \\\\frac{3}{2}$",
+        "$x = \\frac{3}{2}$",
         "$x = 1$",
         "$x = 2$",
         "$x = 3$"
       ],
-      "explanationEn": "We have $f'(x) = 6x^2 - 18x + 12$ and $f''(x) = 12x - 18$. Setting $f''(x) = 0$ gives $x = \\\\frac{18}{12} = \\\\frac{3}{2}$, where $f''$ changes sign from negative to positive. Hence, option (A) is correct."
+      "explanationEn": "We have $f'(x) = 6x^2 - 18x + 12$ and $f''(x) = 12x - 18$. Setting $f''(x) = 0$ gives $x = \\frac{18}{12} = \\frac{3}{2}$, where $f''$ changes sign from negative to positive. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q05",
@@ -203,7 +203,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $f: \\mathbb{R} \\\\to \\mathbb{R}$ be a differentiable convex function. Which of the following statements is/are **ALWAYS** true?",
+      "questionTextEn": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a differentiable convex function. Which of the following statements is/are **ALWAYS** true?",
       "optionsEn": [
         "Every local minimum of $f$ is a global minimum of $f$",
         "$f$ must have at least one global minimum on $\\mathbb{R}$",
@@ -235,7 +235,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider gradient descent $x_{k+1} = x_k - \\eta f'(x_k)$ with constant learning rate $\\eta > 0$ on a differentiable function $f: \\mathbb{R} \\\\to \\mathbb{R}$. Which of the following statements is/are **TRUE**?",
+      "questionTextEn": "Consider gradient descent $x_{k+1} = x_k - \\eta f'(x_k)$ with constant learning rate $\\eta > 0$ on a differentiable function $f: \\mathbb{R} \\to \\mathbb{R}$. Which of the following statements is/are **TRUE**?",
       "optionsEn": [
         "If $f'(x_k) = 0$, then $x_{k+1} = x_k$ (stationary points are fixed points of gradient descent)",
         "If $\\eta$ is chosen too large on $f(x) = x^2$, the iterates $\\{x_k\\}$ can diverge to infinity",
@@ -284,7 +284,7 @@
       "natMax": 1.25,
       "questionTextEn": "One step of Newton's method for finding a stationary point of $f(x) = x^3 - 3x + 1$ is performed starting from $x_0 = 2$. The value of $x_1$ is ________ (Rounded off to two decimal places).",
       "optionsEn": [],
-      "explanationEn": "We have $f'(x) = 3x^2 - 3$ and $f''(x) = 6x$. At $x_0 = 2$, $f'(2) = 9$ and $f''(2) = 12$. Thus $x_1 = 2 - \\\\frac{9}{12} = 2 - 0.75 = 1.25$."
+      "explanationEn": "We have $f'(x) = 3x^2 - 3$ and $f''(x) = 6x$. At $x_0 = 2$, $f'(2) = 9$ and $f''(2) = 12$. Thus $x_1 = 2 - \\frac{9}{12} = 2 - 0.75 = 1.25$."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q10",
@@ -303,9 +303,9 @@
       "correct_indices": [],
       "natMin": 3.0,
       "natMax": 3.0,
-      "questionTextEn": "The value of $\\lim_{x \\\\to 2} \\\\frac{x^3 - 8}{x^2 - 4}$ is ________ (Answer in integer).",
+      "questionTextEn": "The value of $\\lim_{x \\to 2} \\frac{x^3 - 8}{x^2 - 4}$ is ________ (Answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Factoring gives $\\lim_{x \\\\to 2} \\\\frac{(x - 2)(x^2 + 2x + 4)}{(x - 2)(x + 2)} = \\\\frac{4 + 4 + 4}{2 + 2} = \\\\frac{12}{4} = 3$."
+      "explanationEn": "Factoring gives $\\lim_{x \\to 2} \\frac{(x - 2)(x^2 + 2x + 4)}{(x - 2)(x + 2)} = \\frac{4 + 4 + 4}{2 + 2} = \\frac{12}{4} = 3$."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q11",
@@ -328,14 +328,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Compute the limit $\\lim_{x \\\\to 0} \\\\frac{e^x - e^{-x} - 2x}{x - \\sin x}$.",
+      "questionTextEn": "Compute the limit $\\lim_{x \\to 0} \\frac{e^x - e^{-x} - 2x}{x - \\sin x}$.",
       "optionsEn": [
         "$0$",
         "$1$",
         "$2$",
         "$6$"
       ],
-      "explanationEn": "Using Maclaurin expansions: $e^x - e^{-x} = 2\\left(x + \\\\frac{x^3}{6} + O(x^5)\\\\right)$, so the numerator is $\\\\frac{x^3}{3} + O(x^5)$. The denominator is $x - \\left(x - \\\\frac{x^3}{6} + O(x^5)\\\\right) = \\\\frac{x^3}{6} + O(x^5)$. Taking the ratio as $x \\\\to 0$ yields $\\\\frac{1/3}{1/6} = 2$. Hence, option (C) is correct."
+      "explanationEn": "Using Maclaurin expansions: $e^x - e^{-x} = 2\\left(x + \\frac{x^3}{6} + O(x^5)\\right)$, so the numerator is $\\frac{x^3}{3} + O(x^5)$. The denominator is $x - \\left(x - \\frac{x^3}{6} + O(x^5)\\right) = \\frac{x^3}{6} + O(x^5)$. Taking the ratio as $x \\to 0$ yields $\\frac{1/3}{1/6} = 2$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q12",
@@ -388,14 +388,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "What is the value of $\\lim_{x \\\\to \\infty} x^3 e^{-2x}$?",
+      "questionTextEn": "What is the value of $\\lim_{x \\to \\infty} x^3 e^{-2x}$?",
       "optionsEn": [
         "$0$",
-        "$\\\\frac{3}{4}$",
-        "$\\\\frac{3}{8}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{3}{8}$",
         "$\\infty$"
       ],
-      "explanationEn": "Applying L'Hôpital's rule three times to $\\\\frac{x^3}{e^{2x}}$ yields $\\lim_{x \\\\to \\infty} \\\\frac{6}{8e^{2x}} = 0$. Hence, option (A) is correct."
+      "explanationEn": "Applying L'Hôpital's rule three times to $\\frac{x^3}{e^{2x}}$ yields $\\lim_{x \\to \\infty} \\frac{6}{8e^{2x}} = 0$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q14",
@@ -418,14 +418,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "What is the value of $\\lim_{x \\\\to 0^+} x^x$?",
+      "questionTextEn": "What is the value of $\\lim_{x \\to 0^+} x^x$?",
       "optionsEn": [
         "$0$",
         "$e^{-1}$",
         "$1$",
         "$e$"
       ],
-      "explanationEn": "Write $x^x = e^{x \\ln x}$. Using L'Hôpital's rule, $\\lim_{x \\\\to 0^+} x \\ln x = \\lim_{x \\\\to 0^+} \\\\frac{\\ln x}{1/x} = \\lim_{x \\\\to 0^+} \\\\frac{1/x}{-1/x^2} = \\lim_{x \\\\to 0^+} (-x) = 0$. Therefore, $\\lim_{x \\\\to 0^+} x^x = e^0 = 1$. Hence, option (C) is correct."
+      "explanationEn": "Write $x^x = e^{x \\ln x}$. Using L'Hôpital's rule, $\\lim_{x \\to 0^+} x \\ln x = \\lim_{x \\to 0^+} \\frac{\\ln x}{1/x} = \\lim_{x \\to 0^+} \\frac{1/x}{-1/x^2} = \\lim_{x \\to 0^+} (-x) = 0$. Therefore, $\\lim_{x \\to 0^+} x^x = e^0 = 1$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q15",
@@ -486,7 +486,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $g: \\mathbb{R} \\\\to \\mathbb{R}$ and $h: \\mathbb{R} \\\\to \\mathbb{R}$ be twice-differentiable functions, and define $f(x) = h(g(x))$. Which of the following conditions **GUARANTEES** that $f$ is convex on $\\mathbb{R}$?",
+      "questionTextEn": "Let $g: \\mathbb{R} \\to \\mathbb{R}$ and $h: \\mathbb{R} \\to \\mathbb{R}$ be twice-differentiable functions, and define $f(x) = h(g(x))$. Which of the following conditions **GUARANTEES** that $f$ is convex on $\\mathbb{R}$?",
       "optionsEn": [
         "$g$ is convex, and $h$ is convex and non-decreasing",
         "$g$ is concave, and $h$ is convex and non-increasing",
@@ -520,14 +520,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A twice-differentiable function $f: \\mathbb{R} \\\\to \\mathbb{R}$ is $\\mu$-strongly convex ($\\mu > 0$), meaning $f''(x) \\ge \\mu$ for all $x \\in \\mathbb{R}$. Which of the following statements is/are **ALWAYS** true?",
+      "questionTextEn": "A twice-differentiable function $f: \\mathbb{R} \\to \\mathbb{R}$ is $\\mu$-strongly convex ($\\mu > 0$), meaning $f''(x) \\ge \\mu$ for all $x \\in \\mathbb{R}$. Which of the following statements is/are **ALWAYS** true?",
       "optionsEn": [
         "$f$ is strictly convex on $\\mathbb{R}$",
         "$f$ has a unique global minimizer $x^* \\in \\mathbb{R}$",
         "$f(x)$ is bounded above on $\\mathbb{R}$",
-        "For all $x, y \\in \\mathbb{R}$, $f(y) \\ge f(x) + f'(x)(y - x) + \\\\frac{\\mu}{2}(y - x)^2$"
+        "For all $x, y \\in \\mathbb{R}$, $f(y) \\ge f(x) + f'(x)(y - x) + \\frac{\\mu}{2}(y - x)^2$"
       ],
-      "explanationEn": "Since $f''(x) \\ge \\mu > 0$, $f$ is strictly convex (A), satisfies the quadratic lower bound (D), which implies $f(x) \\\\to +\\infty$ as $|x| \\\\to \\infty$ (so $f$ is coercive and attains a unique global minimum, B; and is unbounded above, C false). Hence, options (A), (B), and (D) are correct."
+      "explanationEn": "Since $f''(x) \\ge \\mu > 0$, $f$ is strictly convex (A), satisfies the quadratic lower bound (D), which implies $f(x) \\to +\\infty$ as $|x| \\to \\infty$ (so $f$ is coercive and attains a unique global minimum, B; and is unbounded above, C false). Hence, options (A), (B), and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_calculus_optimization_02_q18",
@@ -546,7 +546,7 @@
       "correct_indices": [],
       "natMin": 5.0,
       "natMax": 5.0,
-      "questionTextEn": "Let $f(x) = \\\\begin{cases} ax^2 + bx, & x \\le 2 \\\\ 10x - 12, & x > 2 \\end{cases}$ be differentiable at $x = 2$. The value of $a - b$ is ________ (Answer in integer).",
+      "questionTextEn": "Let $f(x) = \\begin{cases} ax^2 + bx, & x \\le 2 \\\\ 10x - 12, & x > 2 \\end{cases}$ be differentiable at $x = 2$. The value of $a - b$ is ________ (Answer in integer).",
       "optionsEn": [],
       "explanationEn": "Continuity at $x = 2$ gives $4a + 2b = 10(2) - 12 = 8$. Matching derivatives at $x = 2$ gives $4a + b = 10$. Subtracting yields $b = -2$, and hence $4a = 12 \\implies a = 3$. Therefore, $a - b = 3 - (-2) = 5$."
     },
@@ -588,7 +588,7 @@
       "correct_indices": [],
       "natMin": 9.0,
       "natMax": 9.0,
-      "questionTextEn": "Gradient descent with step size $\\eta = 0.5$ is applied to minimize $f(x) = \\\\frac{1}{2}(x - 10)^2$ starting from $x_0 = 2$. The value of $x_3$ after $3$ iterations is ________ (Answer in integer).",
+      "questionTextEn": "Gradient descent with step size $\\eta = 0.5$ is applied to minimize $f(x) = \\frac{1}{2}(x - 10)^2$ starting from $x_0 = 2$. The value of $x_3$ after $3$ iterations is ________ (Answer in integer).",
       "optionsEn": [],
       "explanationEn": "Since $f'(x) = x - 10$, the update is $x_{k+1} - 10 = (1 - 0.5)(x_k - 10) = 0.5(x_k - 10)$. Starting from $x_0 - 10 = -8$, after 3 steps $x_3 - 10 = -8(0.5)^3 = -1$, so $x_3 = 9$."
     }

@@ -49,14 +49,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "For an i.i.d. sample of size $n$ from a population with finite variance $\\sigma^2$, by what factor must the sample size $n$ be multiplied to cut the standard error of the sample mean $\\\\bar{X}$ in half?",
+      "questionTextEn": "For an i.i.d. sample of size $n$ from a population with finite variance $\\sigma^2$, by what factor must the sample size $n$ be multiplied to cut the standard error of the sample mean $\\bar{X}$ in half?",
       "optionsEn": [
         "$4$",
         "$2$",
         "$\\sqrt{2}$",
         "$8$"
       ],
-      "explanationEn": "The standard error is $\\\\text{SE}(\\\\bar{X}) = \\\\frac{\\sigma}{\\sqrt{n}}$. To achieve $\\\\frac{\\sigma}{\\sqrt{kn}} = \\\\frac{1}{2}\\\\frac{\\sigma}{\\sqrt{n}}$, we need $\\sqrt{k} = 2 \\implies k = 4$. Option (A) is correct."
+      "explanationEn": "The standard error is $\\text{SE}(\\bar{X}) = \\frac{\\sigma}{\\sqrt{n}}$. To achieve $\\frac{\\sigma}{\\sqrt{kn}} = \\frac{1}{2}\\frac{\\sigma}{\\sqrt{n}}$, we need $\\sqrt{k} = 2 \\implies k = 4$. Option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q02",
@@ -81,7 +81,7 @@
       "natMax": null,
       "questionTextEn": "Let $X$ be an exponential random variable with rate parameter $\\lambda = 0.5$ (so $f_X(x) = 0.5 e^{-0.5x}$ for $x \\ge 0$). What is the median of $X$?",
       "optionsEn": [
-        "$\\\\frac{1}{2}\\ln 2$",
+        "$\\frac{1}{2}\\ln 2$",
         "$\\ln 2$",
         "$2\\ln 2$",
         "$2$"
@@ -109,14 +109,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X \\sim \\\\text{Poisson}(\\lambda)$ with $\\lambda > 0$. If $P(X = 2) = 3\\,P(X = 1)$, what is the value of $\\lambda$?",
+      "questionTextEn": "Let $X \\sim \\text{Poisson}(\\lambda)$ with $\\lambda > 0$. If $P(X = 2) = 3\\,P(X = 1)$, what is the value of $\\lambda$?",
       "optionsEn": [
         "$6$",
         "$3$",
         "$1.5$",
         "$9$"
       ],
-      "explanationEn": "From $\\\\frac{e^{-\\lambda}\\lambda^2}{2!} = 3 \\cdot \\\\frac{e^{-\\lambda}\\lambda}{1!}$ and $\\lambda > 0$, cancelling $e^{-\\lambda}\\lambda$ yields $\\\\frac{\\lambda}{2} = 3 \\implies \\lambda = 6$. Option (A) is correct."
+      "explanationEn": "From $\\frac{e^{-\\lambda}\\lambda^2}{2!} = 3 \\cdot \\frac{e^{-\\lambda}\\lambda}{1!}$ and $\\lambda > 0$, cancelling $e^{-\\lambda}\\lambda$ yields $\\frac{\\lambda}{2} = 3 \\implies \\lambda = 6$. Option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q04",
@@ -139,14 +139,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "If $X \\sim \\\\text{Uniform}(0, 6)$, what is the value of $E[X^2]$?",
+      "questionTextEn": "If $X \\sim \\text{Uniform}(0, 6)$, what is the value of $E[X^2]$?",
       "optionsEn": [
         "$9$",
         "$12$",
         "$15$",
         "$18$"
       ],
-      "explanationEn": "For $X \\sim U(0, 6)$, $E[X] = 3$ and $\\\\text{Var}(X) = \\\\frac{(6 - 0)^2}{12} = 3$. Hence $E[X^2] = \\\\text{Var}(X) + (E[X])^2 = 3 + 9 = 12$. Option (B) is correct."
+      "explanationEn": "For $X \\sim U(0, 6)$, $E[X] = 3$ and $\\text{Var}(X) = \\frac{(6 - 0)^2}{12} = 3$. Hence $E[X^2] = \\text{Var}(X) + (E[X])^2 = 3 + 9 = 12$. Option (B) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q05",
@@ -176,7 +176,7 @@
         "$\\mathcal{N}(25, 139)$",
         "$\\mathcal{N}(25, 144)$"
       ],
-      "explanationEn": "A linear transformation of a normal random variable remains normal with $E[Y] = 3(10) - 5 = 25$ and $\\\\text{Var}(Y) = 3^2 \\\\text{Var}(X) = 9 \\\\times 16 = 144$. Option (D) is correct."
+      "explanationEn": "A linear transformation of a normal random variable remains normal with $E[Y] = 3(10) - 5 = 25$ and $\\text{Var}(Y) = 3^2 \\text{Var}(X) = 9 \\times 16 = 144$. Option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q06",
@@ -203,12 +203,12 @@
       "natMax": null,
       "questionTextEn": "Which of the following statements about the classical Central Limit Theorem (CLT) for i.i.d. random variables $X_1, \\dots, X_n$ with finite mean $\\mu$ and finite variance $\\sigma^2 > 0$ is/are TRUE?",
       "optionsEn": [
-        "$\\dfrac{\\sqrt{n}(\\\\bar{X}_n - \\mu)}{\\sigma}$ converges in distribution to $\\mathcal{N}(0, 1)$ as $n \\\\to \\infty$.",
+        "$\\dfrac{\\sqrt{n}(\\bar{X}_n - \\mu)}{\\sigma}$ converges in distribution to $\\mathcal{N}(0, 1)$ as $n \\to \\infty$.",
         "The CLT requires each $X_i$ to be normally distributed.",
-        "The CLT applies to i.i.d. $\\\\text{Bernoulli}(p)$ random variables for $0 < p < 1$.",
+        "The CLT applies to i.i.d. $\\text{Bernoulli}(p)$ random variables for $0 < p < 1$.",
         "The CLT applies to i.i.d. Cauchy ($t_1$) random variables."
       ],
-      "explanationEn": "(A) is the exact statement of the CLT. (B) is false—any distribution with finite variance works. (C) is true since $\\\\text{Bernoulli}(p)$ has finite variance $p(1-p) > 0$. (D) is false because the Cauchy distribution does not have a finite mean or variance. Hence (A) and (C) are correct."
+      "explanationEn": "(A) is the exact statement of the CLT. (B) is false—any distribution with finite variance works. (C) is true since $\\text{Bernoulli}(p)$ has finite variance $p(1-p) > 0$. (D) is false because the Cauchy distribution does not have a finite mean or variance. Hence (A) and (C) are correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q07",
@@ -261,9 +261,9 @@
       "correct_indices": [],
       "natMin": 0.374,
       "natMax": 0.376,
-      "questionTextEn": "If $X \\sim \\\\text{Uniform}(2, 10)$, the probability $P(X > 7)$ is ________. (Rounded off to three decimal places)",
+      "questionTextEn": "If $X \\sim \\text{Uniform}(2, 10)$, the probability $P(X > 7)$ is ________. (Rounded off to three decimal places)",
       "optionsEn": [],
-      "explanationEn": "The length of $[2, 10]$ is $8$, so $P(X > 7) = \\\\frac{10 - 7}{10 - 2} = \\\\frac{3}{8} = 0.375$."
+      "explanationEn": "The length of $[2, 10]$ is $8$, so $P(X > 7) = \\frac{10 - 7}{10 - 2} = \\frac{3}{8} = 0.375$."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q09",
@@ -305,7 +305,7 @@
       "natMax": 0.5,
       "questionTextEn": "For two events $A$ and $B$, $P(A) = 0.5$, $P(B) = 0.4$, and $P(A \\cup B) = 0.7$. The conditional probability $P(A \\mid B)$ is ________. (Rounded off to one decimal place)",
       "optionsEn": [],
-      "explanationEn": "First, $P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0.5 + 0.4 - 0.7 = 0.2$. Thus $P(A \\mid B) = \\\\frac{P(A \\cap B)}{P(B)} = \\\\frac{0.2}{0.4} = 0.5$."
+      "explanationEn": "First, $P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0.5 + 0.4 - 0.7 = 0.2$. Thus $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.4} = 0.5$."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q11",
@@ -335,7 +335,7 @@
         "$8$",
         "$10$"
       ],
-      "explanationEn": "By the memoryless property of the exponential distribution, the remaining lifetime $X - 6$ given $X > 6$ has the same $\\\\text{Exp}(0.25)$ distribution with mean $1/0.25 = 4$. Thus $E[X \\mid X > 6] = 6 + E[X - 6 \\mid X > 6] = 6 + 4 = 10$. Option (D) is correct."
+      "explanationEn": "By the memoryless property of the exponential distribution, the remaining lifetime $X - 6$ given $X > 6$ has the same $\\text{Exp}(0.25)$ distribution with mean $1/0.25 = 4$. Thus $E[X \\mid X > 6] = 6 + E[X - 6 \\mid X > 6] = 6 + 4 = 10$. Option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q12",
@@ -365,7 +365,7 @@
         "$\\Phi(1.355)$",
         "$1 - \\Phi(1.355)$"
       ],
-      "explanationEn": "Here $\\\\text{SE} = \\\\frac{10}{\\sqrt{100}} = 1$, so we reject $H_0$ when $\\\\bar{X} > 50 + 1.645(1) = 51.645$. When $\\mu = 53$, $\\\\text{Power} = P(\\\\bar{X} > 51.645 \\mid \\mu = 53) = P\\left(Z > \\\\frac{51.645 - 53}{1}\\\\right) = P(Z > -1.355) = \\Phi(1.355)$. Option (C) is correct."
+      "explanationEn": "Here $\\text{SE} = \\frac{10}{\\sqrt{100}} = 1$, so we reject $H_0$ when $\\bar{X} > 50 + 1.645(1) = 51.645$. When $\\mu = 53$, $\\text{Power} = P(\\bar{X} > 51.645 \\mid \\mu = 53) = P\\left(Z > \\frac{51.645 - 53}{1}\\right) = P(Z > -1.355) = \\Phi(1.355)$. Option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q13",
@@ -390,12 +390,12 @@
       "natMax": null,
       "questionTextEn": "A random sample of size $n = 10$ from a normal population yields an unbiased sample variance $S^2 = 24$. To test $H_0: \\sigma^2 = 16$ against $H_1: \\sigma^2 > 16$, what are the test statistic value and its degrees of freedom?",
       "optionsEn": [
-        "$\\chi^2 = 15.0,\\; \\\\text{df} = 10$",
-        "$\\chi^2 = 15.0,\\; \\\\text{df} = 9$",
-        "$\\chi^2 = 13.5,\\; \\\\text{df} = 10$",
-        "$\\chi^2 = 13.5,\\; \\\\text{df} = 9$"
+        "$\\chi^2 = 15.0,\\; \\text{df} = 10$",
+        "$\\chi^2 = 15.0,\\; \\text{df} = 9$",
+        "$\\chi^2 = 13.5,\\; \\text{df} = 10$",
+        "$\\chi^2 = 13.5,\\; \\text{df} = 9$"
       ],
-      "explanationEn": "Under $H_0$, $\\\\frac{(n - 1)S^2}{\\sigma_0^2} \\sim \\chi^2_{n-1}$. Here $\\\\text{df} = 10 - 1 = 9$ and $\\chi^2 = \\\\frac{9 \\\\times 24}{16} = 13.5$. Option (D) is correct."
+      "explanationEn": "Under $H_0$, $\\frac{(n - 1)S^2}{\\sigma_0^2} \\sim \\chi^2_{n-1}$. Here $\\text{df} = 10 - 1 = 9$ and $\\chi^2 = \\frac{9 \\times 24}{16} = 13.5$. Option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q14",
@@ -418,14 +418,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X \\sim \\\\text{Uniform}(-1, 2)$ and define $Y = X^2$. What is the value of the CDF $F_Y(1) = P(Y \\le 1)$?",
+      "questionTextEn": "Let $X \\sim \\text{Uniform}(-1, 2)$ and define $Y = X^2$. What is the value of the CDF $F_Y(1) = P(Y \\le 1)$?",
       "optionsEn": [
         "$1/3$",
         "$1/2$",
         "$3/4$",
         "$2/3$"
       ],
-      "explanationEn": "The event $Y \\le 1$ is equivalent to $X^2 \\le 1 \\iff -1 \\le X \\le 1$. Since $X \\sim \\\\text{Uniform}(-1, 2)$ has density $\\\\frac{1}{3}$ on $[-1, 2]$, $P(-1 \\le X \\le 1) = \\\\frac{1 - (-1)}{2 - (-1)} = \\\\frac{2}{3}$. Option (D) is correct."
+      "explanationEn": "The event $Y \\le 1$ is equivalent to $X^2 \\le 1 \\iff -1 \\le X \\le 1$. Since $X \\sim \\text{Uniform}(-1, 2)$ has density $\\frac{1}{3}$ on $[-1, 2]$, $P(-1 \\le X \\le 1) = \\frac{1 - (-1)}{2 - (-1)} = \\frac{2}{3}$. Option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q15",
@@ -452,12 +452,12 @@
       "natMax": null,
       "questionTextEn": "Which of the following statements about $p$-values in frequentist hypothesis testing is/are CORRECT?",
       "optionsEn": [
-        "Under a continuous test statistic and a simple null hypothesis $H_0$, the $p$-value follows a $\\\\text{Uniform}(0, 1)$ distribution when $H_0$ is true.",
+        "Under a continuous test statistic and a simple null hypothesis $H_0$, the $p$-value follows a $\\text{Uniform}(0, 1)$ distribution when $H_0$ is true.",
         "A $p$-value of $0.02$ means there is a $2\\%$ probability that $H_0$ is true.",
         "A smaller $p$-value always proves that the practical effect size is large.",
         "If a two-sided $z$-test has $p$-value $0.04$, then the corresponding one-sided $z$-test in the observed direction has $p$-value $0.02$."
       ],
-      "explanationEn": "By the probability integral transform, the $p$-value is $\\\\text{Uniform}(0, 1)$ under a true simple $H_0$ with a continuous statistic (A true). For symmetric $z$-tests, the one-sided $p$-value in the observed tail is half the two-sided $p$-value (D true). (B) confuses $P(\\\\text{data} \\mid H_0)$ with $P(H_0 \\mid \\\\text{data})$, and (C) ignores that large $n$ makes tiny effects yield tiny $p$-values. Hence (A) and (D) are correct."
+      "explanationEn": "By the probability integral transform, the $p$-value is $\\text{Uniform}(0, 1)$ under a true simple $H_0$ with a continuous statistic (A true). For symmetric $z$-tests, the one-sided $p$-value in the observed tail is half the two-sided $p$-value (D true). (B) confuses $P(\\text{data} \\mid H_0)$ with $P(H_0 \\mid \\text{data})$, and (C) ignores that large $n$ makes tiny effects yield tiny $p$-values. Hence (A) and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q16",
@@ -484,14 +484,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X \\sim \\\\text{Poisson}(\\lambda_1)$ and $Y \\sim \\\\text{Poisson}(\\lambda_2)$ be independent random variables with $\\lambda_1, \\lambda_2 > 0$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Let $X \\sim \\text{Poisson}(\\lambda_1)$ and $Y \\sim \\text{Poisson}(\\lambda_2)$ be independent random variables with $\\lambda_1, \\lambda_2 > 0$. Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "$X + Y \\sim \\\\text{Poisson}(\\lambda_1 + \\lambda_2)$.",
+        "$X + Y \\sim \\text{Poisson}(\\lambda_1 + \\lambda_2)$.",
         "$X - Y$ follows a Poisson distribution whenever $\\lambda_1 > \\lambda_2$.",
-        "Given $X + Y = n$, the conditional distribution of $X$ is $\\\\text{Binomial}\\left(n, \\dfrac{\\lambda_1}{\\lambda_1 + \\lambda_2}\\\\right)$.",
+        "Given $X + Y = n$, the conditional distribution of $X$ is $\\text{Binomial}\\left(n, \\dfrac{\\lambda_1}{\\lambda_1 + \\lambda_2}\\right)$.",
         "$E[X \\mid X + Y = n] = \\dfrac{n\\lambda_1}{\\lambda_1 + \\lambda_2}$."
       ],
-      "explanationEn": "Independent Poissons sum to $\\\\text{Poisson}(\\lambda_1 + \\lambda_2)$ (A true). $X - Y$ can take negative values, so it is not Poisson (B false). Conditioning on $X + Y = n$ yields $X \\mid (X + Y = n) \\sim \\\\text{Binomial}\\left(n, \\\\frac{\\lambda_1}{\\lambda_1 + \\lambda_2}\\\\right)$ (C true), whose mean is $\\\\frac{n\\lambda_1}{\\lambda_1 + \\lambda_2}$ (D true). Hence (A), (C), and (D) are correct."
+      "explanationEn": "Independent Poissons sum to $\\text{Poisson}(\\lambda_1 + \\lambda_2)$ (A true). $X - Y$ can take negative values, so it is not Poisson (B false). Conditioning on $X + Y = n$ yields $X \\mid (X + Y = n) \\sim \\text{Binomial}\\left(n, \\frac{\\lambda_1}{\\lambda_1 + \\lambda_2}\\right)$ (C true), whose mean is $\\frac{n\\lambda_1}{\\lambda_1 + \\lambda_2}$ (D true). Hence (A), (C), and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q17",
@@ -518,12 +518,12 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X_n \\sim \\\\text{Binomial}(n, p_n)$. Which of the following limiting/distributional statements is/are TRUE?",
+      "questionTextEn": "Let $X_n \\sim \\text{Binomial}(n, p_n)$. Which of the following limiting/distributional statements is/are TRUE?",
       "optionsEn": [
-        "If $n \\\\to \\infty$ and $p_n \\\\to 0$ such that $n p_n \\\\to \\lambda > 0$, then $X_n$ converges in distribution to $\\\\text{Poisson}(\\lambda)$.",
-        "If $p_n = p \\in (0, 1)$ is fixed and $n \\\\to \\infty$, then $\\dfrac{X_n - np}{\\sqrt{np(1 - p)}} \\xrightarrow{d} \\mathcal{N}(0, 1)$.",
-        "If $X \\sim \\\\text{Binomial}(n_1, p_1)$ and $Y \\sim \\\\text{Binomial}(n_2, p_2)$ are independent with $p_1 \\neq p_2$, then $X + Y$ is always Binomial.",
-        "If $X \\sim \\\\text{Binomial}(n_1, p)$ and $Y \\sim \\\\text{Binomial}(n_2, p)$ are independent, then $X + Y \\sim \\\\text{Binomial}(n_1 + n_2, p)$."
+        "If $n \\to \\infty$ and $p_n \\to 0$ such that $n p_n \\to \\lambda > 0$, then $X_n$ converges in distribution to $\\text{Poisson}(\\lambda)$.",
+        "If $p_n = p \\in (0, 1)$ is fixed and $n \\to \\infty$, then $\\dfrac{X_n - np}{\\sqrt{np(1 - p)}} \\xrightarrow{d} \\mathcal{N}(0, 1)$.",
+        "If $X \\sim \\text{Binomial}(n_1, p_1)$ and $Y \\sim \\text{Binomial}(n_2, p_2)$ are independent with $p_1 \\neq p_2$, then $X + Y$ is always Binomial.",
+        "If $X \\sim \\text{Binomial}(n_1, p)$ and $Y \\sim \\text{Binomial}(n_2, p)$ are independent, then $X + Y \\sim \\text{Binomial}(n_1 + n_2, p)$."
       ],
       "explanationEn": "(A) is the Poisson Limit Theorem (true). (B) is the De Moivre–Laplace CLT (true). (C) is false when $p_1 \\neq p_2$ (sum is Poisson binomial, not binomial). (D) is additive closure of Binomial with common $p$ (true). Hence (A), (B), and (D) are correct."
     },
@@ -544,9 +544,9 @@
       "correct_indices": [],
       "natMin": 0.437,
       "natMax": 0.438,
-      "questionTextEn": "Two analysts arrive independently at a café at uniformly distributed random times between $12:00\\\\text{ PM}$ and $1:00\\\\text{ PM}$. Each agrees to wait for $15$ minutes before leaving. The probability that they meet at the café is ________. (Rounded off to three decimal places)",
+      "questionTextEn": "Two analysts arrive independently at a café at uniformly distributed random times between $12:00\\text{ PM}$ and $1:00\\text{ PM}$. Each agrees to wait for $15$ minutes before leaving. The probability that they meet at the café is ________. (Rounded off to three decimal places)",
       "optionsEn": [],
-      "explanationEn": "Let $X, Y \\sim \\\\text{Uniform}(0, 60)$ independently. They fail to meet in the two corner right triangles $|X - Y| > 15$, each with legs of length $45$. Thus $P(|X - Y| \\le 15) = 1 - \\\\frac{45^2}{60^2} = 1 - \\\\frac{9}{16} = \\\\frac{7}{16} = 0.4375 \\approx 0.438$."
+      "explanationEn": "Let $X, Y \\sim \\text{Uniform}(0, 60)$ independently. They fail to meet in the two corner right triangles $|X - Y| > 15$, each with legs of length $45$. Thus $P(|X - Y| \\le 15) = 1 - \\frac{45^2}{60^2} = 1 - \\frac{9}{16} = \\frac{7}{16} = 0.4375 \\approx 0.438$."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q19",
@@ -567,7 +567,7 @@
       "natMax": 2.84,
       "questionTextEn": "In an A/B test, Variant A achieved $60$ conversions out of $100$ users and Variant B achieved $40$ conversions out of $100$ users. Using the pooled two-proportion $z$-test for $H_0: p_A = p_B$, the value of the $z$-test statistic is ________. (Rounded off to two decimal places)",
       "optionsEn": [],
-      "explanationEn": "Here $\\hat{p}_A = 0.60$, $\\hat{p}_B = 0.40$, and pooled proportion $\\hat{p} = \\\\frac{60 + 40}{200} = 0.50$. The pooled standard error is $\\sqrt{0.5(0.5)\\left(\\\\frac{1}{100} + \\\\frac{1}{100}\\\\right)} = \\sqrt{0.005} \\approx 0.07071$. Thus $z = \\\\frac{0.60 - 0.40}{0.07071} = 2\\sqrt{2} \\approx 2.83$."
+      "explanationEn": "Here $\\hat{p}_A = 0.60$, $\\hat{p}_B = 0.40$, and pooled proportion $\\hat{p} = \\frac{60 + 40}{200} = 0.50$. The pooled standard error is $\\sqrt{0.5(0.5)\\left(\\frac{1}{100} + \\frac{1}{100}\\right)} = \\sqrt{0.005} \\approx 0.07071$. Thus $z = \\frac{0.60 - 0.40}{0.07071} = 2\\sqrt{2} \\approx 2.83$."
     },
     {
       "questionId": "gate_da_topic_probability_statistics_01_q20",
@@ -586,9 +586,9 @@
       "correct_indices": [],
       "natMin": 14.32,
       "natMax": 14.34,
-      "questionTextEn": "Let $X \\sim \\\\text{Uniform}(0, 4)$. Given $X = x$, the random variable $Y$ follows $\\mathcal{N}(2x + 1, 9)$ (mean $2x + 1$ and variance $9$). The unconditional variance $\\\\text{Var}(Y)$ is ________. (Rounded off to two decimal places)",
+      "questionTextEn": "Let $X \\sim \\text{Uniform}(0, 4)$. Given $X = x$, the random variable $Y$ follows $\\mathcal{N}(2x + 1, 9)$ (mean $2x + 1$ and variance $9$). The unconditional variance $\\text{Var}(Y)$ is ________. (Rounded off to two decimal places)",
       "optionsEn": [],
-      "explanationEn": "By the Law of Total Variance, $\\\\text{Var}(Y) = E[\\\\text{Var}(Y \\mid X)] + \\\\text{Var}(E[Y \\mid X]) = E[9] + \\\\text{Var}(2X + 1) = 9 + 4\\\\text{Var}(X)$. Since $\\\\text{Var}(X) = \\\\frac{4^2}{12} = \\\\frac{4}{3}$, $\\\\text{Var}(Y) = 9 + \\\\frac{16}{3} = \\\\frac{43}{3} \\approx 14.33$."
+      "explanationEn": "By the Law of Total Variance, $\\text{Var}(Y) = E[\\text{Var}(Y \\mid X)] + \\text{Var}(E[Y \\mid X]) = E[9] + \\text{Var}(2X + 1) = 9 + 4\\text{Var}(X)$. Since $\\text{Var}(X) = \\frac{4^2}{12} = \\frac{4}{3}$, $\\text{Var}(Y) = 9 + \\frac{16}{3} = \\frac{43}{3} \\approx 14.33$."
     }
   ],
   "partId": "part_02_prob_stat",

@@ -243,7 +243,7 @@
         "Both statements together are sufficient, but neither statement alone is sufficient.",
         "Both statements together are still not sufficient."
       ],
-      "explanationEn": "Statement I alone allows $n = 4$ (not divisible by $12$) or $n = 12$ (divisible). Statement II alone allows $n = 6$ (not divisible) or $n = 12$ (divisible). Together, $n$ is divisible by $\\\\text{lcm}(4, 6) = 12$, which uniquely answers 'Yes'. Option (C) is correct."
+      "explanationEn": "Statement I alone allows $n = 4$ (not divisible by $12$) or $n = 12$ (divisible). Statement II alone allows $n = 6$ (not divisible) or $n = 12$ (divisible). Together, $n$ is divisible by $\\text{lcm}(4, 6) = 12$, which uniquely answers 'Yes'. Option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q08",
@@ -266,14 +266,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Two trains of lengths $180\\\\text{ m}$ and $220\\\\text{ m}$ travel on parallel tracks in opposite directions at speeds of $54\\\\text{ km/h}$ and $90\\\\text{ km/h}$, respectively. How many seconds do they take to completely cross each other from the instant their fronts meet?",
+      "questionTextEn": "Two trains of lengths $180\\text{ m}$ and $220\\text{ m}$ travel on parallel tracks in opposite directions at speeds of $54\\text{ km/h}$ and $90\\text{ km/h}$, respectively. How many seconds do they take to completely cross each other from the instant their fronts meet?",
       "optionsEn": [
-        "$8\\\\text{ s}$",
-        "$9\\\\text{ s}$",
-        "$10\\\\text{ s}$",
-        "$12\\\\text{ s}$"
+        "$8\\text{ s}$",
+        "$9\\text{ s}$",
+        "$10\\text{ s}$",
+        "$12\\text{ s}$"
       ],
-      "explanationEn": "Relative speed $= 54 + 90 = 144\\\\text{ km/h} = 144 \\\\times \\\\frac{5}{18} = 40\\\\text{ m/s}$. Total distance to clear $= 180 + 220 = 400\\\\text{ m}$. Time $= \\\\frac{400}{40} = 10\\\\text{ s}$. Option (C) is correct."
+      "explanationEn": "Relative speed $= 54 + 90 = 144\\text{ km/h} = 144 \\times \\frac{5}{18} = 40\\text{ m/s}$. Total distance to clear $= 180 + 220 = 400\\text{ m}$. Time $= \\frac{400}{40} = 10\\text{ s}$. Option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q09",
@@ -303,7 +303,7 @@
         "$540$",
         "$480$"
       ],
-      "explanationEn": "VECTOR has $4$ distinct consonants (V, C, T, R) and $2$ distinct vowels (E, O). First arrange the $4$ consonants in $4! = 24$ ways, creating $5$ gaps. Place the $2$ vowels in $2$ of these $5$ gaps in $P(5, 2) = 20$ ways. Total $= 24 \\\\times 20 = 480$. Option (D) is correct."
+      "explanationEn": "VECTOR has $4$ distinct consonants (V, C, T, R) and $2$ distinct vowels (E, O). First arrange the $4$ consonants in $4! = 24$ ways, creating $5$ gaps. Place the $2$ vowels in $2$ of these $5$ gaps in $P(5, 2) = 20$ ways. Total $= 24 \\times 20 = 480$. Option (D) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q10",
@@ -333,7 +333,7 @@
         "$30$",
         "$36$"
       ],
-      "explanationEn": "Prime factorization: $1800 = 2^3 \\\\times 3^2 \\\\times 5^2$. For a divisor $2^a 3^b 5^c$ to be even, $a \\in \\{1, 2, 3\\}$ ($3$ choices), $b \\in \\{0, 1, 2\\}$ ($3$ choices), and $c \\in \\{0, 1, 2\\}$ ($3$ choices). Total even divisors $= 3 \\\\times 3 \\\\times 3 = 27$. Option (B) is correct."
+      "explanationEn": "Prime factorization: $1800 = 2^3 \\times 3^2 \\times 5^2$. For a divisor $2^a 3^b 5^c$ to be even, $a \\in \\{1, 2, 3\\}$ ($3$ choices), $b \\in \\{0, 1, 2\\}$ ($3$ choices), and $c \\in \\{0, 1, 2\\}$ ($3$ choices). Total even divisors $= 3 \\times 3 \\times 3 = 27$. Option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q11",
@@ -386,14 +386,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In an SVM with the Radial Basis Function (RBF) kernel $K(\\mathbf{x}, \\mathbf{z}) = \\exp(-\\gamma \\|\\mathbf{x} - \\mathbf{z}\\|_2^2)$, what happens when $\\gamma > 0$ is made extremely large ($\\gamma \\\\to \\infty$)?",
+      "questionTextEn": "In an SVM with the Radial Basis Function (RBF) kernel $K(\\mathbf{x}, \\mathbf{z}) = \\exp(-\\gamma \\|\\mathbf{x} - \\mathbf{z}\\|_2^2)$, what happens when $\\gamma > 0$ is made extremely large ($\\gamma \\to \\infty$)?",
       "optionsEn": [
         "The decision boundary becomes strictly linear.",
         "The kernel matrix approaches the all-ones matrix $\\mathbf{1}\\mathbf{1}^T$.",
         "Each support vector influences only a tiny neighborhood around itself, increasing the risk of overfitting.",
         "The model exhibits extremely high bias and low variance."
       ],
-      "explanationEn": "As $\\gamma \\\\to \\infty$, $K(\\mathbf{x}, \\mathbf{z}) \\\\to 0$ for all $\\mathbf{x} \\neq \\mathbf{z}$ and $1$ when $\\mathbf{x} = \\mathbf{z}$, so the Gram matrix approaches $\\mathbf{I}$. The classifier memorizes tiny islands around training points, causing severe overfitting (low bias, high variance). Hence, option (C) is correct."
+      "explanationEn": "As $\\gamma \\to \\infty$, $K(\\mathbf{x}, \\mathbf{z}) \\to 0$ for all $\\mathbf{x} \\neq \\mathbf{z}$ and $1$ when $\\mathbf{x} = \\mathbf{z}$, so the Gram matrix approaches $\\mathbf{I}$. The classifier memorizes tiny islands around training points, causing severe overfitting (low bias, high variance). Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q13",
@@ -416,7 +416,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A real symmetric $3 \\\\times 3$ matrix has distinct eigenvalues $\\lambda_1 = 5$ and $\\lambda_2 = -1$ with corresponding eigenvectors $\\mathbf{v}_1 = (1, 2, -1)^T$ and $\\mathbf{v}_2 = (2, k, 4)^T$. What is the value of $k$?",
+      "questionTextEn": "A real symmetric $3 \\times 3$ matrix has distinct eigenvalues $\\lambda_1 = 5$ and $\\lambda_2 = -1$ with corresponding eigenvectors $\\mathbf{v}_1 = (1, 2, -1)^T$ and $\\mathbf{v}_2 = (2, k, 4)^T$. What is the value of $k$?",
       "optionsEn": [
         "$1$",
         "$-1$",
@@ -446,14 +446,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "What is the maximum possible variance of a $\\\\text{Bernoulli}(p)$ random variable over all $p \\in [0, 1]$?",
+      "questionTextEn": "What is the maximum possible variance of a $\\text{Bernoulli}(p)$ random variable over all $p \\in [0, 1]$?",
       "optionsEn": [
         "$0.50$",
         "$1.00$",
         "$0.25$",
         "$0.75$"
       ],
-      "explanationEn": "For $X \\sim \\\\text{Bernoulli}(p)$, $\\\\text{Var}(X) = p(1 - p) = \\\\frac{1}{4} - \\left(p - \\\\frac{1}{2}\\\\right)^2$, which attains its maximum value of $0.25$ at $p = 0.5$. Option (C) is correct."
+      "explanationEn": "For $X \\sim \\text{Bernoulli}(p)$, $\\text{Var}(X) = p(1 - p) = \\frac{1}{4} - \\left(p - \\frac{1}{2}\\right)^2$, which attains its maximum value of $0.25$ at $p = 0.5$. Option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q15",
@@ -506,14 +506,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "When Newton's method is used to find a stationary point of a twice-differentiable function $f: \\mathbb{R} \\\\to \\mathbb{R}$, the update rule from $x_k$ to $x_{k+1}$ (assuming $f''(x_k) \\neq 0$) is:",
+      "questionTextEn": "When Newton's method is used to find a stationary point of a twice-differentiable function $f: \\mathbb{R} \\to \\mathbb{R}$, the update rule from $x_k$ to $x_{k+1}$ (assuming $f''(x_k) \\neq 0$) is:",
       "optionsEn": [
-        "$x_{k+1} = x_k - \\\\frac{f'(x_k)}{f''(x_k)}$",
-        "$x_{k+1} = x_k - \\\\frac{f(x_k)}{f'(x_k)}$",
-        "$x_{k+1} = x_k + \\\\frac{f'(x_k)}{f''(x_k)}$",
-        "$x_{k+1} = x_k - \\\\frac{f''(x_k)}{f'(x_k)}$"
+        "$x_{k+1} = x_k - \\frac{f'(x_k)}{f''(x_k)}$",
+        "$x_{k+1} = x_k - \\frac{f(x_k)}{f'(x_k)}$",
+        "$x_{k+1} = x_k + \\frac{f'(x_k)}{f''(x_k)}$",
+        "$x_{k+1} = x_k - \\frac{f''(x_k)}{f'(x_k)}$"
       ],
-      "explanationEn": "Finding a stationary point means solving $f'(x) = 0$. Applying Newton's root-finding formula to $g(x) = f'(x)$ gives $x_{k+1} = x_k - \\\\frac{f'(x_k)}{f''(x_k)}$. Hence, option (A) is correct."
+      "explanationEn": "Finding a stationary point means solving $f'(x) = 0$. Applying Newton's root-finding formula to $g(x) = f'(x)$ gives $x_{k+1} = x_k - \\frac{f'(x_k)}{f''(x_k)}$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q17",
@@ -536,7 +536,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $\\mathbf{X} \\in \\mathbb{R}^{n \\\\times p}$ be a design matrix with $p > n$. For Ridge regression with regularization parameter $\\lambda > 0$, the closed-form solution is $\\hat{\\mathbf{w}}_{\\\\text{ridge}} = (\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I}_p)^{-1}\\mathbf{X}^T\\mathbf{y}$. Why is the matrix $(\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I}_p)$ always invertible?",
+      "questionTextEn": "Let $\\mathbf{X} \\in \\mathbb{R}^{n \\times p}$ be a design matrix with $p > n$. For Ridge regression with regularization parameter $\\lambda > 0$, the closed-form solution is $\\hat{\\mathbf{w}}_{\\text{ridge}} = (\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I}_p)^{-1}\\mathbf{X}^T\\mathbf{y}$. Why is the matrix $(\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I}_p)$ always invertible?",
       "optionsEn": [
         "Because $\\mathbf{X}^T\\mathbf{X}$ is positive semidefinite and adding $\\lambda \\mathbf{I}_p$ with $\\lambda > 0$ makes all eigenvalues strictly positive.",
         "Because $\\mathbf{X}^T\\mathbf{X}$ is always full rank when $p > n$.",
@@ -566,7 +566,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $A \\in \\mathbb{R}^{4 \\\\times 3}$ have singular values $\\sigma_1 = 7, \\sigma_2 = 3, \\sigma_3 = 1$. What is the spectral norm error $\\|A - A_1\\|_2$ of the best rank-$1$ approximation $A_1$ to $A$?",
+      "questionTextEn": "Let $A \\in \\mathbb{R}^{4 \\times 3}$ have singular values $\\sigma_1 = 7, \\sigma_2 = 3, \\sigma_3 = 1$. What is the spectral norm error $\\|A - A_1\\|_2$ of the best rank-$1$ approximation $A_1$ to $A$?",
       "optionsEn": [
         "$3$",
         "$1$",
@@ -626,14 +626,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Evaluate $\\lim_{x \\\\to 0} \\\\frac{e^{3x} - 1 - 3x}{x^2}$.",
+      "questionTextEn": "Evaluate $\\lim_{x \\to 0} \\frac{e^{3x} - 1 - 3x}{x^2}$.",
       "optionsEn": [
         "$0$",
-        "$\\\\frac{3}{2}$",
+        "$\\frac{3}{2}$",
         "$3$",
-        "$\\\\frac{9}{2}$"
+        "$\\frac{9}{2}$"
       ],
-      "explanationEn": "Using the Taylor expansion $e^{3x} = 1 + 3x + \\\\frac{9x^2}{2} + O(x^3)$, the numerator is $\\\\frac{9x^2}{2} + O(x^3)$. Dividing by $x^2$ and taking $x \\\\to 0$ yields $\\\\frac{9}{2}$. Hence, option (D) is correct."
+      "explanationEn": "Using the Taylor expansion $e^{3x} = 1 + 3x + \\frac{9x^2}{2} + O(x^3)$, the numerator is $\\frac{9x^2}{2} + O(x^3)$. Dividing by $x^2$ and taking $x \\to 0$ yields $\\frac{9}{2}$. Hence, option (D) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q21",
@@ -656,14 +656,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In a Pearson chi-squared test of independence applied to a $4 \\\\times 5$ contingency table, what is the number of degrees of freedom of the asymptotic chi-squared distribution under the null hypothesis?",
+      "questionTextEn": "In a Pearson chi-squared test of independence applied to a $4 \\times 5$ contingency table, what is the number of degrees of freedom of the asymptotic chi-squared distribution under the null hypothesis?",
       "optionsEn": [
         "$12$",
         "$15$",
         "$19$",
         "$20$"
       ],
-      "explanationEn": "For an $r \\\\times c$ contingency table, the degrees of freedom are $(r - 1)(c - 1) = (4 - 1)(5 - 1) = 12$. Option (A) is correct."
+      "explanationEn": "For an $r \\times c$ contingency table, the degrees of freedom are $(r - 1)(c - 1) = (4 - 1)(5 - 1) = 12$. Option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q22",
@@ -748,14 +748,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $\\mathbf{X} \\in \\mathbb{R}^{n \\\\times d}$ be a zero-centered data matrix with sample covariance matrix $\\mathbf{S} = \\\\frac{1}{n}\\mathbf{X}^T\\mathbf{X}$. Which of the following statements about Principal Component Analysis (PCA) is/are TRUE?",
+      "questionTextEn": "Let $\\mathbf{X} \\in \\mathbb{R}^{n \\times d}$ be a zero-centered data matrix with sample covariance matrix $\\mathbf{S} = \\frac{1}{n}\\mathbf{X}^T\\mathbf{X}$. Which of the following statements about Principal Component Analysis (PCA) is/are TRUE?",
       "optionsEn": [
         "Projecting onto the top-$k$ eigenvectors of $\\mathbf{S}$ minimizes the mean squared reconstruction error among all rank-$k$ orthogonal projections.",
         "The transformed features (principal component scores) are mutually uncorrelated.",
         "PCA always finds the directions that maximize class separation for supervised classification.",
         "All eigenvalues of $\\mathbf{S}$ are strictly positive even when $n < d$."
       ],
-      "explanationEn": "PCA simultaneously maximizes projected variance and minimizes squared reconstruction error (A true), and the diagonalization $\\mathbf{V}^T\\mathbf{S}\\mathbf{V} = \\\\boldsymbol{\\Lambda}$ makes scores uncorrelated (B true). PCA is unsupervised and ignores class labels (C false), and when $n < d$, $\\\\text{rank}(\\mathbf{S}) \\le n-1 < d$, so some eigenvalues are $0$ (D false). Hence, options (A) and (B) are correct."
+      "explanationEn": "PCA simultaneously maximizes projected variance and minimizes squared reconstruction error (A true), and the diagonalization $\\mathbf{V}^T\\mathbf{S}\\mathbf{V} = \\boldsymbol{\\Lambda}$ makes scores uncorrelated (B true). PCA is unsupervised and ignores class labels (C false), and when $n < d$, $\\text{rank}(\\mathbf{S}) \\le n-1 < d$, so some eigenvalues are $0$ (D false). Hence, options (A) and (B) are correct."
     },
     {
       "questionId": "gate_da_mock_04_q25",
@@ -782,7 +782,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $A \\in \\mathbb{R}^{n \\\\times n}$ be a real symmetric matrix. Which of the following statements is/are **ALWAYS** true?",
+      "questionTextEn": "Let $A \\in \\mathbb{R}^{n \\times n}$ be a real symmetric matrix. Which of the following statements is/are **ALWAYS** true?",
       "optionsEn": [
         "All eigenvalues of $A$ are real",
         "$A$ is orthogonally diagonalizable",
@@ -848,7 +848,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $f: \\mathbb{R} \\\\to \\mathbb{R}$ be differentiable everywhere. Which of the following statements is/are **ALWAYS** true?",
+      "questionTextEn": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be differentiable everywhere. Which of the following statements is/are **ALWAYS** true?",
       "optionsEn": [
         "If $f'(x) > 0$ for all $x \\in \\mathbb{R}$, then $f$ is strictly increasing on $\\mathbb{R}$",
         "If $f$ is strictly increasing on $\\mathbb{R}$, then $f'(x) > 0$ for all $x \\in \\mathbb{R}$",
@@ -884,10 +884,10 @@
       "natMax": null,
       "questionTextEn": "For any two random variables $X$ and $Y$ with finite, strictly positive variances, which of the following statements is/are ALWAYS true?",
       "optionsEn": [
-        "$|\\\\text{Cov}(X, Y)| \\le \\sqrt{\\\\text{Var}(X)\\\\text{Var}(Y)}$",
-        "If $X$ and $Y$ are independent, then $\\\\text{Cov}(X, Y) = 0$.",
-        "If $\\\\text{Cov}(X, Y) = 0$, then $X$ and $Y$ are independent.",
-        "$\\\\text{Var}(X + Y) = \\\\text{Var}(X) + \\\\text{Var}(Y) + 2\\\\text{Cov}(X, Y)$"
+        "$|\\text{Cov}(X, Y)| \\le \\sqrt{\\text{Var}(X)\\text{Var}(Y)}$",
+        "If $X$ and $Y$ are independent, then $\\text{Cov}(X, Y) = 0$.",
+        "If $\\text{Cov}(X, Y) = 0$, then $X$ and $Y$ are independent.",
+        "$\\text{Var}(X + Y) = \\text{Var}(X) + \\text{Var}(Y) + 2\\text{Cov}(X, Y)$"
       ],
       "explanationEn": "(A) is Cauchy-Schwarz (true). (B) Independence implies zero covariance (true). (C) Zero covariance does NOT imply independence (e.g., $X \\sim N(0,1), Y = X^2$; false). (D) Standard variance-of-sum identity (true). Hence (A), (B), and (D) are correct."
     },
@@ -944,7 +944,7 @@
       "natMax": 0.25,
       "questionTextEn": "To estimate $P(Q = 1 \\mid E = 1)$ using Rejection Sampling, $1000$ independent samples are drawn from a Bayesian network. Exactly $200$ samples satisfy $E = 1$, and among those $200$ samples, $50$ also satisfy $Q = 1$. The Rejection Sampling estimate of $P(Q = 1 \\mid E = 1)$ is ________ (rounded off to two decimal places).",
       "optionsEn": [],
-      "explanationEn": "Rejection sampling discards the $800$ samples inconsistent with $E=1$ and computes the empirical fraction among the $200$ accepted samples: $\\hat{P}(Q=1 \\mid E=1) = \\\\frac{50}{200} = 0.25$."
+      "explanationEn": "Rejection sampling discards the $800$ samples inconsistent with $E=1$ and computes the empirical fraction among the $200$ accepted samples: $\\hat{P}(Q=1 \\mid E=1) = \\frac{50}{200} = 0.25$."
     },
     {
       "questionId": "gate_da_mock_04_q31",
@@ -963,7 +963,7 @@
       "correct_indices": [],
       "natMin": 2.0,
       "natMax": 2.0,
-      "questionTextEn": "A zero-centered dataset in $\\mathbb{R}^4$ has sample covariance matrix $\\mathbf{S} = \\\\frac{1}{n}\\mathbf{X}^T\\mathbf{X}$ with eigenvalues $12.5, 5.5, 1.4,$ and $0.6$. If the data is projected onto the top $2$ principal components, the average squared reconstruction error $\\\\frac{1}{n}\\sum_{i=1}^n \\|\\mathbf{x}_i - \\hat{\\mathbf{x}}_i\\|_2^2$ is ________ (answer in integer).",
+      "questionTextEn": "A zero-centered dataset in $\\mathbb{R}^4$ has sample covariance matrix $\\mathbf{S} = \\frac{1}{n}\\mathbf{X}^T\\mathbf{X}$ with eigenvalues $12.5, 5.5, 1.4,$ and $0.6$. If the data is projected onto the top $2$ principal components, the average squared reconstruction error $\\frac{1}{n}\\sum_{i=1}^n \\|\\mathbf{x}_i - \\hat{\\mathbf{x}}_i\\|_2^2$ is ________ (answer in integer).",
       "optionsEn": [],
       "explanationEn": "The mean squared reconstruction error when retaining the top $k$ principal components equals the sum of the discarded eigenvalues: $\\lambda_3 + \\lambda_4 = 1.4 + 0.6 = 2.0$."
     },
@@ -1005,7 +1005,7 @@
       "correct_indices": [],
       "natMin": 36.0,
       "natMax": 36.0,
-      "questionTextEn": "If the eigenvalues of a $3 \\\\times 3$ matrix $A$ are $2, -1,$ and $4$, then the trace of $A^2 + 3A$ is ________ (Answer in integer).",
+      "questionTextEn": "If the eigenvalues of a $3 \\times 3$ matrix $A$ are $2, -1,$ and $4$, then the trace of $A^2 + 3A$ is ________ (Answer in integer).",
       "optionsEn": [],
       "explanationEn": "The eigenvalues of $A^2 + 3A$ are $\\lambda^2 + 3\\lambda$: for $\\lambda = 2$, $4 + 6 = 10$; for $\\lambda = -1$, $1 - 3 = -2$; for $\\lambda = 4$, $16 + 12 = 28$. Their sum equals the trace: $10 + (-2) + 28 = 36$."
     },
@@ -1028,7 +1028,7 @@
       "natMax": 1.095,
       "questionTextEn": "Using the degree-$2$ Taylor polynomial of $f(x) = \\sqrt{1 + x}$ centered at $x = 0$, the approximate value of $\\sqrt{1.2}$ is ________ (Rounded off to three decimal places).",
       "optionsEn": [],
-      "explanationEn": "The degree-$2$ Maclaurin polynomial of $(1 + x)^{1/2}$ is $P_2(x) = 1 + \\\\frac{1}{2}x - \\\\frac{1}{8}x^2$. Evaluating at $x = 0.2$ gives $1 + 0.1 - \\\\frac{0.04}{8} = 1.1 - 0.005 = 1.095$."
+      "explanationEn": "The degree-$2$ Maclaurin polynomial of $(1 + x)^{1/2}$ is $P_2(x) = 1 + \\frac{1}{2}x - \\frac{1}{8}x^2$. Evaluating at $x = 0.2$ gives $1 + 0.1 - \\frac{0.04}{8} = 1.1 - 0.005 = 1.095$."
     },
     {
       "questionId": "gate_da_mock_04_q35",
@@ -1047,9 +1047,9 @@
       "correct_indices": [],
       "natMin": 72.0,
       "natMax": 72.0,
-      "questionTextEn": "Let $X$ and $Y$ be independent random variables with $\\\\text{Var}(X) = 4$ and $\\\\text{Var}(Y) = 9$. The value of $\\\\text{Var}(3X - 2Y + 5)$ is ________. (Answer in integer)",
+      "questionTextEn": "Let $X$ and $Y$ be independent random variables with $\\text{Var}(X) = 4$ and $\\text{Var}(Y) = 9$. The value of $\\text{Var}(3X - 2Y + 5)$ is ________. (Answer in integer)",
       "optionsEn": [],
-      "explanationEn": "Since $X$ and $Y$ are independent and additive constants do not affect variance, $\\\\text{Var}(3X - 2Y + 5) = 3^2 \\\\text{Var}(X) + (-2)^2 \\\\text{Var}(Y) = 9(4) + 4(9) = 72$."
+      "explanationEn": "Since $X$ and $Y$ are independent and additive constants do not affect variance, $\\text{Var}(3X - 2Y + 5) = 3^2 \\text{Var}(X) + (-2)^2 \\text{Var}(Y) = 9(4) + 4(9) = 72$."
     },
     {
       "questionId": "gate_da_mock_04_q36",
@@ -1102,14 +1102,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider a Bayesian network with four variables $A, B, C, D$ and directed edges $A \\\\to C$, $B \\\\to C$, and $C \\\\to D$. Suppose only variable $D$ is observed (and $C$ is unobserved). Which statement about the relationship between $A$ and $B$ given $D$ is TRUE?",
+      "questionTextEn": "Consider a Bayesian network with four variables $A, B, C, D$ and directed edges $A \\to C$, $B \\to C$, and $C \\to D$. Suppose only variable $D$ is observed (and $C$ is unobserved). Which statement about the relationship between $A$ and $B$ given $D$ is TRUE?",
       "optionsEn": [
         "$A$ and $B$ are d-separated given $D$ because $C$ itself is not observed.",
         "$A$ and $B$ are marginally dependent, and observing $D$ makes them independent.",
-        "$A$ and $B$ are NOT d-separated given $D$, because observing a descendant of collider $C$ activates the path $A \\\\to C \\leftarrow B$.",
+        "$A$ and $B$ are NOT d-separated given $D$, because observing a descendant of collider $C$ activates the path $A \\to C \\leftarrow B$.",
         "$A$ and $B$ are conditionally independent given $D$ only if $P(D \\mid C)$ is deterministic."
       ],
-      "explanationEn": "A collider triple $A \\\\to C \\leftarrow B$ is activated whenever the collider $C$ **or any of its descendants** (here $D$) is in the evidence set. Thus $A$ and $B$ become conditionally dependent given $D$. Hence, option (C) is correct."
+      "explanationEn": "A collider triple $A \\to C \\leftarrow B$ is activated whenever the collider $C$ **or any of its descendants** (here $D$) is in the evidence set. Thus $A$ and $B$ become conditionally dependent given $D$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q38",
@@ -1132,7 +1132,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider the function $f(x) = \\\\begin{cases} x^2, & x \\le 1 \\\\ ax + b, & x > 1 \\end{cases}$. For what values of $(a, b)$ is $f$ differentiable at $x = 1$?",
+      "questionTextEn": "Consider the function $f(x) = \\begin{cases} x^2, & x \\le 1 \\\\ ax + b, & x > 1 \\end{cases}$. For what values of $(a, b)$ is $f$ differentiable at $x = 1$?",
       "optionsEn": [
         "$(2, -1)$",
         "$(2, 1)$",
@@ -1252,14 +1252,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A fair six-sided die is rolled once, showing outcome $N \\in \\{1, 2, 3, 4, 5, 6\\}$. A fair coin is then tossed $N$ times independently, and $H$ denotes the total number of heads obtained. What is $\\\\text{Var}(H)$?",
+      "questionTextEn": "A fair six-sided die is rolled once, showing outcome $N \\in \\{1, 2, 3, 4, 5, 6\\}$. A fair coin is then tossed $N$ times independently, and $H$ denotes the total number of heads obtained. What is $\\text{Var}(H)$?",
       "optionsEn": [
         "$77/48$",
         "$35/48$",
         "$7/8$",
         "$49/24$"
       ],
-      "explanationEn": "Given $N$, $H \\mid N \\sim \\\\text{Binomial}(N, 0.5)$, so $E[H \\mid N] = \\\\frac{N}{2}$ and $\\\\text{Var}(H \\mid N) = \\\\frac{N}{4}$. Since $E[N] = \\\\frac{7}{2}$ and $\\\\text{Var}(N) = \\\\frac{6^2 - 1}{12} = \\\\frac{35}{12}$, by the Law of Total Variance: $\\\\text{Var}(H) = E\\left[\\\\frac{N}{4}\\\\right] + \\\\text{Var}\\left(\\\\frac{N}{2}\\\\right) = \\\\frac{7}{8} + \\\\frac{35}{48} = \\\\frac{77}{48}$. Option (A) is correct."
+      "explanationEn": "Given $N$, $H \\mid N \\sim \\text{Binomial}(N, 0.5)$, so $E[H \\mid N] = \\frac{N}{2}$ and $\\text{Var}(H \\mid N) = \\frac{N}{4}$. Since $E[N] = \\frac{7}{2}$ and $\\text{Var}(N) = \\frac{6^2 - 1}{12} = \\frac{35}{12}$, by the Law of Total Variance: $\\text{Var}(H) = E\\left[\\frac{N}{4}\\right] + \\text{Var}\\left(\\frac{N}{2}\\right) = \\frac{7}{8} + \\frac{35}{48} = \\frac{77}{48}$. Option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q43",
@@ -1282,14 +1282,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $A \\in \\mathbb{R}^{p \\\\times p}$ and $D \\in \\mathbb{R}^{q \\\\times q}$ be invertible matrices, and $B \\in \\mathbb{R}^{p \\\\times q}$. What is the inverse of the partitioned matrix $M = \\\\begin{bmatrix} A & B \\\\ 0 & D \\end{bmatrix}$?",
+      "questionTextEn": "Let $A \\in \\mathbb{R}^{p \\times p}$ and $D \\in \\mathbb{R}^{q \\times q}$ be invertible matrices, and $B \\in \\mathbb{R}^{p \\times q}$. What is the inverse of the partitioned matrix $M = \\begin{bmatrix} A & B \\\\ 0 & D \\end{bmatrix}$?",
       "optionsEn": [
-        "$\\\\begin{bmatrix} A^{-1} & A^{-1}BD^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$",
-        "$\\\\begin{bmatrix} A^{-1} & -A^{-1}BD^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$",
-        "$\\\\begin{bmatrix} A^{-1} & -D^{-1}BA^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$",
-        "$\\\\begin{bmatrix} A^{-1} & -B^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$"
+        "$\\begin{bmatrix} A^{-1} & A^{-1}BD^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$",
+        "$\\begin{bmatrix} A^{-1} & -A^{-1}BD^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$",
+        "$\\begin{bmatrix} A^{-1} & -D^{-1}BA^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$",
+        "$\\begin{bmatrix} A^{-1} & -B^{-1} \\\\ 0 & D^{-1} \\end{bmatrix}$"
       ],
-      "explanationEn": "Direct block multiplication confirms $\\\\begin{bmatrix} A & B \\\\ 0 & D \\end{bmatrix}\\\\begin{bmatrix} A^{-1} & -A^{-1}BD^{-1} \\\\ 0 & D^{-1} \\end{bmatrix} = \\\\begin{bmatrix} I_p & -BD^{-1} + BD^{-1} \\\\ 0 & I_q \\end{bmatrix} = I_{p+q}$. Hence, option (B) is correct."
+      "explanationEn": "Direct block multiplication confirms $\\begin{bmatrix} A & B \\\\ 0 & D \\end{bmatrix}\\begin{bmatrix} A^{-1} & -A^{-1}BD^{-1} \\\\ 0 & D^{-1} \\end{bmatrix} = \\begin{bmatrix} I_p & -BD^{-1} + BD^{-1} \\\\ 0 & I_q \\end{bmatrix} = I_{p+q}$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q44",
@@ -1312,14 +1312,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "An ordinary least squares (OLS) simple linear regression model $\\hat{y} = \\\\beta_0 + \\\\beta_1 x$ is fitted to the four points $(0, 1), (1, 2), (2, 2), (3, 5)$. Which one of the following gives the optimal parameters $(\\hat{\\\\beta}_0, \\hat{\\\\beta}_1)$?",
+      "questionTextEn": "An ordinary least squares (OLS) simple linear regression model $\\hat{y} = \\beta_0 + \\beta_1 x$ is fitted to the four points $(0, 1), (1, 2), (2, 2), (3, 5)$. Which one of the following gives the optimal parameters $(\\hat{\\beta}_0, \\hat{\\beta}_1)$?",
       "optionsEn": [
         "$(0.5, 1.3)$",
         "$(0.7, 1.2)$",
         "$(1.0, 1.0)$",
         "$(0.8, 1.2)$"
       ],
-      "explanationEn": "Compute $\\\\bar{x} = 1.5$ and $\\\\bar{y} = 2.5$. Then $\\sum(x_i - \\\\bar{x})^2 = (-1.5)^2 + (-0.5)^2 + (0.5)^2 + (1.5)^2 = 5.0$, and $\\sum(x_i - \\\\bar{x})(y_i - \\\\bar{y}) = (-1.5)(-1.5) + (-0.5)(-0.5) + (0.5)(-0.5) + (1.5)(2.5) = 2.25 + 0.25 - 0.25 + 3.75 = 6.0$. Thus $\\hat{\\\\beta}_1 = 6.0 / 5.0 = 1.2$ and $\\hat{\\\\beta}_0 = 2.5 - 1.2(1.5) = 0.7$. Hence, option (B) is correct."
+      "explanationEn": "Compute $\\bar{x} = 1.5$ and $\\bar{y} = 2.5$. Then $\\sum(x_i - \\bar{x})^2 = (-1.5)^2 + (-0.5)^2 + (0.5)^2 + (1.5)^2 = 5.0$, and $\\sum(x_i - \\bar{x})(y_i - \\bar{y}) = (-1.5)(-1.5) + (-0.5)(-0.5) + (0.5)(-0.5) + (1.5)(2.5) = 2.25 + 0.25 - 0.25 + 3.75 = 6.0$. Thus $\\hat{\\beta}_1 = 6.0 / 5.0 = 1.2$ and $\\hat{\\beta}_0 = 2.5 - 1.2(1.5) = 0.7$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q45",
@@ -1342,14 +1342,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X_1, X_2, X_3, X_4$ be i.i.d. $\\\\text{Uniform}(0, 1)$ random variables, and let $M = \\max(X_1, X_2, X_3, X_4)$. What is $E[M]$?",
+      "questionTextEn": "Let $X_1, X_2, X_3, X_4$ be i.i.d. $\\text{Uniform}(0, 1)$ random variables, and let $M = \\max(X_1, X_2, X_3, X_4)$. What is $E[M]$?",
       "optionsEn": [
         "$0.75$",
         "$0.80$",
         "$0.85$",
         "$0.90$"
       ],
-      "explanationEn": "For $0 \\le x \\le 1$, $F_M(x) = P(M \\le x) = \\prod_{i=1}^4 P(X_i \\le x) = x^4$, so $f_M(x) = 4x^3$. Thus $E[M] = \\int_0^1 x(4x^3)\\,dx = \\\\frac{4}{5} = 0.80$. Option (B) is correct."
+      "explanationEn": "For $0 \\le x \\le 1$, $F_M(x) = P(M \\le x) = \\prod_{i=1}^4 P(X_i \\le x) = x^4$, so $f_M(x) = 4x^3$. Thus $E[M] = \\int_0^1 x(4x^3)\\,dx = \\frac{4}{5} = 0.80$. Option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q46",
@@ -1372,14 +1372,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In multiple linear regression $\\hat{\\mathbf{y}} = \\mathbf{H}\\mathbf{y}$ with full-column-rank design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\\\times p}$ ($n > p$) and hat matrix $\\mathbf{H} = \\mathbf{X}(\\mathbf{X}^T\\mathbf{X})^{-1}\\mathbf{X}^T$, what is the trace of $(\\mathbf{I}_n - \\mathbf{H})$?",
+      "questionTextEn": "In multiple linear regression $\\hat{\\mathbf{y}} = \\mathbf{H}\\mathbf{y}$ with full-column-rank design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\times p}$ ($n > p$) and hat matrix $\\mathbf{H} = \\mathbf{X}(\\mathbf{X}^T\\mathbf{X})^{-1}\\mathbf{X}^T$, what is the trace of $(\\mathbf{I}_n - \\mathbf{H})$?",
       "optionsEn": [
         "$p$",
         "$n - p$",
         "$n$",
         "$p - 1$"
       ],
-      "explanationEn": "Using cyclic invariance of trace, $\\\\text{tr}(\\mathbf{H}) = \\\\text{tr}(\\mathbf{X}(\\mathbf{X}^T\\mathbf{X})^{-1}\\mathbf{X}^T) = \\\\text{tr}((\\mathbf{X}^T\\mathbf{X})^{-1}\\mathbf{X}^T\\mathbf{X}) = \\\\text{tr}(\\mathbf{I}_p) = p$. Therefore, $\\\\text{tr}(\\mathbf{I}_n - \\mathbf{H}) = \\\\text{tr}(\\mathbf{I}_n) - \\\\text{tr}(\\mathbf{H}) = n - p$. Hence, option (B) is correct."
+      "explanationEn": "Using cyclic invariance of trace, $\\text{tr}(\\mathbf{H}) = \\text{tr}(\\mathbf{X}(\\mathbf{X}^T\\mathbf{X})^{-1}\\mathbf{X}^T) = \\text{tr}((\\mathbf{X}^T\\mathbf{X})^{-1}\\mathbf{X}^T\\mathbf{X}) = \\text{tr}(\\mathbf{I}_p) = p$. Therefore, $\\text{tr}(\\mathbf{I}_n - \\mathbf{H}) = \\text{tr}(\\mathbf{I}_n) - \\text{tr}(\\mathbf{H}) = n - p$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_04_q47",
@@ -1413,7 +1413,7 @@
         "$G$ has a unique topological ordering if and only if $G$ contains a directed Hamiltonian path.",
         "Every topological ordering of $G$ starts with the vertex having the highest out-degree."
       ],
-      "explanationEn": "Every finite DAG has at least one source (in-degree 0) and one sink (out-degree 0) (A). Decreasing DFS finish-time order is a standard topological sort algorithm (B). A topological sort is unique iff every consecutive pair $(v_i, v_{i+1})$ is forced by a directed edge $v_i \\\\to v_{i+1}$, i.e., a Hamiltonian path (C). A source need not have maximum out-degree (D false)."
+      "explanationEn": "Every finite DAG has at least one source (in-degree 0) and one sink (out-degree 0) (A). Decreasing DFS finish-time order is a standard topological sort algorithm (B). A topological sort is unique iff every consecutive pair $(v_i, v_{i+1})$ is forced by a directed edge $v_i \\to v_{i+1}$, i.e., a Hamiltonian path (C). A source need not have maximum out-degree (D false)."
     },
     {
       "questionId": "gate_da_mock_04_q48",
@@ -1542,14 +1542,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $X$ take values $-1, 0, 1$ each with probability $\\\\frac{1}{3}$, and define $Y = X^2$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Let $X$ take values $-1, 0, 1$ each with probability $\\frac{1}{3}$, and define $Y = X^2$. Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "$\\\\text{Cov}(X, Y) = 0$",
+        "$\\text{Cov}(X, Y) = 0$",
         "$X$ and $Y$ are statistically independent.",
         "$E[Y \\mid X = 0] = 0$",
-        "$\\\\text{Var}(X + Y) = \\\\text{Var}(X) + \\\\text{Var}(Y)$"
+        "$\\text{Var}(X + Y) = \\text{Var}(X) + \\text{Var}(Y)$"
       ],
-      "explanationEn": "By symmetry, $E[X] = 0$ and $E[XY] = E[X^3] = 0$, so $\\\\text{Cov}(X, Y) = 0$ (A true), which immediately implies $\\\\text{Var}(X + Y) = \\\\text{Var}(X) + \\\\text{Var}(Y)$ (D true). Also $E[Y \\mid X = 0] = 0^2 = 0$ (C true). However, $P(X = 0, Y = 1) = 0 \\neq P(X = 0)P(Y = 1) = \\\\frac{2}{9}$, so they are dependent (B false). Hence (A), (C), and (D) are correct."
+      "explanationEn": "By symmetry, $E[X] = 0$ and $E[XY] = E[X^3] = 0$, so $\\text{Cov}(X, Y) = 0$ (A true), which immediately implies $\\text{Var}(X + Y) = \\text{Var}(X) + \\text{Var}(Y)$ (D true). Also $E[Y \\mid X = 0] = 0^2 = 0$ (C true). However, $P(X = 0, Y = 1) = 0 \\neq P(X = 0)P(Y = 1) = \\frac{2}{9}$, so they are dependent (B false). Hence (A), (C), and (D) are correct."
     },
     {
       "questionId": "gate_da_mock_04_q52",
@@ -1612,10 +1612,10 @@
       "natMax": null,
       "questionTextEn": "Let $R(A, B)$ have $m$ tuples and $S(B, C)$ have $n$ tuples (with $m, n \\ge 1$). Which of the following statements about the number of tuples in outer joins between $R$ and $S$ is/are ALWAYS **TRUE**?",
       "optionsEn": [
-        "$|R \\bowtie S| \\le |R \\;\\\\text{LEFT OUTER JOIN}\\; S|$",
-        "$|R \\;\\\\text{LEFT OUTER JOIN}\\; S| \\ge m$",
-        "$|R \\;\\\\text{FULL OUTER JOIN}\\; S| \\ge \\max(m, n)$",
-        "$|R \\;\\\\text{LEFT OUTER JOIN}\\; S| \\le m$"
+        "$|R \\bowtie S| \\le |R \\;\\text{LEFT OUTER JOIN}\\; S|$",
+        "$|R \\;\\text{LEFT OUTER JOIN}\\; S| \\ge m$",
+        "$|R \\;\\text{FULL OUTER JOIN}\\; S| \\ge \\max(m, n)$",
+        "$|R \\;\\text{LEFT OUTER JOIN}\\; S| \\le m$"
       ],
       "explanationEn": "Left outer join preserves every tuple of $R$ at least once, so it has at least $m$ rows (B) and at least as many rows as the inner join (A). Full outer join preserves every tuple of both $R$ and $S$, so its size is $\\ge \\max(m, n)$ (C). If a tuple in $R$ matches multiple tuples in $S$, left outer join can have up to $mn > m$ rows (D false)."
     },
@@ -1644,9 +1644,9 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Suppose $X_1, \\dots, X_n$ ($n = 12$) is an i.i.d. sample from $\\mathcal{N}(\\mu, \\sigma^2)$ where $\\sigma^2$ is unknown, with sample mean $\\\\bar{X}$ and unbiased sample variance $S^2$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Suppose $X_1, \\dots, X_n$ ($n = 12$) is an i.i.d. sample from $\\mathcal{N}(\\mu, \\sigma^2)$ where $\\sigma^2$ is unknown, with sample mean $\\bar{X}$ and unbiased sample variance $S^2$. Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "$\\dfrac{\\\\bar{X} - \\mu}{S / \\sqrt{12}} \\sim t_{11}$.",
+        "$\\dfrac{\\bar{X} - \\mu}{S / \\sqrt{12}} \\sim t_{11}$.",
         "$\\dfrac{11 S^2}{\\sigma^2} \\sim \\chi^2_{11}$.",
         "The $95\\%$ $t$-confidence interval for $\\mu$ is always narrower than the $95\\%$ $z$-confidence interval using the same sample SD $S$ in place of $\\sigma$.",
         "For any $c > 0$, $P(|T| > c) > P(|Z| > c)$ where $T \\sim t_{11}$ and $Z \\sim \\mathcal{N}(0, 1)$."
@@ -1717,7 +1717,7 @@
         "$f^{(4)}(0) = -12$",
         "$f$ is convex on all of $\\mathbb{R}$"
       ],
-      "explanationEn": "For $|x| < 1$, $\\ln(1 + x^2) = x^2 - \\\\frac{x^4}{2} + \\\\frac{x^6}{3} - \\cdots$. Comparing with $\\sum \\\\frac{f^{(n)}(0)}{n!}x^n$: $f^{(3)}(0) = 0$ (A), $f''(0) = 2! (1) = 2$ (B), and $f^{(4)}(0) = 4! (-1/2) = -12$ (C). However, $f''(x) = \\\\frac{2(1 - x^2)}{(1 + x^2)^2} < 0$ for $|x| > 1$, so $f$ is not convex on all of $\\mathbb{R}$ (D false). Hence, options (A), (B), and (C) are correct."
+      "explanationEn": "For $|x| < 1$, $\\ln(1 + x^2) = x^2 - \\frac{x^4}{2} + \\frac{x^6}{3} - \\cdots$. Comparing with $\\sum \\frac{f^{(n)}(0)}{n!}x^n$: $f^{(3)}(0) = 0$ (A), $f''(0) = 2! (1) = 2$ (B), and $f^{(4)}(0) = 4! (-1/2) = -12$ (C). However, $f''(x) = \\frac{2(1 - x^2)}{(1 + x^2)^2} < 0$ for $|x| > 1$, so $f$ is not convex on all of $\\mathbb{R}$ (D false). Hence, options (A), (B), and (C) are correct."
     },
     {
       "questionId": "gate_da_mock_04_q57",
@@ -1738,7 +1738,7 @@
       "natMax": 2.0,
       "questionTextEn": "Let $f(x) = e^x \\sin(x)$. The value of the third derivative $f^{(3)}(0)$ is ________ (Answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Multiply Maclaurin series up to $x^3$: $e^x \\sin x = \\left(1 + x + \\\\frac{x^2}{2} + \\cdots\\\\right)\\left(x - \\\\frac{x^3}{6} + \\cdots\\\\right) = x + x^2 + \\left(\\\\frac{1}{2} - \\\\frac{1}{6}\\\\right)x^3 + O(x^4) = x + x^2 + \\\\frac{1}{3}x^3 + O(x^4)$. Hence $f^{(3)}(0) = 3! \\cdot \\\\frac{1}{3} = 2$."
+      "explanationEn": "Multiply Maclaurin series up to $x^3$: $e^x \\sin x = \\left(1 + x + \\frac{x^2}{2} + \\cdots\\right)\\left(x - \\frac{x^3}{6} + \\cdots\\right) = x + x^2 + \\left(\\frac{1}{2} - \\frac{1}{6}\\right)x^3 + O(x^4) = x + x^2 + \\frac{1}{3}x^3 + O(x^4)$. Hence $f^{(3)}(0) = 3! \\cdot \\frac{1}{3} = 2$."
     },
     {
       "questionId": "gate_da_mock_04_q58",
@@ -1799,9 +1799,9 @@
       "correct_indices": [],
       "natMin": 4.0,
       "natMax": 4.0,
-      "questionTextEn": "Consider relation $R(A, B, C, D, E, F)$ with FD set $F = \\{A \\\\to B,\\; B \\\\to A,\\; C \\\\to D,\\; D \\\\to C,\\; E \\\\to F\\}$. How many distinct candidate keys does $R$ have?",
+      "questionTextEn": "Consider relation $R(A, B, C, D, E, F)$ with FD set $F = \\{A \\to B,\\; B \\to A,\\; C \\to D,\\; D \\to C,\\; E \\to F\\}$. How many distinct candidate keys does $R$ have?",
       "optionsEn": [],
-      "explanationEn": "$E$ never appears on the RHS so it is in every candidate key (and determines $F$). We must pick one attribute from $\\{A, B\\}$ (2 choices) and one from $\\{C, D\\}$ (2 choices), giving $2 \\\\times 2 = 4$ candidate keys: $ACE, ADE, BCE, BDE$."
+      "explanationEn": "$E$ never appears on the RHS so it is in every candidate key (and determines $F$). We must pick one attribute from $\\{A, B\\}$ (2 choices) and one from $\\{C, D\\}$ (2 choices), giving $2 \\times 2 = 4$ candidate keys: $ACE, ADE, BCE, BDE$."
     },
     {
       "questionId": "gate_da_mock_04_q61",
@@ -1820,7 +1820,7 @@
       "correct_indices": [],
       "natMin": 8.84,
       "natMax": 8.84,
-      "questionTextEn": "A scalar parameter $w$ is updated using gradient descent with momentum: $v_t = \\\\beta v_{t-1} + g_t$ and $w_t = w_{t-1} - \\eta v_t$, where $\\\\beta = 0.9$, $\\eta = 0.1$, $w_0 = 10$, and $v_0 = 0$. If the gradients at steps $t = 1$ and $t = 2$ are $g_1 = 4$ and $g_2 = 4$, the value of $w_2$ is ________ (rounded off to two decimal places).",
+      "questionTextEn": "A scalar parameter $w$ is updated using gradient descent with momentum: $v_t = \\beta v_{t-1} + g_t$ and $w_t = w_{t-1} - \\eta v_t$, where $\\beta = 0.9$, $\\eta = 0.1$, $w_0 = 10$, and $v_0 = 0$. If the gradients at steps $t = 1$ and $t = 2$ are $g_1 = 4$ and $g_2 = 4$, the value of $w_2$ is ________ (rounded off to two decimal places).",
       "optionsEn": [],
       "explanationEn": "Step 1: $v_1 = 0.9(0) + 4 = 4$, $w_1 = 10 - 0.1(4) = 9.6$. Step 2: $v_2 = 0.9(4) + 4 = 7.6$, $w_2 = 9.6 - 0.1(7.6) = 8.84$."
     },
@@ -1841,9 +1841,9 @@
       "correct_indices": [],
       "natMin": 6.0,
       "natMax": 6.0,
-      "questionTextEn": "The largest eigenvalue of the symmetric matrix $A = \\\\begin{bmatrix} 2 & 2 & 0 \\\\ 2 & 5 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$ is ________ (Answer in integer).",
+      "questionTextEn": "The largest eigenvalue of the symmetric matrix $A = \\begin{bmatrix} 2 & 2 & 0 \\\\ 2 & 5 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$ is ________ (Answer in integer).",
       "optionsEn": [],
-      "explanationEn": "For the $2 \\\\times 2$ upper-left block $\\\\begin{bmatrix} 2 & 2 \\\\ 2 & 5 \\end{bmatrix}$, $\\lambda^2 - 7\\lambda + 6 = 0 \\implies \\lambda = 6, 1$. The remaining block gives $\\lambda = 4$. Thus the eigenvalues are $6, 4, 1$, and the largest eigenvalue is $6$."
+      "explanationEn": "For the $2 \\times 2$ upper-left block $\\begin{bmatrix} 2 & 2 \\\\ 2 & 5 \\end{bmatrix}$, $\\lambda^2 - 7\\lambda + 6 = 0 \\implies \\lambda = 6, 1$. The remaining block gives $\\lambda = 4$. Thus the eigenvalues are $6, 4, 1$, and the largest eigenvalue is $6$."
     },
     {
       "questionId": "gate_da_mock_04_q63",
@@ -1862,9 +1862,9 @@
       "correct_indices": [],
       "natMin": 0.75,
       "natMax": 0.75,
-      "questionTextEn": "In a diagnostic Bayesian network with fork structure $S_1 \\leftarrow D \\\\to S_2$, we have $P(D=1) = 0.20$, $P(S_1=1 \\mid D=1) = 0.80$, $P(S_1=1 \\mid D=0) = 0.20$, $P(S_2=1 \\mid D=1) = 0.75$, and $P(S_2=1 \\mid D=0) = 0.25$. The exact posterior probability $P(D = 1 \\mid S_1 = 1, S_2 = 1)$ is ________ (rounded off to two decimal places).",
+      "questionTextEn": "In a diagnostic Bayesian network with fork structure $S_1 \\leftarrow D \\to S_2$, we have $P(D=1) = 0.20$, $P(S_1=1 \\mid D=1) = 0.80$, $P(S_1=1 \\mid D=0) = 0.20$, $P(S_2=1 \\mid D=1) = 0.75$, and $P(S_2=1 \\mid D=0) = 0.25$. The exact posterior probability $P(D = 1 \\mid S_1 = 1, S_2 = 1)$ is ________ (rounded off to two decimal places).",
       "optionsEn": [],
-      "explanationEn": "Since $S_1 \\perp S_2 \\mid D$: $P(D=1, S_1=1, S_2=1) = 0.20 \\\\times 0.80 \\\\times 0.75 = 0.12$, and $P(D=0, S_1=1, S_2=1) = 0.80 \\\\times 0.20 \\\\times 0.25 = 0.04$. Normalizing gives $P(D=1 \\mid S_1=1, S_2=1) = \\\\frac{0.12}{0.12 + 0.04} = 0.75$."
+      "explanationEn": "Since $S_1 \\perp S_2 \\mid D$: $P(D=1, S_1=1, S_2=1) = 0.20 \\times 0.80 \\times 0.75 = 0.12$, and $P(D=0, S_1=1, S_2=1) = 0.80 \\times 0.20 \\times 0.25 = 0.04$. Normalizing gives $P(D=1 \\mid S_1=1, S_2=1) = \\frac{0.12}{0.12 + 0.04} = 0.75$."
     },
     {
       "questionId": "gate_da_mock_04_q64",
@@ -1883,9 +1883,9 @@
       "correct_indices": [],
       "natMin": 2.5,
       "natMax": 2.5,
-      "questionTextEn": "Let $X_1, X_2, X_3$ be i.i.d. $\\\\text{Uniform}(0, 10)$ random variables. The expected value of $Y = \\min(X_1, X_2, X_3)$ is ________. (Rounded off to one decimal place)",
+      "questionTextEn": "Let $X_1, X_2, X_3$ be i.i.d. $\\text{Uniform}(0, 10)$ random variables. The expected value of $Y = \\min(X_1, X_2, X_3)$ is ________. (Rounded off to one decimal place)",
       "optionsEn": [],
-      "explanationEn": "For $0 \\le y \\le 10$, $P(Y > y) = \\left(1 - \\\\frac{y}{10}\\\\right)^3$, so $E[Y] = \\int_0^{10} P(Y > y)\\,dy = \\int_0^{10} \\left(1 - \\\\frac{y}{10}\\\\right)^3 dy = \\\\frac{10}{4} = 2.5$."
+      "explanationEn": "For $0 \\le y \\le 10$, $P(Y > y) = \\left(1 - \\frac{y}{10}\\right)^3$, so $E[Y] = \\int_0^{10} P(Y > y)\\,dy = \\int_0^{10} \\left(1 - \\frac{y}{10}\\right)^3 dy = \\frac{10}{4} = 2.5$."
     },
     {
       "questionId": "gate_da_mock_04_q65",

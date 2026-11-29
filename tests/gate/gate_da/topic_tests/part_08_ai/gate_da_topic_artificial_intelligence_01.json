@@ -109,14 +109,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Which one of the following propositional formulas is logically equivalent to $(p \\land q) \\\\to r$?",
+      "questionTextEn": "Which one of the following propositional formulas is logically equivalent to $(p \\land q) \\to r$?",
       "optionsEn": [
-        "$\\neg r \\\\to (\\neg p \\land \\neg q)$",
-        "$r \\\\to (p \\land q)$",
-        "$(\\neg p \\lor \\neg q) \\\\to \\neg r$",
-        "$\\neg r \\\\to (\\neg p \\lor \\neg q)$"
+        "$\\neg r \\to (\\neg p \\land \\neg q)$",
+        "$r \\to (p \\land q)$",
+        "$(\\neg p \\lor \\neg q) \\to \\neg r$",
+        "$\\neg r \\to (\\neg p \\lor \\neg q)$"
       ],
-      "explanationEn": "The contrapositive of $A \\\\to B$ is $\\neg B \\\\to \\neg A$. Taking $A = p \\land q$ and $B = r$, De Morgan's law gives $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$, yielding $\\neg r \\\\to (\\neg p \\lor \\neg q)$. Hence, option (D) is correct."
+      "explanationEn": "The contrapositive of $A \\to B$ is $\\neg B \\to \\neg A$. Taking $A = p \\land q$ and $B = r$, De Morgan's law gives $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$, yielding $\\neg r \\to (\\neg p \\lor \\neg q)$. Hence, option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q04",
@@ -171,12 +171,12 @@
       "natMax": null,
       "questionTextEn": "Let $S(x)$ mean '$x$ is a student', $C(y)$ mean '$y$ is a course', and $L(x, y)$ mean '$x$ likes $y$'. Which first-order logic sentence accurately represents: **\"There is a student who likes every course\"**?",
       "optionsEn": [
-        "$\\exists x \\, (S(x) \\\\to \\forall y \\, (C(y) \\\\to L(x, y)))$",
-        "$\\forall y \\, (C(y) \\\\to \\exists x \\, (S(x) \\land L(x, y)))$",
-        "$\\exists x \\, (S(x) \\land \\forall y \\, (C(y) \\\\to L(x, y)))$",
+        "$\\exists x \\, (S(x) \\to \\forall y \\, (C(y) \\to L(x, y)))$",
+        "$\\forall y \\, (C(y) \\to \\exists x \\, (S(x) \\land L(x, y)))$",
+        "$\\exists x \\, (S(x) \\land \\forall y \\, (C(y) \\to L(x, y)))$",
         "$\\exists x \\, \\forall y \\, (S(x) \\land C(y) \\land L(x, y))$"
       ],
-      "explanationEn": "Existential quantification pairs with conjunction ($\\land$) for the subject restriction $S(x)$, while universal quantification over courses pairs with implication ($\\\\to$): $\\exists x \\, (S(x) \\land \\forall y \\, (C(y) \\\\to L(x, y)))$. Option (B) reverses quantifier order ('every course is liked by some possibly different student'). Hence, option (C) is correct."
+      "explanationEn": "Existential quantification pairs with conjunction ($\\land$) for the subject restriction $S(x)$, while universal quantification over courses pairs with implication ($\\to$): $\\exists x \\, (S(x) \\land \\forall y \\, (C(y) \\to L(x, y)))$. Option (B) reverses quantifier order ('every course is liked by some possibly different student'). Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q06",
@@ -263,9 +263,9 @@
       "correct_indices": [],
       "natMin": 0.15,
       "natMax": 0.15,
-      "questionTextEn": "In a Bayesian network $A \\\\to B \\\\to C$, we run Likelihood Weighting with evidence $B = 1$ and $C = 0$. Suppose a single sample draws $A = 1$, and the CPTs give $P(B=1 \\mid A=1) = 0.60$ and $P(C=0 \\mid B=1) = 0.25$. The likelihood weight $w$ assigned to this sample is ________ (rounded off to two decimal places).",
+      "questionTextEn": "In a Bayesian network $A \\to B \\to C$, we run Likelihood Weighting with evidence $B = 1$ and $C = 0$. Suppose a single sample draws $A = 1$, and the CPTs give $P(B=1 \\mid A=1) = 0.60$ and $P(C=0 \\mid B=1) = 0.25$. The likelihood weight $w$ assigned to this sample is ________ (rounded off to two decimal places).",
       "optionsEn": [],
-      "explanationEn": "In Likelihood Weighting, the sample weight is the product of the conditional probabilities of all evidence variables given their parents: $w = P(B=1 \\mid A=1) \\cdot P(C=0 \\mid B=1) = 0.60 \\\\times 0.25 = 0.15$."
+      "explanationEn": "In Likelihood Weighting, the sample weight is the product of the conditional probabilities of all evidence variables given their parents: $w = P(B=1 \\mid A=1) \\cdot P(C=0 \\mid B=1) = 0.60 \\times 0.25 = 0.15$."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q09",
@@ -284,9 +284,9 @@
       "correct_indices": [],
       "natMin": 5.0,
       "natMax": 5.0,
-      "questionTextEn": "In a Bayesian network with six nodes $\\{A, B, C, D, E, F\\}$ and directed edges $A \\\\to C$, $B \\\\to C$, $C \\\\to D$, $C \\\\to E$, and $F \\\\to D$, the number of nodes in the **Markov blanket** of node $C$ is ________ (answer in integer).",
+      "questionTextEn": "In a Bayesian network with six nodes $\\{A, B, C, D, E, F\\}$ and directed edges $A \\to C$, $B \\to C$, $C \\to D$, $C \\to E$, and $F \\to D$, the number of nodes in the **Markov blanket** of node $C$ is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "The Markov blanket of $C$ contains its parents $\\{A, B\\}$, its children $\\{D, E\\}$, and the other parents of its children $\\{F\\}$ (co-parent of $D$). Thus $\\\\text{MB}(C) = \\{A, B, D, E, F\\}$, which has $5$ nodes."
+      "explanationEn": "The Markov blanket of $C$ contains its parents $\\{A, B\\}$, its children $\\{D, E\\}$, and the other parents of its children $\\{F\\}$ (co-parent of $D$). Thus $\\text{MB}(C) = \\{A, B, D, E, F\\}$, which has $5$ nodes."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q10",
@@ -305,9 +305,9 @@
       "correct_indices": [],
       "natMin": 4.0,
       "natMax": 4.0,
-      "questionTextEn": "Over the three propositional variables $p, q, r$, the number of truth assignments (models) that satisfy the formula $(p \\\\to q) \\land (q \\\\to r)$ is ________ (answer in integer).",
+      "questionTextEn": "Over the three propositional variables $p, q, r$, the number of truth assignments (models) that satisfy the formula $(p \\to q) \\land (q \\to r)$ is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "The formula $(p \\\\to q) \\land (q \\\\to r)$ holds iff whenever $p$ is True, $q$ is True, and whenever $q$ is True, $r$ is True — i.e., $p \\le q \\le r$. The valid $(p, q, r)$ triples are $(F,F,F), (F,F,T), (F,T,T),$ and $(T,T,T)$, giving $4$ satisfying assignments."
+      "explanationEn": "The formula $(p \\to q) \\land (q \\to r)$ holds iff whenever $p$ is True, $q$ is True, and whenever $q$ is True, $r$ is True — i.e., $p \\le q \\le r$. The valid $(p, q, r)$ triples are $(F,F,F), (F,F,T), (F,T,T),$ and $(T,T,T)$, giving $4$ satisfying assignments."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q11",
@@ -337,7 +337,7 @@
         "$(p \\land q) \\lor (\\neg p \\land \\neg q)$",
         "$(p \\lor \\neg q) \\lor (\\neg p \\lor q)$"
       ],
-      "explanationEn": "Since $p \\leftrightarrow q \\equiv (p \\\\to q) \\land (q \\\\to p) \\equiv (\\neg p \\lor q) \\land (\\neg q \\lor p)$, option (B) is the exact CNF. (Option (C) is in DNF, not CNF; option (A) is $p \\oplus q$.) Hence, option (B) is correct."
+      "explanationEn": "Since $p \\leftrightarrow q \\equiv (p \\to q) \\land (q \\to p) \\equiv (\\neg p \\lor q) \\land (\\neg q \\lor p)$, option (B) is the exact CNF. (Option (C) is in DNF, not CNF; option (A) is $p \\oplus q$.) Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q12",
@@ -360,7 +360,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider a directed weighted search graph with edges $S \\\\to A\\,(2)$, $S \\\\to B\\,(5)$, $A \\\\to C\\,(4)$, $A \\\\to D\\,(7)$, $B \\\\to D\\,(1)$, $C \\\\to G\\,(3)$, and $D \\\\to G\\,(2)$. The heuristic values are $h(S)=6, h(A)=4, h(B)=3, h(C)=3, h(D)=1, h(G)=0$. When $A^*$ graph search runs from $S$ to $G$, what is the exact order of expanded nodes?",
+      "questionTextEn": "Consider a directed weighted search graph with edges $S \\to A\\,(2)$, $S \\to B\\,(5)$, $A \\to C\\,(4)$, $A \\to D\\,(7)$, $B \\to D\\,(1)$, $C \\to G\\,(3)$, and $D \\to G\\,(2)$. The heuristic values are $h(S)=6, h(A)=4, h(B)=3, h(C)=3, h(D)=1, h(G)=0$. When $A^*$ graph search runs from $S$ to $G$, what is the exact order of expanded nodes?",
       "optionsEn": [
         "S, A, C, G",
         "S, A, B, D, G",
@@ -390,14 +390,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In the Sprinkler ($S$) – Rain ($R$) – Wet Grass ($W$) Bayesian network ($S \\\\to W \\leftarrow R$), $P(S=1) = P(R=1) = 0.2$, $P(W=1 \\mid S=1, R=1) = 1.0$, $P(W=1 \\mid S=1, R=0) = P(W=1 \\mid S=0, R=1) = 0.9$, and $P(W=1 \\mid S=0, R=0) = 0$. Comparing $P(R=1 \\mid W=1)$ and $P(R=1 \\mid W=1, S=1)$, which statement is TRUE?",
+      "questionTextEn": "In the Sprinkler ($S$) – Rain ($R$) – Wet Grass ($W$) Bayesian network ($S \\to W \\leftarrow R$), $P(S=1) = P(R=1) = 0.2$, $P(W=1 \\mid S=1, R=1) = 1.0$, $P(W=1 \\mid S=1, R=0) = P(W=1 \\mid S=0, R=1) = 0.9$, and $P(W=1 \\mid S=0, R=0) = 0$. Comparing $P(R=1 \\mid W=1)$ and $P(R=1 \\mid W=1, S=1)$, which statement is TRUE?",
       "optionsEn": [
         "$P(R=1 \\mid W=1) \\approx 0.56$ decreases to $P(R=1 \\mid W=1, S=1) \\approx 0.22$ due to explaining away.",
         "$P(R=1 \\mid W=1, S=1) = P(R=1 \\mid W=1)$ because $R$ and $S$ have no direct edge between them.",
         "$P(R=1 \\mid W=1, S=1)$ increases above $0.56$ because $S=1$ makes $W=1$ more likely.",
         "$P(R=1 \\mid W=1, S=1) = 0.20$ because $R$ is independent of $S$."
       ],
-      "explanationEn": "$P(R=1, W=1) = 0.04(1) + 0.16(0.9) = 0.184$ and $P(R=0, W=1) = 0.16(0.9) = 0.144$, so $P(R=1\\mid W=1) = 0.184/0.328 \\approx 0.56$. Observing $S=1$ gives $P(R=1\\mid W=1, S=1) = \\\\frac{0.04}{0.04 + 0.144} = \\\\frac{5}{23} \\approx 0.22$ — knowing the sprinkler was on explains away the wet grass. Hence, option (A) is correct."
+      "explanationEn": "$P(R=1, W=1) = 0.04(1) + 0.16(0.9) = 0.184$ and $P(R=0, W=1) = 0.16(0.9) = 0.144$, so $P(R=1\\mid W=1) = 0.184/0.328 \\approx 0.56$. Observing $S=1$ gives $P(R=1\\mid W=1, S=1) = \\frac{0.04}{0.04 + 0.144} = \\frac{5}{23} \\approx 0.22$ — knowing the sprinkler was on explains away the wet grass. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q14",
@@ -456,7 +456,7 @@
       "natMax": null,
       "questionTextEn": "Which of the following statements comparing Prior Sampling, Rejection Sampling, Likelihood Weighting, and Gibbs Sampling in Bayesian networks is/are TRUE?",
       "optionsEn": [
-        "Both Rejection Sampling and Likelihood Weighting produce consistent estimators that converge to the exact posterior $P(Q \\mid \\mathbf{e})$ as the number of samples $N \\\\to \\infty$.",
+        "Both Rejection Sampling and Likelihood Weighting produce consistent estimators that converge to the exact posterior $P(Q \\mid \\mathbf{e})$ as the number of samples $N \\to \\infty$.",
         "Likelihood Weighting can still suffer from high variance when evidence nodes lie near the bottom of the network (downstream of many sampled non-evidence nodes), because many samples receive near-zero weights.",
         "Gibbs Sampling generates dependent (correlated) consecutive samples, whereas Rejection Sampling and Likelihood Weighting generate independent samples.",
         "Prior Sampling alone (without rejecting or weighting) directly samples from the conditional distribution $P(\\mathbf{X} \\mid \\mathbf{e})$."
@@ -488,7 +488,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider a directed graph with edges $S \\\\to A\\,(3)$, $S \\\\to B\\,(2)$, $A \\\\to G\\,(4)$, $B \\\\to A\\,(2)$, and $B \\\\to G\\,(7)$, and heuristic values $h(S)=6, h(A)=4, h(B)=5, h(G)=0$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Consider a directed graph with edges $S \\to A\\,(3)$, $S \\to B\\,(2)$, $A \\to G\\,(4)$, $B \\to A\\,(2)$, and $B \\to G\\,(7)$, and heuristic values $h(S)=6, h(A)=4, h(B)=5, h(G)=0$. Which of the following statements is/are TRUE?",
       "optionsEn": [
         "The heuristic $h$ is admissible.",
         "The heuristic $h$ is consistent (monotonic).",
@@ -520,14 +520,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider the Bayesian network with directed edges $A \\\\to B$, $A \\\\to C$, $B \\\\to D$, $C \\\\to D$, and $D \\\\to E$. Which of the following statements about Markov blankets is/are TRUE?",
+      "questionTextEn": "Consider the Bayesian network with directed edges $A \\to B$, $A \\to C$, $B \\to D$, $C \\to D$, and $D \\to E$. Which of the following statements about Markov blankets is/are TRUE?",
       "optionsEn": [
-        "$\\\\text{MB}(B) = \\{A, C, D\\}$",
-        "$\\\\text{MB}(B) = \\{A, D\\}$",
-        "$\\\\text{MB}(D) = \\{B, C, E\\}$",
-        "$\\\\text{MB}(A) = \\{B, C, D\\}$"
+        "$\\text{MB}(B) = \\{A, C, D\\}$",
+        "$\\text{MB}(B) = \\{A, D\\}$",
+        "$\\text{MB}(D) = \\{B, C, E\\}$",
+        "$\\text{MB}(A) = \\{B, C, D\\}$"
       ],
-      "explanationEn": "For $B$: parents $\\{A\\}$, children $\\{D\\}$, other parents of $D$: $\\{C\\}$, so $\\\\text{MB}(B) = \\{A, C, D\\}$ (A true, B false). For $D$: parents $\\{B, C\\}$, children $\\{E\\}$, no other parents of $E$, so $\\\\text{MB}(D) = \\{B, C, E\\}$ (C true). For $A$: parents $\\emptyset$, children $\\{B, C\\}$, no co-parents, so $\\\\text{MB}(A) = \\{B, C\\}$ (D false). Hence, options (A) and (C) are correct."
+      "explanationEn": "For $B$: parents $\\{A\\}$, children $\\{D\\}$, other parents of $D$: $\\{C\\}$, so $\\text{MB}(B) = \\{A, C, D\\}$ (A true, B false). For $D$: parents $\\{B, C\\}$, children $\\{E\\}$, no other parents of $E$, so $\\text{MB}(D) = \\{B, C, E\\}$ (C true). For $A$: parents $\\emptyset$, children $\\{B, C\\}$, no co-parents, so $\\text{MB}(A) = \\{B, C\\}$ (D false). Hence, options (A) and (C) are correct."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q18",
@@ -569,7 +569,7 @@
       "natMax": 16.0,
       "questionTextEn": "During Variable Elimination in a Bayesian network, two factors $f_1(A, B)$ and $f_2(B, C, D)$ are multiplied and variable $B$ is then summed out to produce a new factor $f_3(A, C, D)$. If the domain sizes of $A, B, C, D$ are $2, 3, 2,$ and $4$, respectively, the number of entries in the resulting factor $f_3(A, C, D)$ is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "After summing out $B$, the resulting factor $f_3$ depends on $A, C,$ and $D$, so it has $|\\\\text{Dom}(A)| \\\\times |\\\\text{Dom}(C)| \\\\times |\\\\text{Dom}(D)| = 2 \\\\times 2 \\\\times 4 = 16$ entries."
+      "explanationEn": "After summing out $B$, the resulting factor $f_3$ depends on $A, C,$ and $D$, so it has $|\\text{Dom}(A)| \\times |\\text{Dom}(C)| \\times |\\text{Dom}(D)| = 2 \\times 2 \\times 4 = 16$ entries."
     },
     {
       "questionId": "gate_da_topic_artificial_intelligence_01_q20",
@@ -588,9 +588,9 @@
       "correct_indices": [],
       "natMin": 4.0,
       "natMax": 4.0,
-      "questionTextEn": "Consider a 3-ply game tree (Level 0: MAX root; Level 1: three MIN nodes $M_1, M_2, M_3$; Level 2: two MAX children per MIN node; Level 3: $12$ terminal leaves). The leaf pairs under each Level-2 MAX node (left to right) are:\n- Under $M_1$: $[5, 6]$ and $[7, 4]$\n- Under $M_2$: $[3, 2]$ and $[8, 9]$\n- Under $M_3$: $[8, 1]$ and $[9, 1]$\n\nUsing standard left-to-right $\\alpha$-$\\\\beta$ pruning, the total number of terminal leaf nodes that are **pruned** (not evaluated) is ________ (answer in integer).",
+      "questionTextEn": "Consider a 3-ply game tree (Level 0: MAX root; Level 1: three MIN nodes $M_1, M_2, M_3$; Level 2: two MAX children per MIN node; Level 3: $12$ terminal leaves). The leaf pairs under each Level-2 MAX node (left to right) are:\n- Under $M_1$: $[5, 6]$ and $[7, 4]$\n- Under $M_2$: $[3, 2]$ and $[8, 9]$\n- Under $M_3$: $[8, 1]$ and $[9, 1]$\n\nUsing standard left-to-right $\\alpha$-$\\beta$ pruning, the total number of terminal leaf nodes that are **pruned** (not evaluated) is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Trace left to right: (1) Under $M_1$, first child returns $\\max(5,6)=6$ ($\\\\beta_{M_1}=6$); in second child, leaf $7 \\ge 6$ triggers a $\\\\beta$-cutoff, pruning leaf $4$ ($1$ pruned). $M_1$ returns $6$, setting $\\alpha_{\\\\text{root}}=6$. (2) Under $M_2$, first child returns $\\max(3,2)=3 \\le 6$, triggering an $\\alpha$-cutoff that prunes the entire second child $[8, 9]$ ($2$ pruned). (3) Under $M_3$, first child returns $\\max(8,1)=8$ ($\\\\beta_{M_3}=8$); in second child, leaf $9 \\ge 8$ triggers a $\\\\beta$-cutoff, pruning leaf $1$ ($1$ pruned). Total pruned leaves $= 1 + 2 + 1 = 4$."
+      "explanationEn": "Trace left to right: (1) Under $M_1$, first child returns $\\max(5,6)=6$ ($\\beta_{M_1}=6$); in second child, leaf $7 \\ge 6$ triggers a $\\beta$-cutoff, pruning leaf $4$ ($1$ pruned). $M_1$ returns $6$, setting $\\alpha_{\\text{root}}=6$. (2) Under $M_2$, first child returns $\\max(3,2)=3 \\le 6$, triggering an $\\alpha$-cutoff that prunes the entire second child $[8, 9]$ ($2$ pruned). (3) Under $M_3$, first child returns $\\max(8,1)=8$ ($\\beta_{M_3}=8$); in second child, leaf $9 \\ge 8$ triggers a $\\beta$-cutoff, pruning leaf $1$ ($1$ pruned). Total pruned leaves $= 1 + 2 + 1 = 4$."
     }
   ],
   "partId": "part_08_ai",

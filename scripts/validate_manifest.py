@@ -111,8 +111,9 @@ def validate():
         if any(c in text for c in ['\x09', '\x08', '\x0c', '\x0d']):
             latex_errors.append(f"Control char in {qid} {field_name} in {file_path}")
 
-        # 2. Check for unbalanced unescaped $ counts
-        t = text.replace(r'\$', '').replace('$$', '')
+        # 2. Check for unbalanced unescaped $ counts (ignoring markdown inline code `...`)
+        t = re.sub(r'`[^`]+`', '', text)
+        t = t.replace(r'\$', '').replace('$$', '')
         if len(re.findall(r'(?<!\\)\$', t)) % 2 != 0:
             latex_errors.append(f"Unbalanced unescaped $ in {qid} {field_name} in {file_path}")
 

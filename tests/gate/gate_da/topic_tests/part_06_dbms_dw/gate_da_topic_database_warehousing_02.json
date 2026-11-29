@@ -205,10 +205,10 @@
       "natMax": null,
       "questionTextEn": "Which of the following inference rules for functional dependencies are sound (valid) in relational database theory?",
       "optionsEn": [
-        "Reflexivity: If $Y \\subseteq X$, then $X \\\\to Y$.",
-        "Augmentation: If $X \\\\to Y$, then $XZ \\\\to YZ$.",
-        "Transitivity: If $X \\\\to Y$ and $Y \\\\to Z$, then $X \\\\to Z$.",
-        "Projectivity / Decomposition of LHS: If $XY \\\\to Z$, then $X \\\\to Z$."
+        "Reflexivity: If $Y \\subseteq X$, then $X \\to Y$.",
+        "Augmentation: If $X \\to Y$, then $XZ \\to YZ$.",
+        "Transitivity: If $X \\to Y$ and $Y \\to Z$, then $X \\to Z$.",
+        "Projectivity / Decomposition of LHS: If $XY \\to Z$, then $X \\to Z$."
       ],
       "explanationEn": "Reflexivity (A), Augmentation (B), and Transitivity (C) are Armstrong's three sound and complete axioms. Decomposing the left-hand side (`XY -> Z` implies `X -> Z`) is INVALID (e.g., `(StudentID, CourseID) -> Grade` does not imply `StudentID -> Grade`) (D false)."
     },
@@ -265,7 +265,7 @@
       "natMax": 20.0,
       "questionTextEn": "A continuous attribute has minimum value $12$ and maximum value $92$. If it is discretized into $4$ bins using equal-width partitioning, what is the width of each bin?",
       "optionsEn": [],
-      "explanationEn": "Equal-width bin width is $W = \\\\frac{\\max - \\min}{k} = \\\\frac{92 - 12}{4} = \\\\frac{80}{4} = 20$."
+      "explanationEn": "Equal-width bin width is $W = \\frac{\\max - \\min}{k} = \\frac{92 - 12}{4} = \\frac{80}{4} = 20$."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_02_q09",
@@ -307,7 +307,7 @@
       "natMax": 20.0,
       "questionTextEn": "A fact table `Sales(Region, Category, Revenue)` has $4$ distinct `Region` values and $3$ distinct `Category` values, with every `(Region, Category)` combination present. How many rows are returned by `SELECT Region, Category, SUM(Revenue) FROM Sales GROUP BY CUBE(Region, Category);`?",
       "optionsEn": [],
-      "explanationEn": "`CUBE(Region, Category)` produces $4 \\\\times 3 = 12$ `(Region, Category)` rows, $4$ `(Region)` subtotals, $3$ `(Category)` subtotals, and $1$ grand total row: $(4 + 1)(3 + 1) = 20$ rows."
+      "explanationEn": "`CUBE(Region, Category)` produces $4 \\times 3 = 12$ `(Region, Category)` rows, $4$ `(Region)` subtotals, $3$ `(Category)` subtotals, and $1$ grand total row: $(4 + 1)(3 + 1) = 20$ rows."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_02_q11",
@@ -330,14 +330,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider relation $R(A, B, C)$ with functional dependencies $\\{AB \\\\to C, C \\\\to B\\}$. What is the **highest** normal form satisfied by $R$?",
+      "questionTextEn": "Consider relation $R(A, B, C)$ with functional dependencies $\\{AB \\to C, C \\to B\\}$. What is the **highest** normal form satisfied by $R$?",
       "optionsEn": [
         "1NF only",
         "2NF",
         "3NF",
         "BCNF"
       ],
-      "explanationEn": "Candidate keys are $AB$ and $AC$, so all three attributes $A, B, C$ are prime. In $C \\\\to B$, $B$ is a prime attribute so 3NF is satisfied; however, $C$ is not a superkey, so BCNF is violated. Thus the highest normal form is 3NF."
+      "explanationEn": "Candidate keys are $AB$ and $AC$, so all three attributes $A, B, C$ are prime. In $C \\to B$, $B$ is a prime attribute so 3NF is satisfied; however, $C$ is not a superkey, so BCNF is violated. Thus the highest normal form is 3NF."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_02_q12",
@@ -360,7 +360,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider relation $R(A, B, C, D)$ with functional dependencies $\\{AB \\\\to C, B \\\\to D\\}$. What is the **highest** normal form satisfied by $R$?",
+      "questionTextEn": "Consider relation $R(A, B, C, D)$ with functional dependencies $\\{AB \\to C, B \\to D\\}$. What is the **highest** normal form satisfied by $R$?",
       "optionsEn": [
         "1NF",
         "2NF",
@@ -392,10 +392,10 @@
       "natMax": null,
       "questionTextEn": "Consider relations `Student(sid, sname)` and `Enrolled(sid, cid)`. Which relational algebra expression finds the `sname` of all students who are **NOT** enrolled in course `cid = 'DA101'`?",
       "optionsEn": [
-        "$\\pi_{\\\\text{sname}}(\\sigma_{\\\\text{cid} \\neq '\\\\text{DA101}'}(\\\\text{Student} \\bowtie \\\\text{Enrolled}))$",
-        "$\\pi_{\\\\text{sname}}(\\\\text{Student} \\bowtie (\\pi_{\\\\text{sid}}(\\\\text{Student}) - \\pi_{\\\\text{sid}}(\\sigma_{\\\\text{cid} = '\\\\text{DA101}'}(\\\\text{Enrolled}))))$",
-        "$\\pi_{\\\\text{sname}}(\\\\text{Student}) - \\pi_{\\\\text{sname}}(\\sigma_{\\\\text{cid} = '\\\\text{DA101}'}(\\\\text{Student} \\bowtie \\\\text{Enrolled}))$",
-        "$\\pi_{\\\\text{sname}}(\\\\text{Student} - \\sigma_{\\\\text{cid} = '\\\\text{DA101}'}(\\\\text{Enrolled}))$"
+        "$\\pi_{\\text{sname}}(\\sigma_{\\text{cid} \\neq '\\text{DA101}'}(\\text{Student} \\bowtie \\text{Enrolled}))$",
+        "$\\pi_{\\text{sname}}(\\text{Student} \\bowtie (\\pi_{\\text{sid}}(\\text{Student}) - \\pi_{\\text{sid}}(\\sigma_{\\text{cid} = '\\text{DA101}'}(\\text{Enrolled}))))$",
+        "$\\pi_{\\text{sname}}(\\text{Student}) - \\pi_{\\text{sname}}(\\sigma_{\\text{cid} = '\\text{DA101}'}(\\text{Student} \\bowtie \\text{Enrolled}))$",
+        "$\\pi_{\\text{sname}}(\\text{Student} - \\sigma_{\\text{cid} = '\\text{DA101}'}(\\text{Enrolled}))$"
       ],
       "explanationEn": "Option (A) misses students with zero enrollments and wrongly includes students enrolled in both `'DA101'` and another course. Option (C) fails if two different students share the same `sname`. Option (D) is not union-compatible. Option (B) subtracts the `sid`s of `'DA101'` enrollees from all `sid`s first, then joins with `Student` to project `sname`."
     },
@@ -454,14 +454,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider relation $R(A, B, C, D, E)$ with FD set $F = \\{AB \\\\to CD,\\; C \\\\to E,\\; D \\\\to A\\}$. Which of the following statements is/are **TRUE**?",
+      "questionTextEn": "Consider relation $R(A, B, C, D, E)$ with FD set $F = \\{AB \\to CD,\\; C \\to E,\\; D \\to A\\}$. Which of the following statements is/are **TRUE**?",
       "optionsEn": [
         "The candidate keys of $R$ are $AB$ and $BD$.",
         "$R$ is in 2NF.",
         "$R$ is in 3NF.",
-        "$D \\\\to A$ violates BCNF."
+        "$D \\to A$ violates BCNF."
       ],
-      "explanationEn": "$(AB)^+ = \\{A, B, C, D, E\\}$ and $(BD)^+ = \\{B, D, A, C, E\\}$, so the candidate keys are $AB$ and $BD$ (A). Prime attributes are $\\{A, B, D\\}$, non-prime are $\\{C, E\\}$. Singletons $A^+=\\{A\\}, B^+=\\{B\\}, D^+=\\{D, A\\}$ determine no non-prime attribute, so $R$ is in 2NF (B). $C \\\\to E$ has non-superkey LHS and non-prime RHS, violating 3NF (C false). $D \\\\to A$ has non-superkey $D$, violating BCNF (D)."
+      "explanationEn": "$(AB)^+ = \\{A, B, C, D, E\\}$ and $(BD)^+ = \\{B, D, A, C, E\\}$, so the candidate keys are $AB$ and $BD$ (A). Prime attributes are $\\{A, B, D\\}$, non-prime are $\\{C, E\\}$. Singletons $A^+=\\{A\\}, B^+=\\{B\\}, D^+=\\{D, A\\}$ determine no non-prime attribute, so $R$ is in 2NF (B). $C \\to E$ has non-superkey LHS and non-prime RHS, violating 3NF (C false). $D \\to A$ has non-superkey $D$, violating BCNF (D)."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_02_q16",
@@ -524,7 +524,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider relation $R(A, B, C, D, E)$ with functional dependencies $F = \\{A \\\\to BC,\\; B \\\\to D,\\; CD \\\\to E,\\; E \\\\to A\\}$. Which of the following attribute sets is/are **candidate keys** of $R$?",
+      "questionTextEn": "Consider relation $R(A, B, C, D, E)$ with functional dependencies $F = \\{A \\to BC,\\; B \\to D,\\; CD \\to E,\\; E \\to A\\}$. Which of the following attribute sets is/are **candidate keys** of $R$?",
       "optionsEn": [
         "$A$",
         "$E$",
@@ -552,7 +552,7 @@
       "natMax": 59.0,
       "questionTextEn": "After z-score standardization of a feature with mean $\\mu = 80$ and standard deviation $\\sigma = 14$, a data point has standardized value $z = -1.5$. What was its original value $x$?",
       "optionsEn": [],
-      "explanationEn": "From $z = \\\\frac{x - \\mu}{\\sigma}$, we get $x = \\mu + z\\sigma = 80 + (-1.5)(14) = 80 - 21 = 59$."
+      "explanationEn": "From $z = \\frac{x - \\mu}{\\sigma}$, we get $x = \\mu + z\\sigma = 80 + (-1.5)(14) = 80 - 21 = 59$."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_02_q19",
@@ -573,7 +573,7 @@
       "natMax": 90.0,
       "questionTextEn": "A $4$-dimensional data warehouse has concept hierarchies: `Time` (`Day -> Month -> Quarter -> Year`), `Location` (`City -> Country`), `Product` (`Item -> Category`), and `Channel` (single level, no hierarchy). How many total cuboids exist in this data cube?",
       "optionsEn": [],
-      "explanationEn": "Counting hierarchy levels $L_i$ (excluding `ALL`): $L_{\\\\text{Time}} = 4$, $L_{\\\\text{Location}} = 2$, $L_{\\\\text{Product}} = 2$, $L_{\\\\text{Channel}} = 1$. Total cuboids $= (4+1)(2+1)(2+1)(1+1) = 5 \\\\times 3 \\\\times 3 \\\\times 2 = 90$."
+      "explanationEn": "Counting hierarchy levels $L_i$ (excluding `ALL`): $L_{\\text{Time}} = 4$, $L_{\\text{Location}} = 2$, $L_{\\text{Product}} = 2$, $L_{\\text{Channel}} = 1$. Total cuboids $= (4+1)(2+1)(2+1)(1+1) = 5 \\times 3 \\times 3 \\times 2 = 90$."
     },
     {
       "questionId": "gate_da_topic_database_warehousing_02_q20",
@@ -594,7 +594,7 @@
       "natMax": 30.0,
       "questionTextEn": "An attribute with original range $[15, 95]$ is transformed via min-max normalization to the new range $[10, 50]$. What is the normalized value corresponding to $x = 55$?",
       "optionsEn": [],
-      "explanationEn": "$x' = \\\\frac{55 - 15}{95 - 15}(50 - 10) + 10 = \\\\frac{40}{80}(40) + 10 = 20 + 10 = 30$."
+      "explanationEn": "$x' = \\frac{55 - 15}{95 - 15}(50 - 10) + 10 = \\frac{40}{80}(40) + 10 = 20 + 10 = 30$."
     }
   ],
   "partId": "part_06_dbms_dw",

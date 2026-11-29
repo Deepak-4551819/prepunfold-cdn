@@ -139,14 +139,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In the expected squared prediction error decomposition $\\mathbb{E}[(y - \\hat{f}(x))^2] = \\\\text{Bias}[\\hat{f}(x)]^2 + \\\\text{Var}[\\hat{f}(x)] + \\sigma^2$ where $y = f(x) + \\varepsilon$ with $\\mathbb{E}[\\varepsilon] = 0$ and $\\\\text{Var}(\\varepsilon) = \\sigma^2$, which term cannot be reduced by collecting more training data or choosing a better model class?",
+      "questionTextEn": "In the expected squared prediction error decomposition $\\mathbb{E}[(y - \\hat{f}(x))^2] = \\text{Bias}[\\hat{f}(x)]^2 + \\text{Var}[\\hat{f}(x)] + \\sigma^2$ where $y = f(x) + \\varepsilon$ with $\\mathbb{E}[\\varepsilon] = 0$ and $\\text{Var}(\\varepsilon) = \\sigma^2$, which term cannot be reduced by collecting more training data or choosing a better model class?",
       "optionsEn": [
-        "$\\\\text{Bias}[\\hat{f}(x)]^2$",
-        "$\\\\text{Var}[\\hat{f}(x)]$",
+        "$\\text{Bias}[\\hat{f}(x)]^2$",
+        "$\\text{Var}[\\hat{f}(x)]$",
         "$\\sigma^2$",
-        "$\\\\text{Bias}[\\hat{f}(x)]^2 + \\\\text{Var}[\\hat{f}(x)]$"
+        "$\\text{Bias}[\\hat{f}(x)]^2 + \\text{Var}[\\hat{f}(x)]$"
       ],
-      "explanationEn": "The term $\\sigma^2 = \\\\text{Var}(\\varepsilon)$ represents the irreducible noise inherent in the data-generating process and sets a lower bound on the expected test MSE for any estimator. Hence, option (C) is correct."
+      "explanationEn": "The term $\\sigma^2 = \\text{Var}(\\varepsilon)$ represents the irreducible noise inherent in the data-generating process and sets a lower bound on the expected test MSE for any estimator. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q05",
@@ -208,9 +208,9 @@
         "Its negative log-likelihood loss is a convex function of the parameters $(\\mathbf{w}, b)$.",
         "Its decision boundary in the input feature space is a hyperplane.",
         "On linearly separable training data with no regularization, the MLE weight vector $\\hat{\\mathbf{w}}$ has a unique finite norm.",
-        "Adding an $L_2$ regularization term $\\\\frac{\\lambda}{2}\\|\\mathbf{w}\\|_2^2$ ($\\lambda > 0$) makes the objective strictly convex."
+        "Adding an $L_2$ regularization term $\\frac{\\lambda}{2}\\|\\mathbf{w}\\|_2^2$ ($\\lambda > 0$) makes the objective strictly convex."
       ],
-      "explanationEn": "Binary cross-entropy for logistic regression is convex (A true), the boundary $\\mathbf{w}^T\\mathbf{x}+b=0$ is linear/hyperplane (B true), and adding $\\\\frac{\\lambda}{2}\\|\\mathbf{w}\\|_2^2$ adds positive-definite curvature making it strictly convex (D true). On linearly separable data without regularization, scaling $\\mathbf{w} \\\\to \\infty$ drives loss toward $0$, so no finite MLE exists (C false). Hence, options (A), (B), and (D) are correct."
+      "explanationEn": "Binary cross-entropy for logistic regression is convex (A true), the boundary $\\mathbf{w}^T\\mathbf{x}+b=0$ is linear/hyperplane (B true), and adding $\\frac{\\lambda}{2}\\|\\mathbf{w}\\|_2^2$ adds positive-definite curvature making it strictly convex (D true). On linearly separable data without regularization, scaling $\\mathbf{w} \\to \\infty$ drives loss toward $0$, so no finite MLE exists (C false). Hence, options (A), (B), and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q07",
@@ -284,7 +284,7 @@
       "natMax": 40.0,
       "questionTextEn": "To select the best regularization parameter $\\lambda \\in \\{0.01, 0.1, 1, 10\\}$ for Ridge regression, $10$-fold cross-validation is performed on a training set of $500$ samples. Excluding the final refit on the full training set, the total number of models fitted during cross-validation is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Each of the $4$ candidate values of $\\lambda$ is evaluated across $10$ folds, requiring $4 \\\\times 10 = 40$ model fits."
+      "explanationEn": "Each of the $4$ candidate values of $\\lambda$ is evaluated across $10$ folds, requiring $4 \\times 10 = 40$ model fits."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q10",
@@ -328,14 +328,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "A single neuron computes $\\hat{y} = \\sigma(wx)$ where $\\sigma(z) = \\\\frac{1}{1+e^{-z}}$, and is trained with squared loss $L = \\\\frac{1}{2}(\\hat{y} - y)^2$. For input $x = 2$, target $y = 1$, and current weight $w = 0$, what is the gradient $\\\\frac{\\partial L}{\\partial w}$?",
+      "questionTextEn": "A single neuron computes $\\hat{y} = \\sigma(wx)$ where $\\sigma(z) = \\frac{1}{1+e^{-z}}$, and is trained with squared loss $L = \\frac{1}{2}(\\hat{y} - y)^2$. For input $x = 2$, target $y = 1$, and current weight $w = 0$, what is the gradient $\\frac{\\partial L}{\\partial w}$?",
       "optionsEn": [
         "$-0.25$",
         "$0.25$",
         "$-0.50$",
         "$-0.125$"
       ],
-      "explanationEn": "At $w = 0$, $z = wx = 0$, so $\\hat{y} = \\sigma(0) = 0.5$ and $\\sigma'(0) = 0.5(1-0.5) = 0.25$. By the chain rule, $\\\\frac{\\partial L}{\\partial w} = (\\hat{y} - y)\\sigma'(z)x = (0.5 - 1)(0.25)(2) = -0.25$. Hence, option (A) is correct."
+      "explanationEn": "At $w = 0$, $z = wx = 0$, so $\\hat{y} = \\sigma(0) = 0.5$ and $\\sigma'(0) = 0.5(1-0.5) = 0.25$. By the chain rule, $\\frac{\\partial L}{\\partial w} = (\\hat{y} - y)\\sigma'(z)x = (0.5 - 1)(0.25)(2) = -0.25$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q12",
@@ -358,14 +358,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $\\mathbf{X} = \\mathbf{U}\\\\boldsymbol{\\Sigma}\\mathbf{V}^T$ be the thin SVD of a centered design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\\\times p}$ with singular values $\\sigma_1, \\dots, \\sigma_p$. For Ridge regression with penalty $\\lambda \\|\\mathbf{w}\\|_2^2$ ($\\lambda > 0$), the fitted values $\\hat{\\mathbf{y}}_{\\\\text{ridge}} = \\mathbf{X}\\hat{\\mathbf{w}}_{\\\\text{ridge}}$ can be written as $\\sum_{j=1}^p c_j (\\mathbf{u}_j^T \\mathbf{y})\\mathbf{u}_j$. What is the shrinkage factor $c_j$?",
+      "questionTextEn": "Let $\\mathbf{X} = \\mathbf{U}\\boldsymbol{\\Sigma}\\mathbf{V}^T$ be the thin SVD of a centered design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\times p}$ with singular values $\\sigma_1, \\dots, \\sigma_p$. For Ridge regression with penalty $\\lambda \\|\\mathbf{w}\\|_2^2$ ($\\lambda > 0$), the fitted values $\\hat{\\mathbf{y}}_{\\text{ridge}} = \\mathbf{X}\\hat{\\mathbf{w}}_{\\text{ridge}}$ can be written as $\\sum_{j=1}^p c_j (\\mathbf{u}_j^T \\mathbf{y})\\mathbf{u}_j$. What is the shrinkage factor $c_j$?",
       "optionsEn": [
         "$\\dfrac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}$",
         "$\\dfrac{\\sigma_j}{\\sigma_j + \\lambda}$",
         "$\\dfrac{\\sigma_j^2}{\\sigma_j^2 + \\lambda^2}$",
         "$\\dfrac{\\lambda}{\\sigma_j^2 + \\lambda}$"
       ],
-      "explanationEn": "Substituting $\\mathbf{X} = \\mathbf{U}\\\\boldsymbol{\\Sigma}\\mathbf{V}^T$ into $\\mathbf{X}(\\mathbf{X}^T\\mathbf{X} + \\lambda\\mathbf{I})^{-1}\\mathbf{X}^T\\mathbf{y}$ gives $\\mathbf{U}\\\\boldsymbol{\\Sigma}(\\\\boldsymbol{\\Sigma}^2 + \\lambda\\mathbf{I})^{-1}\\\\boldsymbol{\\Sigma}\\mathbf{U}^T\\mathbf{y} = \\sum_{j=1}^p \\\\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}(\\mathbf{u}_j^T\\mathbf{y})\\mathbf{u}_j$. Hence, option (A) is correct."
+      "explanationEn": "Substituting $\\mathbf{X} = \\mathbf{U}\\boldsymbol{\\Sigma}\\mathbf{V}^T$ into $\\mathbf{X}(\\mathbf{X}^T\\mathbf{X} + \\lambda\\mathbf{I})^{-1}\\mathbf{X}^T\\mathbf{y}$ gives $\\mathbf{U}\\boldsymbol{\\Sigma}(\\boldsymbol{\\Sigma}^2 + \\lambda\\mathbf{I})^{-1}\\boldsymbol{\\Sigma}\\mathbf{U}^T\\mathbf{y} = \\sum_{j=1}^p \\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}(\\mathbf{u}_j^T\\mathbf{y})\\mathbf{u}_j$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q13",
@@ -388,14 +388,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider binary logistic regression with negative log-likelihood $L(\\mathbf{w}) = -\\sum_{i=1}^n [y_i \\ln p_i + (1-y_i)\\ln(1-p_i)]$, where $y_i \\in \\{0, 1\\}$ and $p_i = \\sigma(\\mathbf{w}^T\\mathbf{x}_i) = \\\\frac{1}{1 + e^{-\\mathbf{w}^T\\mathbf{x}_i}}$. Which one of the following is the exact gradient $\\nabla_{\\mathbf{w}} L(\\mathbf{w})$?",
+      "questionTextEn": "Consider binary logistic regression with negative log-likelihood $L(\\mathbf{w}) = -\\sum_{i=1}^n [y_i \\ln p_i + (1-y_i)\\ln(1-p_i)]$, where $y_i \\in \\{0, 1\\}$ and $p_i = \\sigma(\\mathbf{w}^T\\mathbf{x}_i) = \\frac{1}{1 + e^{-\\mathbf{w}^T\\mathbf{x}_i}}$. Which one of the following is the exact gradient $\\nabla_{\\mathbf{w}} L(\\mathbf{w})$?",
       "optionsEn": [
         "$\\sum_{i=1}^n (y_i - p_i)\\mathbf{x}_i$",
         "$\\sum_{i=1}^n p_i(1 - p_i)(p_i - y_i)\\mathbf{x}_i$",
         "$\\sum_{i=1}^n (p_i - y_i)\\mathbf{x}_i$",
-        "$-\\sum_{i=1}^n \\\\frac{y_i}{p_i}\\mathbf{x}_i$"
+        "$-\\sum_{i=1}^n \\frac{y_i}{p_i}\\mathbf{x}_i$"
       ],
-      "explanationEn": "Using $\\\\frac{dp_i}{dz_i} = p_i(1-p_i)$ where $z_i = \\mathbf{w}^T\\mathbf{x}_i$: $\\\\frac{\\partial L}{\\partial z_i} = -\\left(\\\\frac{y_i}{p_i} - \\\\frac{1-y_i}{1-p_i}\\\\right)p_i(1-p_i) = -(y_i(1-p_i) - (1-y_i)p_i) = p_i - y_i$. By the chain rule, $\\nabla_{\\mathbf{w}} L(\\mathbf{w}) = \\sum_{i=1}^n (p_i - y_i)\\mathbf{x}_i$. Hence, option (C) is correct."
+      "explanationEn": "Using $\\frac{dp_i}{dz_i} = p_i(1-p_i)$ where $z_i = \\mathbf{w}^T\\mathbf{x}_i$: $\\frac{\\partial L}{\\partial z_i} = -\\left(\\frac{y_i}{p_i} - \\frac{1-y_i}{1-p_i}\\right)p_i(1-p_i) = -(y_i(1-p_i) - (1-y_i)p_i) = p_i - y_i$. By the chain rule, $\\nabla_{\\mathbf{w}} L(\\mathbf{w}) = \\sum_{i=1}^n (p_i - y_i)\\mathbf{x}_i$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q14",
@@ -423,9 +423,9 @@
         "The half-line $x \\le 0$",
         "The half-line $x \\ge 0$",
         "Empty, since both classes have the same mean",
-        "A bounded interval $|x| < \\sqrt{\\\\frac{8}{3}\\ln 2}$"
+        "A bounded interval $|x| < \\sqrt{\\frac{8}{3}\\ln 2}$"
       ],
-      "explanationEn": "Predict $Y=0$ when $p(x|0) > p(x|1)$: $\\\\frac{1}{\\sqrt{2\\pi}}e^{-x^2/2} > \\\\frac{1}{2\\sqrt{2\\pi}}e^{-x^2/8} \\iff 2 > e^{3x^2/8} \\iff \\\\frac{3}{8}x^2 < \\ln 2 \\iff |x| < \\sqrt{\\\\frac{8}{3}\\ln 2}$. Because the variances differ, the boundary is quadratic (two symmetric thresholds). Hence, option (D) is correct."
+      "explanationEn": "Predict $Y=0$ when $p(x|0) > p(x|1)$: $\\frac{1}{\\sqrt{2\\pi}}e^{-x^2/2} > \\frac{1}{2\\sqrt{2\\pi}}e^{-x^2/8} \\iff 2 > e^{3x^2/8} \\iff \\frac{3}{8}x^2 < \\ln 2 \\iff |x| < \\sqrt{\\frac{8}{3}\\ln 2}$. Because the variances differ, the boundary is quadratic (two symmetric thresholds). Hence, option (D) is correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q15",
@@ -454,12 +454,12 @@
       "natMax": null,
       "questionTextEn": "Consider Ridge regression minimizing $\\|\\mathbf{y} - \\mathbf{X}\\mathbf{w}\\|_2^2 + \\lambda \\|\\mathbf{w}\\|_2^2$ as the regularization parameter $\\lambda$ varies over $[0, \\infty)$ (assuming $\\mathbf{X}$ has full column rank). Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "As $\\lambda \\\\to 0^+$, $\\hat{\\mathbf{w}}_{\\\\text{ridge}}$ converges to the OLS solution $\\hat{\\mathbf{w}}_{\\\\text{OLS}}$.",
-        "As $\\lambda$ increases, the training residual sum of squares $\\|\\mathbf{y} - \\mathbf{X}\\hat{\\mathbf{w}}_{\\\\text{ridge}}\\|_2^2$ strictly decreases.",
-        "As $\\lambda \\\\to \\infty$, $\\hat{\\mathbf{w}}_{\\\\text{ridge}}$ converges to the zero vector $\\mathbf{0}$.",
-        "The $L_2$ norm $\\|\\hat{\\mathbf{w}}_{\\\\text{ridge}}(\\lambda)\\|_2$ is a non-increasing function of $\\lambda$."
+        "As $\\lambda \\to 0^+$, $\\hat{\\mathbf{w}}_{\\text{ridge}}$ converges to the OLS solution $\\hat{\\mathbf{w}}_{\\text{OLS}}$.",
+        "As $\\lambda$ increases, the training residual sum of squares $\\|\\mathbf{y} - \\mathbf{X}\\hat{\\mathbf{w}}_{\\text{ridge}}\\|_2^2$ strictly decreases.",
+        "As $\\lambda \\to \\infty$, $\\hat{\\mathbf{w}}_{\\text{ridge}}$ converges to the zero vector $\\mathbf{0}$.",
+        "The $L_2$ norm $\\|\\hat{\\mathbf{w}}_{\\text{ridge}}(\\lambda)\\|_2$ is a non-increasing function of $\\lambda$."
       ],
-      "explanationEn": "At $\\lambda \\\\to 0^+$, Ridge reduces to OLS (A true); as $\\lambda \\\\to \\infty$, the penalty dominates forcing $\\hat{\\mathbf{w}} \\\\to \\mathbf{0}$ (C true); increasing $\\lambda$ shrinks the weight norm $\\|\\hat{\\mathbf{w}}\\|_2$ monotonically (D true) while increasing (not decreasing) the training RSS (B false). Hence, options (A), (C), and (D) are correct."
+      "explanationEn": "At $\\lambda \\to 0^+$, Ridge reduces to OLS (A true); as $\\lambda \\to \\infty$, the penalty dominates forcing $\\hat{\\mathbf{w}} \\to \\mathbf{0}$ (C true); increasing $\\lambda$ shrinks the weight norm $\\|\\hat{\\mathbf{w}}\\|_2$ monotonically (D true) while increasing (not decreasing) the training RSS (B false). Hence, options (A), (C), and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q16",
@@ -493,7 +493,7 @@
         "Adding a constant vector $\\mathbf{c}$ to every data point $\\mathbf{x}_i \\mapsto \\mathbf{x}_i + \\mathbf{c}$ does not change the sample covariance matrix or the principal component directions.",
         "If a dataset in $\\mathbb{R}^{50}$ has only $n = 20$ samples, at most $19$ eigenvalues of its sample covariance matrix can be strictly positive."
       ],
-      "explanationEn": "PCA performs feature extraction via linear combinations, not feature selection (B true, A false). Shifting all points by $\\mathbf{c}$ shifts the mean by $\\mathbf{c}$, leaving $\\mathbf{x}_i - \\\\bar{\\mathbf{x}}$ unchanged (C true). With $n = 20$ centered points, $\\sum_{i=1}^{20}(\\mathbf{x}_i - \\\\bar{\\mathbf{x}}) = \\mathbf{0}$, so $\\\\text{rank}(\\mathbf{S}) \\le n - 1 = 19$ (D true). Hence, options (B), (C), and (D) are correct."
+      "explanationEn": "PCA performs feature extraction via linear combinations, not feature selection (B true, A false). Shifting all points by $\\mathbf{c}$ shifts the mean by $\\mathbf{c}$, leaving $\\mathbf{x}_i - \\bar{\\mathbf{x}}$ unchanged (C true). With $n = 20$ centered points, $\\sum_{i=1}^{20}(\\mathbf{x}_i - \\bar{\\mathbf{x}}) = \\mathbf{0}$, so $\\text{rank}(\\mathbf{S}) \\le n - 1 = 19$ (D true). Hence, options (B), (C), and (D) are correct."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q17",
@@ -569,7 +569,7 @@
       "natMax": 0.9,
       "questionTextEn": "A regression model produces predictions $\\hat{\\mathbf{y}} = [2, 5, 5, 8]^T$ for true target values $\\mathbf{y} = [2, 4, 6, 8]^T$. The coefficient of determination $R^2$ is ________ (rounded off to one decimal place).",
       "optionsEn": [],
-      "explanationEn": "The sample mean is $\\\\bar{y} = 5$, so $\\\\text{TSS} = (2-5)^2 + (4-5)^2 + (6-5)^2 + (8-5)^2 = 20$. The residual sum of squares is $\\\\text{RSS} = 0^2 + (-1)^2 + 1^2 + 0^2 = 2$. Thus $R^2 = 1 - \\\\frac{2}{20} = 0.9$."
+      "explanationEn": "The sample mean is $\\bar{y} = 5$, so $\\text{TSS} = (2-5)^2 + (4-5)^2 + (6-5)^2 + (8-5)^2 = 20$. The residual sum of squares is $\\text{RSS} = 0^2 + (-1)^2 + 1^2 + 0^2 = 2$. Thus $R^2 = 1 - \\frac{2}{20} = 0.9$."
     },
     {
       "questionId": "gate_da_topic_machine_learning_02_q20",
@@ -588,9 +588,9 @@
       "correct_indices": [],
       "natMin": 2.5,
       "natMax": 2.5,
-      "questionTextEn": "Consider Ridge regression minimizing $\\|\\mathbf{y} - \\mathbf{X}\\mathbf{w}\\|_2^2 + \\lambda \\|\\mathbf{w}\\|_2^2$ with $\\lambda = 2$, design matrix $\\mathbf{X} = \\\\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$, and target $\\mathbf{y} = \\\\begin{bmatrix} 4 \\\\ 2 \\end{bmatrix}$. The squared Euclidean norm $\\|\\hat{\\mathbf{w}}_{\\\\text{ridge}}\\|_2^2$ of the optimal weight vector is ________ (rounded off to one decimal place).",
+      "questionTextEn": "Consider Ridge regression minimizing $\\|\\mathbf{y} - \\mathbf{X}\\mathbf{w}\\|_2^2 + \\lambda \\|\\mathbf{w}\\|_2^2$ with $\\lambda = 2$, design matrix $\\mathbf{X} = \\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$, and target $\\mathbf{y} = \\begin{bmatrix} 4 \\\\ 2 \\end{bmatrix}$. The squared Euclidean norm $\\|\\hat{\\mathbf{w}}_{\\text{ridge}}\\|_2^2$ of the optimal weight vector is ________ (rounded off to one decimal place).",
       "optionsEn": [],
-      "explanationEn": "Compute $\\mathbf{X}^T\\mathbf{X} = \\\\begin{bmatrix} 2 & 0 \\\\ 0 & 2 \\end{bmatrix}$ and $\\mathbf{X}^T\\mathbf{y} = \\\\begin{bmatrix} 6 \\\\ 2 \\end{bmatrix}$. Adding $\\lambda\\mathbf{I} = 2\\mathbf{I}$ gives $4\\mathbf{I}\\hat{\\mathbf{w}} = [6, 2]^T \\implies \\hat{\\mathbf{w}} = [1.5, 0.5]^T$. Thus $\\|\\hat{\\mathbf{w}}\\|_2^2 = 1.5^2 + 0.5^2 = 2.25 + 0.25 = 2.5$."
+      "explanationEn": "Compute $\\mathbf{X}^T\\mathbf{X} = \\begin{bmatrix} 2 & 0 \\\\ 0 & 2 \\end{bmatrix}$ and $\\mathbf{X}^T\\mathbf{y} = \\begin{bmatrix} 6 \\\\ 2 \\end{bmatrix}$. Adding $\\lambda\\mathbf{I} = 2\\mathbf{I}$ gives $4\\mathbf{I}\\hat{\\mathbf{w}} = [6, 2]^T \\implies \\hat{\\mathbf{w}} = [1.5, 0.5]^T$. Thus $\\|\\hat{\\mathbf{w}}\\|_2^2 = 1.5^2 + 0.5^2 = 2.25 + 0.25 = 2.5$."
     }
   ],
   "partId": "part_07_ml",

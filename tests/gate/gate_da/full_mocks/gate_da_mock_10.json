@@ -236,14 +236,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Two athletes start simultaneously from the same point on a $600\\\\text{ m}$ circular track and run in the same direction at constant speeds of $6\\\\text{ m/s}$ and $4\\\\text{ m/s}$. After how many minutes will they both be at the starting point together for the first time?",
+      "questionTextEn": "Two athletes start simultaneously from the same point on a $600\\text{ m}$ circular track and run in the same direction at constant speeds of $6\\text{ m/s}$ and $4\\text{ m/s}$. After how many minutes will they both be at the starting point together for the first time?",
       "optionsEn": [
         "$5$ minutes",
         "$4$ minutes",
         "$6$ minutes",
         "$10$ minutes"
       ],
-      "explanationEn": "Lap times are $\\\\frac{600}{6} = 100\\\\text{ s}$ and $\\\\frac{600}{4} = 150\\\\text{ s}$. They meet again at the starting point after $\\\\text{lcm}(100, 150) = 300\\\\text{ s} = 5$ minutes. Option (A) is correct."
+      "explanationEn": "Lap times are $\\frac{600}{6} = 100\\text{ s}$ and $\\frac{600}{4} = 150\\text{ s}$. They meet again at the starting point after $\\text{lcm}(100, 150) = 300\\text{ s} = 5$ minutes. Option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q08",
@@ -296,14 +296,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "What is the exact value of the sum $\\displaystyle\\sum_{k=1}^{99} \\\\frac{1}{\\sqrt{k} + \\sqrt{k+1}}$?",
+      "questionTextEn": "What is the exact value of the sum $\\displaystyle\\sum_{k=1}^{99} \\frac{1}{\\sqrt{k} + \\sqrt{k+1}}$?",
       "optionsEn": [
         "$9$",
         "$10$",
         "$11$",
         "$99/10$"
       ],
-      "explanationEn": "Rationalizing each term gives $\\\\frac{1}{\\sqrt{k} + \\sqrt{k+1}} = \\sqrt{k+1} - \\sqrt{k}$. Summing from $k=1$ to $99$ telescopes to $\\sqrt{100} - \\sqrt{1} = 10 - 1 = 9$. Option (A) is correct."
+      "explanationEn": "Rationalizing each term gives $\\frac{1}{\\sqrt{k} + \\sqrt{k+1}} = \\sqrt{k+1} - \\sqrt{k}$. Summing from $k=1$ to $99$ telescopes to $\\sqrt{100} - \\sqrt{1} = 10 - 1 = 9$. Option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q10",
@@ -333,7 +333,7 @@
         "$483$",
         "$363$"
       ],
-      "explanationEn": "Since $\\\\text{lcm}(8, 12, 15) = 120$, any number leaving remainder $3$ upon division by $8, 12, 15$ has the form $N = 120k + 3$. Requiring $120k + 3 \\equiv 0 \\pmod{11}$ gives $10k + 3 \\equiv -k + 3 \\equiv 0 \\pmod{11} \\implies k = 3$. Thus $N = 120(3) + 3 = 363$. Option (D) is correct."
+      "explanationEn": "Since $\\text{lcm}(8, 12, 15) = 120$, any number leaving remainder $3$ upon division by $8, 12, 15$ has the form $N = 120k + 3$. Requiring $120k + 3 \\equiv 0 \\pmod{11}$ gives $10k + 3 \\equiv -k + 3 \\equiv 0 \\pmod{11} \\implies k = 3$. Thus $N = 120(3) + 3 = 363$. Option (D) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q11",
@@ -356,14 +356,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Evaluate the limit $\\lim_{x \\\\to \\infty} \\left(1 + \\\\frac{3}{x}\\\\right)^{2x}$.",
+      "questionTextEn": "Evaluate the limit $\\lim_{x \\to \\infty} \\left(1 + \\frac{3}{x}\\right)^{2x}$.",
       "optionsEn": [
         "$e^3$",
         "$e^6$",
         "$e^5$",
         "$e^{3/2}$"
       ],
-      "explanationEn": "Using $\\lim_{x \\\\to \\infty} \\left(1 + \\\\frac{a}{x}\\\\right)^{bx} = e^{ab}$ with $a = 3$ and $b = 2$, the limit equals $e^{3 \\\\times 2} = e^6$. Hence, option (B) is correct."
+      "explanationEn": "Using $\\lim_{x \\to \\infty} \\left(1 + \\frac{a}{x}\\right)^{bx} = e^{ab}$ with $a = 3$ and $b = 2$, the limit equals $e^{3 \\times 2} = e^6$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q12",
@@ -416,14 +416,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In first-order logic, which formula is logically equivalent to $\\neg \\forall x \\, \\exists y \\, (P(x, y) \\\\to Q(x, y))$?",
+      "questionTextEn": "In first-order logic, which formula is logically equivalent to $\\neg \\forall x \\, \\exists y \\, (P(x, y) \\to Q(x, y))$?",
       "optionsEn": [
-        "$\\exists x \\, \\forall y \\, (P(x, y) \\\\to \\neg Q(x, y))$",
+        "$\\exists x \\, \\forall y \\, (P(x, y) \\to \\neg Q(x, y))$",
         "$\\exists x \\, \\forall y \\, (P(x, y) \\land \\neg Q(x, y))$",
         "$\\forall x \\, \\exists y \\, (\\neg P(x, y) \\land Q(x, y))$",
         "$\\exists x \\, \\forall y \\, (\\neg P(x, y) \\lor \\neg Q(x, y))$"
       ],
-      "explanationEn": "Pushing negation inward flips $\\forall$ to $\\exists$ and $\\exists$ to $\\forall$: $\\exists x \\, \\forall y \\, \\neg(P(x,y) \\\\to Q(x,y))$. Since $\\neg(A \\\\to B) \\equiv A \\land \\neg B$, we obtain $\\exists x \\, \\forall y \\, (P(x, y) \\land \\neg Q(x, y))$. Hence, option (B) is correct."
+      "explanationEn": "Pushing negation inward flips $\\forall$ to $\\exists$ and $\\exists$ to $\\forall$: $\\exists x \\, \\forall y \\, \\neg(P(x,y) \\to Q(x,y))$. Since $\\neg(A \\to B) \\equiv A \\land \\neg B$, we obtain $\\exists x \\, \\forall y \\, (P(x, y) \\land \\neg Q(x, y))$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q14",
@@ -476,14 +476,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "For any two random variables $X$ and $Y$ with finite second moments, the Law of Total Variance states that $\\\\text{Var}(X)$ equals:",
+      "questionTextEn": "For any two random variables $X$ and $Y$ with finite second moments, the Law of Total Variance states that $\\text{Var}(X)$ equals:",
       "optionsEn": [
-        "$E[\\\\text{Var}(X \\mid Y)] + \\\\text{Var}(E[X \\mid Y])$",
-        "$E[\\\\text{Var}(X \\mid Y)] - \\\\text{Var}(E[X \\mid Y])$",
-        "$\\\\text{Var}(E[X \\mid Y])$",
-        "$E[\\\\text{Var}(X \\mid Y)] \\cdot \\\\text{Var}(E[X \\mid Y])$"
+        "$E[\\text{Var}(X \\mid Y)] + \\text{Var}(E[X \\mid Y])$",
+        "$E[\\text{Var}(X \\mid Y)] - \\text{Var}(E[X \\mid Y])$",
+        "$\\text{Var}(E[X \\mid Y])$",
+        "$E[\\text{Var}(X \\mid Y)] \\cdot \\text{Var}(E[X \\mid Y])$"
       ],
-      "explanationEn": "By the Law of Total Variance (Eve's Law), $\\\\text{Var}(X) = E[\\\\text{Var}(X \\mid Y)] + \\\\text{Var}(E[X \\mid Y])$. Option (A) is correct."
+      "explanationEn": "By the Law of Total Variance (Eve's Law), $\\text{Var}(X) = E[\\text{Var}(X \\mid Y)] + \\text{Var}(E[X \\mid Y])$. Option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q16",
@@ -543,7 +543,7 @@
         "Reject $H_0$ at $\\alpha = 0.05$, but fail to reject $H_0$ at $\\alpha = 0.01$.",
         "Fail to reject $H_0$ at $\\alpha = 0.05$, but reject $H_0$ at $\\alpha = 0.01$."
       ],
-      "explanationEn": "We reject $H_0$ iff $p\\\\text{-value} \\le \\alpha$. Since $0.01 < 0.0316 \\le 0.05$, we reject $H_0$ at $\\alpha = 0.05$ and fail to reject at $\\alpha = 0.01$. Option (C) is correct."
+      "explanationEn": "We reject $H_0$ iff $p\\text{-value} \\le \\alpha$. Since $0.01 < 0.0316 \\le 0.05$, we reject $H_0$ at $\\alpha = 0.05$ and fail to reject at $\\alpha = 0.01$. Option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q18",
@@ -566,7 +566,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In the first step of Gaussian elimination (without pivoting) applied to $A = \\\\begin{bmatrix} 2 & 4 & 1 \\\\ 6 & 15 & 5 \\\\ -4 & -2 & 3 \\end{bmatrix}$, what is the resulting $(2, 2)$-entry after eliminating the subdiagonal entries in column $1$?",
+      "questionTextEn": "In the first step of Gaussian elimination (without pivoting) applied to $A = \\begin{bmatrix} 2 & 4 & 1 \\\\ 6 & 15 & 5 \\\\ -4 & -2 & 3 \\end{bmatrix}$, what is the resulting $(2, 2)$-entry after eliminating the subdiagonal entries in column $1$?",
       "optionsEn": [
         "$1$",
         "$3$",
@@ -633,7 +633,7 @@
         "All its descendants given its parents.",
         "All its ancestors given its children."
       ],
-      "explanationEn": "By definition of a Bayesian network, each variable $X$ is conditionally independent of all its non-descendants given its direct parents $\\\\text{Pa}(X)$. Hence, option (B) is correct."
+      "explanationEn": "By definition of a Bayesian network, each variable $X$ is conditionally independent of all its non-descendants given its direct parents $\\text{Pa}(X)$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q21",
@@ -686,14 +686,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "What is the maximum possible value of the derivative $\\sigma'(z)$ of the logistic sigmoid function $\\sigma(z) = \\\\frac{1}{1+e^{-z}}$ over all $z \\in \\mathbb{R}$?",
+      "questionTextEn": "What is the maximum possible value of the derivative $\\sigma'(z)$ of the logistic sigmoid function $\\sigma(z) = \\frac{1}{1+e^{-z}}$ over all $z \\in \\mathbb{R}$?",
       "optionsEn": [
         "$0.25$",
         "$0.50$",
         "$1.00$",
         "$0.75$"
       ],
-      "explanationEn": "Since $\\sigma'(z) = \\sigma(z)(1 - \\sigma(z))$ and $\\sigma(z) \\in (0, 1)$, the product $p(1-p)$ attains its maximum of $0.5 \\\\times 0.5 = 0.25$ at $z = 0$. Hence, option (A) is correct."
+      "explanationEn": "Since $\\sigma'(z) = \\sigma(z)(1 - \\sigma(z))$ and $\\sigma(z) \\in (0, 1)$, the product $p(1-p)$ attains its maximum of $0.5 \\times 0.5 = 0.25$ at $z = 0$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q23",
@@ -750,14 +750,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Which of the following statements about 1D Newton's method for minimizing a twice-differentiable function $f: \\mathbb{R} \\\\to \\mathbb{R}$ is/are **TRUE**?",
+      "questionTextEn": "Which of the following statements about 1D Newton's method for minimizing a twice-differentiable function $f: \\mathbb{R} \\to \\mathbb{R}$ is/are **TRUE**?",
       "optionsEn": [
         "For a strictly convex quadratic $f(x) = ax^2 + bx + c$ ($a > 0$), Newton's method reaches the exact global minimizer in $1$ iteration from any starting point $x_0$",
         "Newton's method is guaranteed to converge globally for every smooth function $f$",
         "Newton's method can fail or divide by zero if $f''(x_k) = 0$",
         "Near a strict local minimizer with $f''(x^*) > 0$, Newton's method typically exhibits quadratic convergence"
       ],
-      "explanationEn": "For a quadratic, $f'(x) = 2ax + b$ and $f''(x) = 2a$, so $x_1 = x_0 - \\\\frac{2ax_0 + b}{2a} = -\\\\frac{b}{2a}$ in 1 step (A). Division by zero occurs if $f''(x_k) = 0$ (C), and convergence near a simple root of $f'$ is quadratic (D). Global convergence is NOT guaranteed for general smooth functions (B false). Hence, options (A), (C), and (D) are correct."
+      "explanationEn": "For a quadratic, $f'(x) = 2ax + b$ and $f''(x) = 2a$, so $x_1 = x_0 - \\frac{2ax_0 + b}{2a} = -\\frac{b}{2a}$ in 1 step (A). Division by zero occurs if $f''(x_k) = 0$ (C), and convergence near a simple root of $f'$ is quadratic (D). Global convergence is NOT guaranteed for general smooth functions (B false). Hence, options (A), (C), and (D) are correct."
     },
     {
       "questionId": "gate_da_mock_10_q25",
@@ -818,7 +818,7 @@
       "natMax": null,
       "questionTextEn": "Consider a Pearson chi-squared goodness-of-fit test with $k$ mutually exclusive categories, observed counts $O_i$, and expected counts $E_i > 0$ under $H_0$ (with no unknown parameters estimated from the data). Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "The test statistic is $\\chi^2 = \\displaystyle\\sum_{i=1}^{k} \\\\frac{(O_i - E_i)^2}{E_i}$.",
+        "The test statistic is $\\chi^2 = \\displaystyle\\sum_{i=1}^{k} \\frac{(O_i - E_i)^2}{E_i}$.",
         "Under $H_0$, the test statistic asymptotically follows $\\chi^2_{k-1}$.",
         "The test statistic can take negative values when $O_i < E_i$.",
         "The null hypothesis is rejected when $\\chi^2$ is close to $0$."
@@ -916,14 +916,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "For arbitrary propositions $p$ and $q$, which of the following formulas is/are logically equivalent to $p \\\\to q$?",
+      "questionTextEn": "For arbitrary propositions $p$ and $q$, which of the following formulas is/are logically equivalent to $p \\to q$?",
       "optionsEn": [
         "$\\neg(p \\land \\neg q)$",
-        "$q \\\\to p$",
-        "$\\neg q \\\\to \\neg p$",
-        "$\\neg p \\\\to \\neg q$"
+        "$q \\to p$",
+        "$\\neg q \\to \\neg p$",
+        "$\\neg p \\to \\neg q$"
       ],
-      "explanationEn": "By definition, $p \\\\to q \\equiv \\neg p \\lor q \\equiv \\neg(p \\land \\neg q)$ (A true) and equals its contrapositive $\\neg q \\\\to \\neg p$ (C true). The converse $q \\\\to p$ (B) and inverse $\\neg p \\\\to \\neg q$ (D) are not equivalent to $p \\\\to q$. Hence, options (A) and (C) are correct."
+      "explanationEn": "By definition, $p \\to q \\equiv \\neg p \\lor q \\equiv \\neg(p \\land \\neg q)$ (A true) and equals its contrapositive $\\neg q \\to \\neg p$ (C true). The converse $q \\to p$ (B) and inverse $\\neg p \\to \\neg q$ (D) are not equivalent to $p \\to q$. Hence, options (A) and (C) are correct."
     },
     {
       "questionId": "gate_da_mock_10_q30",
@@ -944,7 +944,7 @@
       "natMax": 0.25,
       "questionTextEn": "A continuous random variable $X$ has probability density function $f_X(x) = k x^3$ for $0 \\le x \\le 2$, and $0$ otherwise. The value of the constant $k$ is ________. (Rounded off to two decimal places)",
       "optionsEn": [],
-      "explanationEn": "Integrating over $[0, 2]$ gives $\\int_0^2 k x^3\\,dx = k \\left[\\\\frac{x^4}{4}\\\\right]_0^2 = 4k = 1 \\implies k = 0.25$."
+      "explanationEn": "Integrating over $[0, 2]$ gives $\\int_0^2 k x^3\\,dx = k \\left[\\frac{x^4}{4}\\right]_0^2 = 4k = 1 \\implies k = 0.25$."
     },
     {
       "questionId": "gate_da_mock_10_q31",
@@ -965,7 +965,7 @@
       "natMax": 24.0,
       "questionTextEn": "How many edges are there in the complete bipartite graph $K_{4, 6}$?",
       "optionsEn": [],
-      "explanationEn": "In a complete bipartite graph $K_{m, n}$, every vertex in the partition of size $m$ is connected to every vertex in the partition of size $n$, giving $m \\\\times n = 4 \\\\times 6 = 24$ edges."
+      "explanationEn": "In a complete bipartite graph $K_{m, n}$, every vertex in the partition of size $m$ is connected to every vertex in the partition of size $n$, giving $m \\times n = 4 \\times 6 = 24$ edges."
     },
     {
       "questionId": "gate_da_mock_10_q32",
@@ -986,7 +986,7 @@
       "natMax": 60.0,
       "questionTextEn": "A $3$-dimensional data cube has concept hierarchies with $2$, $3$, and $4$ levels (excluding the `ALL` level) along its three dimensions, respectively. What is the total number of cuboids in the data cube?",
       "optionsEn": [],
-      "explanationEn": "Total cuboids $= \\prod_{i=1}^3 (L_i + 1) = (2 + 1)(3 + 1)(4 + 1) = 3 \\\\times 4 \\\\times 5 = 60$."
+      "explanationEn": "Total cuboids $= \\prod_{i=1}^3 (L_i + 1) = (2 + 1)(3 + 1)(4 + 1) = 3 \\times 4 \\times 5 = 60$."
     },
     {
       "questionId": "gate_da_mock_10_q33",
@@ -1005,9 +1005,9 @@
       "correct_indices": [],
       "natMin": 11.0,
       "natMax": 11.0,
-      "questionTextEn": "In a Bayesian network $A \\\\to B$, random variable $A$ can take $3$ distinct values and random variable $B$ can take $4$ distinct values. The minimum number of independent parameters required to specify the joint distribution $P(A, B)$ using this network is ________ (answer in integer).",
+      "questionTextEn": "In a Bayesian network $A \\to B$, random variable $A$ can take $3$ distinct values and random variable $B$ can take $4$ distinct values. The minimum number of independent parameters required to specify the joint distribution $P(A, B)$ using this network is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "$P(A)$ requires $3 - 1 = 2$ independent parameters. For each of the $3$ values of $A$, $P(B \\mid A = a)$ requires $4 - 1 = 3$ independent parameters, giving $3 \\\\times 3 = 9$. Total $= 2 + 9 = 11$."
+      "explanationEn": "$P(A)$ requires $3 - 1 = 2$ independent parameters. For each of the $3$ values of $A$, $P(B \\mid A = a)$ requires $4 - 1 = 3$ independent parameters, giving $3 \\times 3 = 9$. Total $= 2 + 9 = 11$."
     },
     {
       "questionId": "gate_da_mock_10_q34",
@@ -1049,7 +1049,7 @@
       "natMax": 0.4,
       "questionTextEn": "A hard-margin linear SVM in $\\mathbb{R}^3$ has optimal canonical hyperplane $3x_1 - 4x_2 + 2 = 0$ (where support vectors satisfy $y_i(\\mathbf{w}^T\\mathbf{x}_i + b) = 1$). The total margin width between the two supporting hyperplanes is ________ (rounded off to one decimal place).",
       "optionsEn": [],
-      "explanationEn": "Here $\\mathbf{w} = [3, -4, 0]^T$, so $\\|\\mathbf{w}\\|_2 = \\sqrt{3^2 + (-4)^2 + 0^2} = 5$. The margin width is $\\\\frac{2}{\\|\\mathbf{w}\\|_2} = \\\\frac{2}{5} = 0.4$."
+      "explanationEn": "Here $\\mathbf{w} = [3, -4, 0]^T$, so $\\|\\mathbf{w}\\|_2 = \\sqrt{3^2 + (-4)^2 + 0^2} = 5$. The margin width is $\\frac{2}{\\|\\mathbf{w}\\|_2} = \\frac{2}{5} = 0.4$."
     },
     {
       "questionId": "gate_da_mock_10_q36",
@@ -1102,14 +1102,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "What is the least-squares solution $\\hat{\\mathbf{x}} = (\\hat{x}_1, \\hat{x}_2)^T$ to the overdetermined system $\\\\begin{bmatrix} 1 & 0 \\\\ 1 & 1 \\\\ 1 & 2 \\end{bmatrix}\\mathbf{x} = \\\\begin{bmatrix} 1 \\\\ 2 \\\\ 4 \\end{bmatrix}$?",
+      "questionTextEn": "What is the least-squares solution $\\hat{\\mathbf{x}} = (\\hat{x}_1, \\hat{x}_2)^T$ to the overdetermined system $\\begin{bmatrix} 1 & 0 \\\\ 1 & 1 \\\\ 1 & 2 \\end{bmatrix}\\mathbf{x} = \\begin{bmatrix} 1 \\\\ 2 \\\\ 4 \\end{bmatrix}$?",
       "optionsEn": [
-        "$\\left(\\\\frac{2}{3}, \\\\frac{3}{2}\\\\right)^T$",
-        "$\\left(\\\\frac{5}{6}, \\\\frac{3}{2}\\\\right)^T$",
-        "$\\left(\\\\frac{5}{6}, \\\\frac{4}{3}\\\\right)^T$",
-        "$\\left(1, \\\\frac{3}{2}\\\\right)^T$"
+        "$\\left(\\frac{2}{3}, \\frac{3}{2}\\right)^T$",
+        "$\\left(\\frac{5}{6}, \\frac{3}{2}\\right)^T$",
+        "$\\left(\\frac{5}{6}, \\frac{4}{3}\\right)^T$",
+        "$\\left(1, \\frac{3}{2}\\right)^T$"
       ],
-      "explanationEn": "Form the normal equations $A^T A \\hat{\\mathbf{x}} = A^T \\mathbf{b}$: $A^T A = \\\\begin{bmatrix} 3 & 3 \\\\ 3 & 5 \\end{bmatrix}$ and $A^T \\mathbf{b} = \\\\begin{bmatrix} 7 \\\\ 10 \\end{bmatrix}$. Solving $3\\hat{x}_1 + 3\\hat{x}_2 = 7$ and $3\\hat{x}_1 + 5\\hat{x}_2 = 10$ gives $2\\hat{x}_2 = 3 \\implies \\hat{x}_2 = \\\\frac{3}{2}$ and $\\hat{x}_1 = \\\\frac{7 - 9/2}{3} = \\\\frac{5}{6}$. Hence, option (B) is correct."
+      "explanationEn": "Form the normal equations $A^T A \\hat{\\mathbf{x}} = A^T \\mathbf{b}$: $A^T A = \\begin{bmatrix} 3 & 3 \\\\ 3 & 5 \\end{bmatrix}$ and $A^T \\mathbf{b} = \\begin{bmatrix} 7 \\\\ 10 \\end{bmatrix}$. Solving $3\\hat{x}_1 + 3\\hat{x}_2 = 7$ and $3\\hat{x}_1 + 5\\hat{x}_2 = 10$ gives $2\\hat{x}_2 = 3 \\implies \\hat{x}_2 = \\frac{3}{2}$ and $\\hat{x}_1 = \\frac{7 - 9/2}{3} = \\frac{5}{6}$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q38",
@@ -1135,11 +1135,11 @@
       "questionTextEn": "Let $\\mathbf{u}, \\mathbf{v} \\in \\mathbb{R}^5$ satisfy $\\mathbf{v}^T \\mathbf{u} = 4$. What is the determinant of $M = 3I_5 + 2\\mathbf{u}\\mathbf{v}^T$?",
       "optionsEn": [
         "$3^5$",
-        "$11 \\\\times 3^5$",
-        "$11 \\\\times 3^4$",
-        "$8 \\\\times 3^4$"
+        "$11 \\times 3^5$",
+        "$11 \\times 3^4$",
+        "$8 \\times 3^4$"
       ],
-      "explanationEn": "The rank-1 matrix $2\\mathbf{u}\\mathbf{v}^T$ has eigenvalue $2(\\mathbf{v}^T\\mathbf{u}) = 8$ (multiplicity 1) and $0$ (multiplicity 4). Adding $3I_5$ shifts all eigenvalues by $+3$, giving $11$ (multiplicity 1) and $3$ (multiplicity 4). Thus $\\det(M) = 11 \\\\times 3^4$. Hence, option (C) is correct."
+      "explanationEn": "The rank-1 matrix $2\\mathbf{u}\\mathbf{v}^T$ has eigenvalue $2(\\mathbf{v}^T\\mathbf{u}) = 8$ (multiplicity 1) and $0$ (multiplicity 4). Adding $3I_5$ shifts all eigenvalues by $+3$, giving $11$ (multiplicity 1) and $3$ (multiplicity 4). Thus $\\det(M) = 11 \\times 3^4$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q39",
@@ -1162,14 +1162,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Suppose the following two premises are true: (1) If the server crashes ($C$), then the backup activates ($B$): $C \\\\to B$. (2) The backup did not activate: $\\neg B$. Which inference rule directly derives $\\neg C$?",
+      "questionTextEn": "Suppose the following two premises are true: (1) If the server crashes ($C$), then the backup activates ($B$): $C \\to B$. (2) The backup did not activate: $\\neg B$. Which inference rule directly derives $\\neg C$?",
       "optionsEn": [
         "Modus Tollens",
         "Modus Ponens",
         "Hypothetical Syllogism",
         "Disjunctive Syllogism"
       ],
-      "explanationEn": "Modus Tollens states that from $P \\\\to Q$ and $\\neg Q$, one can validly infer $\\neg P$. Applying it to $C \\\\to B$ and $\\neg B$ directly yields $\\neg C$. Hence, option (A) is correct."
+      "explanationEn": "Modus Tollens states that from $P \\to Q$ and $\\neg Q$, one can validly infer $\\neg P$. Applying it to $C \\to B$ and $\\neg B$ directly yields $\\neg C$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q40",
@@ -1229,7 +1229,7 @@
         "$\\neg P(f(x)) \\lor R(x, a)$",
         "$P(x) \\lor R(f(x), a)$"
       ],
-      "explanationEn": "Unifying $Q(f(x))$ with $Q(y)$ gives the MGU $\\\\theta = \\{y / f(x)\\}$. Resolving on $Q$ and applying $\\\\theta$ to the remaining literals yields $\\neg P(x) \\lor R(f(x), a)$. Hence, option (B) is correct."
+      "explanationEn": "Unifying $Q(f(x))$ with $Q(y)$ gives the MGU $\\theta = \\{y / f(x)\\}$. Resolving on $Q$ and applying $\\theta$ to the remaining literals yields $\\neg P(x) \\lor R(f(x), a)$. Hence, option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q42",
@@ -1259,7 +1259,7 @@
         "$0.01563$",
         "$0.05000$"
       ],
-      "explanationEn": "The one-sided $p$-value is $P(X \\ge 5 \\mid p = 0.5) = (0.5)^5 = \\\\frac{1}{32} = 0.03125$. Option (B) is correct."
+      "explanationEn": "The one-sided $p$-value is $P(X \\ge 5 \\mid p = 0.5) = (0.5)^5 = \\frac{1}{32} = 0.03125$. Option (B) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q43",
@@ -1342,14 +1342,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In a binary classification problem in $\\mathbb{R}^2$, the class means are $\\\\boldsymbol{\\mu}_1 = [2, 1]^T$ and $\\\\boldsymbol{\\mu}_2 = [0, -1]^T$, and the within-class scatter matrix is $\\mathbf{S}_W = \\\\begin{bmatrix} 2 & 0 \\\\ 0 & 1 \\end{bmatrix}$. Which one of the following vectors is parallel to the optimal Fisher Linear Discriminant projection direction $\\mathbf{u}^*$?",
+      "questionTextEn": "In a binary classification problem in $\\mathbb{R}^2$, the class means are $\\boldsymbol{\\mu}_1 = [2, 1]^T$ and $\\boldsymbol{\\mu}_2 = [0, -1]^T$, and the within-class scatter matrix is $\\mathbf{S}_W = \\begin{bmatrix} 2 & 0 \\\\ 0 & 1 \\end{bmatrix}$. Which one of the following vectors is parallel to the optimal Fisher Linear Discriminant projection direction $\\mathbf{u}^*$?",
       "optionsEn": [
         "$[1, 2]^T$",
         "$[1, 1]^T$",
         "$[2, 1]^T$",
         "$[4, 2]^T$"
       ],
-      "explanationEn": "For two classes, Fisher's optimal projection direction satisfies $\\mathbf{u}^* \\propto \\mathbf{S}_W^{-1}(\\\\boldsymbol{\\mu}_1 - \\\\boldsymbol{\\mu}_2) = \\\\begin{bmatrix} 1/2 & 0 \\\\ 0 & 1 \\end{bmatrix}\\\\begin{bmatrix} 2 \\\\ 2 \\end{bmatrix} = \\\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$. Hence, option (A) is correct."
+      "explanationEn": "For two classes, Fisher's optimal projection direction satisfies $\\mathbf{u}^* \\propto \\mathbf{S}_W^{-1}(\\boldsymbol{\\mu}_1 - \\boldsymbol{\\mu}_2) = \\begin{bmatrix} 1/2 & 0 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 2 \\\\ 2 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$. Hence, option (A) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q46",
@@ -1372,14 +1372,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In a $K$-class neural network classifier with logits $\\mathbf{z} = (z_1, \\dots, z_K)^T$, softmax probabilities $\\hat{y}_k = \\\\frac{e^{z_k}}{\\sum_{j=1}^K e^{z_j}}$, and cross-entropy loss $L = -\\sum_{k=1}^K y_k \\ln \\hat{y}_k$ for a one-hot true label vector $\\mathbf{y}$, what is $\\\\frac{\\partial L}{\\partial z_j}$?",
+      "questionTextEn": "In a $K$-class neural network classifier with logits $\\mathbf{z} = (z_1, \\dots, z_K)^T$, softmax probabilities $\\hat{y}_k = \\frac{e^{z_k}}{\\sum_{j=1}^K e^{z_j}}$, and cross-entropy loss $L = -\\sum_{k=1}^K y_k \\ln \\hat{y}_k$ for a one-hot true label vector $\\mathbf{y}$, what is $\\frac{\\partial L}{\\partial z_j}$?",
       "optionsEn": [
         "$y_j - \\hat{y}_j$",
         "$\\hat{y}_j(1 - \\hat{y}_j)(\\hat{y}_j - y_j)$",
         "$\\hat{y}_j - y_j$",
         "$-\\dfrac{y_j}{\\hat{y}_j}$"
       ],
-      "explanationEn": "Using $\\\\frac{\\partial \\hat{y}_k}{\\partial z_j} = \\hat{y}_k(\\delta_{kj} - \\hat{y}_j)$: $\\\\frac{\\partial L}{\\partial z_j} = -\\sum_k \\\\frac{y_k}{\\hat{y}_k}\\hat{y}_k(\\delta_{kj} - \\hat{y}_j) = -y_j + \\hat{y}_j\\sum_k y_k = \\hat{y}_j - y_j$ since $\\sum_k y_k = 1$. Hence, option (C) is correct."
+      "explanationEn": "Using $\\frac{\\partial \\hat{y}_k}{\\partial z_j} = \\hat{y}_k(\\delta_{kj} - \\hat{y}_j)$: $\\frac{\\partial L}{\\partial z_j} = -\\sum_k \\frac{y_k}{\\hat{y}_k}\\hat{y}_k(\\delta_{kj} - \\hat{y}_j) = -y_j + \\hat{y}_j\\sum_k y_k = \\hat{y}_j - y_j$ since $\\sum_k y_k = 1$. Hence, option (C) is correct."
     },
     {
       "questionId": "gate_da_mock_10_q47",
@@ -1406,14 +1406,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Relation $R(A, B, C, D)$ with FD set $F = \\{A \\\\to B,\\; B \\\\to C,\\; C \\\\to D\\}$ is decomposed into $R_1(A, B)$, $R_2(B, C)$, and $R_3(C, D)$. Which of the following statements is/are **TRUE**?",
+      "questionTextEn": "Relation $R(A, B, C, D)$ with FD set $F = \\{A \\to B,\\; B \\to C,\\; C \\to D\\}$ is decomposed into $R_1(A, B)$, $R_2(B, C)$, and $R_3(C, D)$. Which of the following statements is/are **TRUE**?",
       "optionsEn": [
         "The decomposition is lossless-join.",
         "The decomposition is dependency-preserving.",
         "Each of $R_1$, $R_2$, and $R_3$ is in BCNF.",
         "The original relation $R$ is already in 3NF."
       ],
-      "explanationEn": "Joining $R_1$ and $R_2$ on $B$ (key of $R_2$) is lossless, and joining $(A, B, C)$ with $R_3$ on $C$ (key of $R_3$) is lossless (A). All three FDs are directly represented in $R_1, R_2, R_3$ (B), and every 2-attribute relation is in BCNF (C). Original $R$ has candidate key $A$ with transitive dependencies $B \\\\to C$ and $C \\\\to D$, so $R$ is not in 3NF (D false)."
+      "explanationEn": "Joining $R_1$ and $R_2$ on $B$ (key of $R_2$) is lossless, and joining $(A, B, C)$ with $R_3$ on $C$ (key of $R_3$) is lossless (A). All three FDs are directly represented in $R_1, R_2, R_3$ (B), and every 2-attribute relation is in BCNF (C). Original $R$ has candidate key $A$ with transitive dependencies $B \\to C$ and $C \\to D$, so $R$ is not in 3NF (D false)."
     },
     {
       "questionId": "gate_da_mock_10_q48",
@@ -1440,7 +1440,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider $f(x) = x|x| = \\\\begin{cases} x^2, & x \\ge 0 \\\\ -x^2, & x < 0 \\end{cases}$ on $\\mathbb{R}$. Which of the following statements is/are **TRUE**?",
+      "questionTextEn": "Consider $f(x) = x|x| = \\begin{cases} x^2, & x \\ge 0 \\\\ -x^2, & x < 0 \\end{cases}$ on $\\mathbb{R}$. Which of the following statements is/are **TRUE**?",
       "optionsEn": [
         "$f$ is differentiable everywhere on $\\mathbb{R}$ with $f'(x) = 2|x|$",
         "$f'$ is continuous at $x = 0$",
@@ -1477,11 +1477,11 @@
       "questionTextEn": "Consider the regularized 1D objective $J(w) = (w - 3)^2 + \\lambda w^2$ with $\\lambda > 0$. Let $w^*(\\lambda)$ denote its global minimizer. Which of the following statements is/are **TRUE**?",
       "optionsEn": [
         "$J(w)$ is strictly convex for every $\\lambda > 0$",
-        "$w^*(\\lambda) = \\\\frac{3}{1 + \\lambda}$",
+        "$w^*(\\lambda) = \\frac{3}{1 + \\lambda}$",
         "As $\\lambda$ increases, $|w^*(\\lambda)|$ strictly decreases",
         "$w^*(1) = 2$"
       ],
-      "explanationEn": "$J''(w) = 2(1 + \\lambda) > 0$, so $J$ is strictly convex (A). Setting $J'(w) = 2(w - 3) + 2\\lambda w = 0$ gives $w^*(\\lambda) = \\\\frac{3}{1 + \\lambda}$ (B), which strictly decreases as $\\lambda$ increases (C). At $\\lambda = 1$, $w^*(1) = 1.5 \\neq 2$ (D false). Hence, options (A), (B), and (C) are correct."
+      "explanationEn": "$J''(w) = 2(1 + \\lambda) > 0$, so $J$ is strictly convex (A). Setting $J'(w) = 2(w - 3) + 2\\lambda w = 0$ gives $w^*(\\lambda) = \\frac{3}{1 + \\lambda}$ (B), which strictly decreases as $\\lambda$ increases (C). At $\\lambda = 1$, $w^*(1) = 1.5 \\neq 2$ (D false). Hence, options (A), (B), and (C) are correct."
     },
     {
       "questionId": "gate_da_mock_10_q50",
@@ -1542,14 +1542,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "In multi-class Fisher Linear Discriminant Analysis with $C$ classes in $\\mathbb{R}^d$, let $\\mathbf{S}_W$ be the within-class scatter matrix, $\\mathbf{S}_B$ be the between-class scatter matrix, and $\\mathbf{S}_T = \\sum_{i=1}^n (\\mathbf{x}_i - \\\\boldsymbol{\\mu})(\\mathbf{x}_i - \\\\boldsymbol{\\mu})^T$ be the total scatter matrix. Which of the following statements is/are ALWAYS TRUE?",
+      "questionTextEn": "In multi-class Fisher Linear Discriminant Analysis with $C$ classes in $\\mathbb{R}^d$, let $\\mathbf{S}_W$ be the within-class scatter matrix, $\\mathbf{S}_B$ be the between-class scatter matrix, and $\\mathbf{S}_T = \\sum_{i=1}^n (\\mathbf{x}_i - \\boldsymbol{\\mu})(\\mathbf{x}_i - \\boldsymbol{\\mu})^T$ be the total scatter matrix. Which of the following statements is/are ALWAYS TRUE?",
       "optionsEn": [
         "$\\mathbf{S}_T = \\mathbf{S}_W + \\mathbf{S}_B$",
         "$\\mathbf{S}_W$ is always invertible regardless of sample size $n$ and dimension $d$.",
         "Both $\\mathbf{S}_W$ and $\\mathbf{S}_B$ are symmetric positive semidefinite matrices.",
         "For any non-zero vector $\\mathbf{u}$ and non-zero scalar $\\alpha$, the Fisher criterion satisfies $J(\\alpha \\mathbf{u}) = J(\\mathbf{u})$."
       ],
-      "explanationEn": "The total scatter decomposes as $\\mathbf{S}_T = \\mathbf{S}_W + \\mathbf{S}_B$ (A true); both are sums of outer products $\\mathbf{v}\\mathbf{v}^T$ so they are symmetric PSD (C true); the Rayleigh quotient $\\\\frac{(\\alpha\\mathbf{u})^T\\mathbf{S}_B(\\alpha\\mathbf{u})}{(\\alpha\\mathbf{u})^T\\mathbf{S}_W(\\alpha\\mathbf{u})}$ is scale-invariant (D true). When $n - C < d$, $\\mathbf{S}_W$ is singular (B false). Hence, options (A), (C), and (D) are correct."
+      "explanationEn": "The total scatter decomposes as $\\mathbf{S}_T = \\mathbf{S}_W + \\mathbf{S}_B$ (A true); both are sums of outer products $\\mathbf{v}\\mathbf{v}^T$ so they are symmetric PSD (C true); the Rayleigh quotient $\\frac{(\\alpha\\mathbf{u})^T\\mathbf{S}_B(\\alpha\\mathbf{u})}{(\\alpha\\mathbf{u})^T\\mathbf{S}_W(\\alpha\\mathbf{u})}$ is scale-invariant (D true). When $n - C < d$, $\\mathbf{S}_W$ is singular (B false). Hence, options (A), (C), and (D) are correct."
     },
     {
       "questionId": "gate_da_mock_10_q52",
@@ -1576,7 +1576,7 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider the following four 3-node Bayesian network DAGs over variables $X, Y, Z$:\n- $G_1: X \\\\to Y \\\\to Z$\n- $G_2: X \\leftarrow Y \\leftarrow Z$\n- $G_3: X \\leftarrow Y \\\\to Z$\n- $G_4: X \\\\to Y \\leftarrow Z$\n\nWhich of the following statements is/are TRUE?",
+      "questionTextEn": "Consider the following four 3-node Bayesian network DAGs over variables $X, Y, Z$:\n- $G_1: X \\to Y \\to Z$\n- $G_2: X \\leftarrow Y \\leftarrow Z$\n- $G_3: X \\leftarrow Y \\to Z$\n- $G_4: X \\to Y \\leftarrow Z$\n\nWhich of the following statements is/are TRUE?",
       "optionsEn": [
         "$G_1, G_2,$ and $G_3$ encode the exact same set of conditional independence relations (they are Markov equivalent).",
         "$G_4$ encodes a different set of conditional independence relations from $G_1, G_2,$ and $G_3$.",
@@ -1608,14 +1608,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider the symmetric partitioned matrix $M = \\\\begin{bmatrix} 2I_2 & \\mathbf{b} \\\\ \\mathbf{b}^T & c \\end{bmatrix}$, where $\\mathbf{b} = \\\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$ and $c \\in \\mathbb{R}$. Which of the following statements is/are **TRUE**?",
+      "questionTextEn": "Consider the symmetric partitioned matrix $M = \\begin{bmatrix} 2I_2 & \\mathbf{b} \\\\ \\mathbf{b}^T & c \\end{bmatrix}$, where $\\mathbf{b} = \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$ and $c \\in \\mathbb{R}$. Which of the following statements is/are **TRUE**?",
       "optionsEn": [
         "The Schur complement of $2I_2$ in $M$ is $c - 1$",
         "$M$ is positive definite for all $c > 0$",
         "$M$ is positive definite if and only if $c > 1$",
         "$\\det(M) = 2(c - 1)$"
       ],
-      "explanationEn": "The Schur complement is $S = c - \\mathbf{b}^T (2I_2)^{-1} \\mathbf{b} = c - \\\\frac{1}{2}(1^2 + 1^2) = c - 1$ (A). Since $2I_2$ is positive definite, $M$ is positive definite iff $S > 0 \\iff c > 1$ (C true, B false). Also $\\det(M) = \\det(2I_2)\\det(S) = 4(c - 1)$, not $2(c-1)$ (D false). Hence, options (A) and (C) are correct."
+      "explanationEn": "The Schur complement is $S = c - \\mathbf{b}^T (2I_2)^{-1} \\mathbf{b} = c - \\frac{1}{2}(1^2 + 1^2) = c - 1$ (A). Since $2I_2$ is positive definite, $M$ is positive definite iff $S > 0 \\iff c > 1$ (C true, B false). Also $\\det(M) = \\det(2I_2)\\det(S) = 4(c - 1)$, not $2(c-1)$ (D false). Hence, options (A) and (C) are correct."
     },
     {
       "questionId": "gate_da_mock_10_q54",
@@ -1640,14 +1640,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider the propositional knowledge base $\\\\text{KB} = \\{P \\\\to Q,\\; \\neg P \\\\to R\\}$ over the three variables $P, Q, R$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Consider the propositional knowledge base $\\text{KB} = \\{P \\to Q,\\; \\neg P \\to R\\}$ over the three variables $P, Q, R$. Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "$\\\\text{KB}$ has exactly $4$ satisfying truth assignments (models).",
-        "$\\\\text{KB} \\models (Q \\lor R)$.",
-        "$\\\\text{KB} \\models (Q \\land R)$.",
-        "$\\\\text{KB} \\models P$."
+        "$\\text{KB}$ has exactly $4$ satisfying truth assignments (models).",
+        "$\\text{KB} \\models (Q \\lor R)$.",
+        "$\\text{KB} \\models (Q \\land R)$.",
+        "$\\text{KB} \\models P$."
       ],
-      "explanationEn": "If $P = T$, $Q$ must be $T$ while $R \\in \\{T, F\\}$ ($2$ models); if $P = F$, $R$ must be $T$ while $Q \\in \\{T, F\\}$ ($2$ models), giving $4$ models total (A true). In all $4$ models, at least one of $Q$ or $R$ is $T$, so $\\\\text{KB} \\models (Q \\lor R)$ (B true; also follows directly by resolving $(\\neg P \\lor Q)$ and $(P \\lor R)$). Neither $Q \\land R$ nor $P$ holds in all models (C, D false). Hence, options (A) and (B) are correct."
+      "explanationEn": "If $P = T$, $Q$ must be $T$ while $R \\in \\{T, F\\}$ ($2$ models); if $P = F$, $R$ must be $T$ while $Q \\in \\{T, F\\}$ ($2$ models), giving $4$ models total (A true). In all $4$ models, at least one of $Q$ or $R$ is $T$, so $\\text{KB} \\models (Q \\lor R)$ (B true; also follows directly by resolving $(\\neg P \\lor Q)$ and $(P \\lor R)$). Neither $Q \\land R$ nor $P$ holds in all models (C, D false). Hence, options (A) and (B) are correct."
     },
     {
       "questionId": "gate_da_mock_10_q55",
@@ -1708,14 +1708,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Let $x_1, x_2, \\dots, x_n$ ($n \\ge 2$) be a dataset with sample mean $\\\\bar{x}$ and strictly positive sample variance $s_x^2 > 0$. Define $y_i = 3x_i - 4$ for every $i$. Which of the following statements is/are TRUE?",
+      "questionTextEn": "Let $x_1, x_2, \\dots, x_n$ ($n \\ge 2$) be a dataset with sample mean $\\bar{x}$ and strictly positive sample variance $s_x^2 > 0$. Define $y_i = 3x_i - 4$ for every $i$. Which of the following statements is/are TRUE?",
       "optionsEn": [
-        "The sample mean of $y$ is $3\\\\bar{x} - 4$.",
+        "The sample mean of $y$ is $3\\bar{x} - 4$.",
         "The sample variance of $y$ is $9s_x^2$.",
         "The sample covariance between $x$ and $y$ is $9s_x^2$.",
         "The sample Pearson correlation between $x$ and $y$ is $+1$."
       ],
-      "explanationEn": "Under $y_i = 3x_i - 4$: $\\\\bar{y} = 3\\\\bar{x} - 4$ (A true), $s_y^2 = 3^2 s_x^2 = 9s_x^2$ (B true), $s_{xy} = 3 s_x^2$ (C false), and $r_{xy} = \\\\frac{3 s_x^2}{s_x (3 s_x)} = +1$ (D true). Hence (A), (B), and (D) are correct."
+      "explanationEn": "Under $y_i = 3x_i - 4$: $\\bar{y} = 3\\bar{x} - 4$ (A true), $s_y^2 = 3^2 s_x^2 = 9s_x^2$ (B true), $s_{xy} = 3 s_x^2$ (C false), and $r_{xy} = \\frac{3 s_x^2}{s_x (3 s_x)} = +1$ (D true). Hence (A), (B), and (D) are correct."
     },
     {
       "questionId": "gate_da_mock_10_q57",
@@ -1736,7 +1736,7 @@
       "natMax": 120.0,
       "questionTextEn": "A dense $3$-dimensional data cube has dimensions $D_1, D_2, D_3$ with cardinalities $5$, $4$, and $3$ respectively (no concept hierarchies, all combinations populated). What is the total number of cells across all $2^3 = 8$ cuboids of the data cube (including the base and apex cuboids)?",
       "optionsEn": [],
-      "explanationEn": "Each dimension can take any of its $C_i$ values or the aggregated `ALL` value ($C_i + 1$ choices). Total cells across all cuboids $= (5 + 1)(4 + 1)(3 + 1) = 6 \\\\times 5 \\\\times 4 = 120$."
+      "explanationEn": "Each dimension can take any of its $C_i$ values or the aggregated `ALL` value ($C_i + 1$ choices). Total cells across all cuboids $= (5 + 1)(4 + 1)(3 + 1) = 6 \\times 5 \\times 4 = 120$."
     },
     {
       "questionId": "gate_da_mock_10_q58",
@@ -1755,9 +1755,9 @@
       "correct_indices": [],
       "natMin": 520.0,
       "natMax": 520.0,
-      "questionTextEn": "In a binary Bayesian network $A \\\\to B \\\\to C$, $P(A=1) = 0.5$, $P(B=1 \\mid A=1) = 0.6$, $P(B=1 \\mid A=0) = 0.2$, $P(C=1 \\mid B=1) = 0.5$, and $P(C=1 \\mid B=0) = 0.1$. If Rejection Sampling draws $2000$ independent samples to answer a query with evidence $C = 1$, the **expected number of accepted samples** is ________ (answer in integer).",
+      "questionTextEn": "In a binary Bayesian network $A \\to B \\to C$, $P(A=1) = 0.5$, $P(B=1 \\mid A=1) = 0.6$, $P(B=1 \\mid A=0) = 0.2$, $P(C=1 \\mid B=1) = 0.5$, and $P(C=1 \\mid B=0) = 0.1$. If Rejection Sampling draws $2000$ independent samples to answer a query with evidence $C = 1$, the **expected number of accepted samples** is ________ (answer in integer).",
       "optionsEn": [],
-      "explanationEn": "Compute $P(B=1) = 0.5(0.6) + 0.5(0.2) = 0.40$, so $P(B=0) = 0.60$. Then $P(C=1) = 0.40(0.5) + 0.60(0.1) = 0.26$. Each sample is accepted with probability $P(C=1) = 0.26$, so out of $2000$ samples, the expected accepted count is $2000 \\\\times 0.26 = 520$."
+      "explanationEn": "Compute $P(B=1) = 0.5(0.6) + 0.5(0.2) = 0.40$, so $P(B=0) = 0.60$. Then $P(C=1) = 0.40(0.5) + 0.60(0.1) = 0.26$. Each sample is accepted with probability $P(C=1) = 0.26$, so out of $2000$ samples, the expected accepted count is $2000 \\times 0.26 = 520$."
     },
     {
       "questionId": "gate_da_mock_10_q59",
@@ -1778,7 +1778,7 @@
       "natMax": 38.0,
       "questionTextEn": "What integer is printed by the following Python snippet?\n\n```python\ns = set()\nfor i in range(1, 7):\n    for j in range(1, 7):\n        s.add((i * j) % 10)\nprint(sum(s))\n```",
       "optionsEn": [],
-      "explanationEn": "Testing products $i \\\\times j$ for $1 \\le i, j \\le 6$ modulo 10 produces all digits except `7` (since $7$ requires factors like $1\\\\times 7$ or $3\\\\times 9$, neither available in $1..6$): `s = {0, 1, 2, 3, 4, 5, 6, 8, 9}`. The sum is $45 - 7 = 38$."
+      "explanationEn": "Testing products $i \\times j$ for $1 \\le i, j \\le 6$ modulo 10 produces all digits except `7` (since $7$ requires factors like $1\\times 7$ or $3\\times 9$, neither available in $1..6$): `s = {0, 1, 2, 3, 4, 5, 6, 8, 9}`. The sum is $45 - 7 = 38$."
     },
     {
       "questionId": "gate_da_mock_10_q60",
@@ -1797,7 +1797,7 @@
       "correct_indices": [],
       "natMin": 6.0,
       "natMax": 6.0,
-      "questionTextEn": "Consider the DAG with vertices $\\{1, 2, 3, 4, 5, 6\\}$ and directed edges $1 \\\\to 2$, $1 \\\\to 3$, $2 \\\\to 4$, $3 \\\\to 5$, $4 \\\\to 6$, and $5 \\\\to 6$. How many distinct valid topological orderings of this DAG exist?",
+      "questionTextEn": "Consider the DAG with vertices $\\{1, 2, 3, 4, 5, 6\\}$ and directed edges $1 \\to 2$, $1 \\to 3$, $2 \\to 4$, $3 \\to 5$, $4 \\to 6$, and $5 \\to 6$. How many distinct valid topological orderings of this DAG exist?",
       "optionsEn": [],
       "explanationEn": "Vertex `1` must come first and vertex `6` must come last. The middle 4 positions must interleave the chain `2 -> 4` with the chain `3 -> 5`. Choosing which 2 of the 4 middle slots hold `{2, 4}` (in order) uniquely places `{3, 5}` (in order), giving $\\binom{4}{2} = 6$ valid topological orderings."
     },
@@ -1839,9 +1839,9 @@
       "correct_indices": [],
       "natMin": 4.96,
       "natMax": 4.96,
-      "questionTextEn": "A centered 2D dataset has sample covariance matrix $\\mathbf{S} = \\\\begin{bmatrix} 4 & 1 \\\\ 1 & 4 \\end{bmatrix}$. The variance of the dataset when projected onto the unit vector $\\mathbf{u} = [0.6, 0.8]^T$ is ________ (rounded off to two decimal places).",
+      "questionTextEn": "A centered 2D dataset has sample covariance matrix $\\mathbf{S} = \\begin{bmatrix} 4 & 1 \\\\ 1 & 4 \\end{bmatrix}$. The variance of the dataset when projected onto the unit vector $\\mathbf{u} = [0.6, 0.8]^T$ is ________ (rounded off to two decimal places).",
       "optionsEn": [],
-      "explanationEn": "Projected variance is $\\mathbf{u}^T\\mathbf{S}\\mathbf{u} = [0.6, 0.8]\\\\begin{bmatrix} 4 & 1 \\\\ 1 & 4 \\end{bmatrix}\\\\begin{bmatrix} 0.6 \\\\ 0.8 \\end{bmatrix} = [0.6, 0.8]\\\\begin{bmatrix} 3.2 \\\\ 3.8 \\end{bmatrix} = 1.92 + 3.04 = 4.96$."
+      "explanationEn": "Projected variance is $\\mathbf{u}^T\\mathbf{S}\\mathbf{u} = [0.6, 0.8]\\begin{bmatrix} 4 & 1 \\\\ 1 & 4 \\end{bmatrix}\\begin{bmatrix} 0.6 \\\\ 0.8 \\end{bmatrix} = [0.6, 0.8]\\begin{bmatrix} 3.2 \\\\ 3.8 \\end{bmatrix} = 1.92 + 3.04 = 4.96$."
     },
     {
       "questionId": "gate_da_mock_10_q63",
@@ -1860,9 +1860,9 @@
       "correct_indices": [],
       "natMin": 0.024,
       "natMax": 0.024,
-      "questionTextEn": "In a Bayesian network with directed edges $A \\\\to C$, $B \\\\to C$, $C \\\\to D$, and $C \\\\to E$, the relevant CPT entries are $P(A=1) = 0.5$, $P(B=0) = 0.4$, $P(C=1 \\mid A=1, B=0) = 0.8$, $P(D=0 \\mid C=1) = 0.25$, and $P(E=1 \\mid C=1) = 0.6$. The joint probability $P(A=1, B=0, C=1, D=0, E=1)$ is ________ (rounded off to three decimal places).",
+      "questionTextEn": "In a Bayesian network with directed edges $A \\to C$, $B \\to C$, $C \\to D$, and $C \\to E$, the relevant CPT entries are $P(A=1) = 0.5$, $P(B=0) = 0.4$, $P(C=1 \\mid A=1, B=0) = 0.8$, $P(D=0 \\mid C=1) = 0.25$, and $P(E=1 \\mid C=1) = 0.6$. The joint probability $P(A=1, B=0, C=1, D=0, E=1)$ is ________ (rounded off to three decimal places).",
       "optionsEn": [],
-      "explanationEn": "By the Bayesian network factorization, $P(A=1, B=0, C=1, D=0, E=1) = P(A=1)P(B=0)P(C=1\\mid A=1, B=0)P(D=0\\mid C=1)P(E=1\\mid C=1) = 0.5 \\\\times 0.4 \\\\times 0.8 \\\\times 0.25 \\\\times 0.6 = 0.024$."
+      "explanationEn": "By the Bayesian network factorization, $P(A=1, B=0, C=1, D=0, E=1) = P(A=1)P(B=0)P(C=1\\mid A=1, B=0)P(D=0\\mid C=1)P(E=1\\mid C=1) = 0.5 \\times 0.4 \\times 0.8 \\times 0.25 \\times 0.6 = 0.024$."
     },
     {
       "questionId": "gate_da_mock_10_q64",
@@ -1881,7 +1881,7 @@
       "correct_indices": [],
       "natMin": 2.0,
       "natMax": 2.0,
-      "questionTextEn": "Consider the linear system $\\\\begin{bmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 5 \\\\ 4 & 0 & 5 \\end{bmatrix}\\\\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} = \\\\begin{bmatrix} 4 \\\\ 15 \\\\ 14 \\end{bmatrix}$. The value of $x_3$ in the unique solution is ________ (Answer in integer).",
+      "questionTextEn": "Consider the linear system $\\begin{bmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 5 \\\\ 4 & 0 & 5 \\end{bmatrix}\\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} = \\begin{bmatrix} 4 \\\\ 15 \\\\ 14 \\end{bmatrix}$. The value of $x_3$ in the unique solution is ________ (Answer in integer).",
       "optionsEn": [],
       "explanationEn": "Apply Gaussian elimination: $R_2 \\leftarrow R_2 - 2R_1$ gives $x_2 + 3x_3 = 7$; $R_3 \\leftarrow R_3 - 4R_1$ gives $-4x_2 + x_3 = -2$. Next, $R_3 \\leftarrow R_3 + 4R_2$ gives $13x_3 = 26 \\implies x_3 = 2$."
     },
@@ -1902,9 +1902,9 @@
       "correct_indices": [],
       "natMin": 29.25,
       "natMax": 29.27,
-      "questionTextEn": "A sample of $n = 16$ independent measurements from a normal distribution yields $\\\\bar{x} = 25$ and unbiased sample standard deviation $S = 8$. Using $t_{15, 0.025} = 2.131$, the upper bound of the two-sided $95\\%$ confidence interval for the population mean is ________. (Rounded off to two decimal places)",
+      "questionTextEn": "A sample of $n = 16$ independent measurements from a normal distribution yields $\\bar{x} = 25$ and unbiased sample standard deviation $S = 8$. Using $t_{15, 0.025} = 2.131$, the upper bound of the two-sided $95\\%$ confidence interval for the population mean is ________. (Rounded off to two decimal places)",
       "optionsEn": [],
-      "explanationEn": "The standard error is $S / \\sqrt{n} = 8 / 4 = 2$. The upper bound is $\\\\bar{x} + t_{15, 0.025}\\\\frac{S}{\\sqrt{n}} = 25 + 2.131(2) = 29.262 \\approx 29.26$."
+      "explanationEn": "The standard error is $S / \\sqrt{n} = 8 / 4 = 2$. The upper bound is $\\bar{x} + t_{15, 0.025}\\frac{S}{\\sqrt{n}} = 25 + 2.131(2) = 29.262 \\approx 29.26$."
     }
   ]
 }

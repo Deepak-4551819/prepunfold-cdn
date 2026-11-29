@@ -265,7 +265,7 @@
       "natMax": 70.0,
       "questionTextEn": "What is the integer printed by the following Python code?\n\n```python\nres = sum(x * 2 for x in range(1, 15) if x % 3 == 1)\nprint(res)\n```",
       "optionsEn": [],
-      "explanationEn": "The values of `x` in `range(1, 15)` satisfying `x % 3 == 1` are `1, 4, 7, 10, 13`. Their sum is $1 + 4 + 7 + 10 + 13 = 35$. Multiplying each by 2 gives $2 \\\\times 35 = 70$."
+      "explanationEn": "The values of `x` in `range(1, 15)` satisfying `x % 3 == 1` are `1, 4, 7, 10, 13`. Their sum is $1 + 4 + 7 + 10 + 13 = 35$. Multiplying each by 2 gives $2 \\times 35 = 70$."
     },
     {
       "questionId": "gate_da_topic_programming_dsa_02_q09",
@@ -457,11 +457,11 @@
       "questionTextEn": "Let $G = (V, E)$ be a simple directed graph with $|V|$ vertices and $|E|$ edges. Which of the following time complexities is/are **CORRECT**?",
       "optionsEn": [
         "Checking whether a specific edge $(u, v)$ exists takes $O(1)$ time with an adjacency matrix.",
-        "Finding all outgoing neighbors of a vertex $u$ takes $\\Theta(\\\\text{out-deg}(u))$ time with an adjacency list.",
+        "Finding all outgoing neighbors of a vertex $u$ takes $\\Theta(\\text{out-deg}(u))$ time with an adjacency list.",
         "Running BFS from a source vertex takes $O(|V| + |E|)$ time with an adjacency list.",
         "Running BFS from a source vertex takes $O(|V| + |E|)$ time with an adjacency matrix."
       ],
-      "explanationEn": "Adjacency matrix allows $O(1)$ edge lookup (A) but scanning all neighbors of each vertex takes $\\Theta(|V|^2)$ for BFS (D false). Adjacency list iterates over `adj[u]` in $\\Theta(\\\\text{out-deg}(u))$ time (B) and runs BFS in $O(|V| + |E|)$ time (C)."
+      "explanationEn": "Adjacency matrix allows $O(1)$ edge lookup (A) but scanning all neighbors of each vertex takes $\\Theta(|V|^2)$ for BFS (D false). Adjacency list iterates over `adj[u]` in $\\Theta(\\text{out-deg}(u))$ time (B) and runs BFS in $O(|V| + |E|)$ time (C)."
     },
     {
       "questionId": "gate_da_topic_programming_dsa_02_q16",
