@@ -1,0 +1,601 @@
+{
+  "testId": "gate_da_topic_calculus_optimization_01",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_calculus_optimization_01",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 4: Calculus & Optimization — Set 01",
+  "titleEn": "GATE 2027 DA Topic Test: Section 4: Calculus & Optimization — Set 01",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Calculus & Optimization • Set 01",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider the function $f(x) = |x - 2| + x^2$ on $\\mathbb{R}$. Which of the following statements is **TRUE** at $x = 2$?",
+      "optionsEn": [
+        "$f$ is continuous at $x = 2$ but not differentiable at $x = 2$",
+        "$f$ is both continuous and differentiable at $x = 2$",
+        "$f$ is neither continuous nor differentiable at $x = 2$",
+        "$f$ has a local maximum at $x = 2$"
+      ],
+      "explanationEn": "Both $|x - 2|$ and $x^2$ are continuous everywhere, so $f$ is continuous at $x = 2$. However, the left derivative is $-1 + 4 = 3$ while the right derivative is $+1 + 4 = 5$, so $f$ is not differentiable at $x = 2$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For $x > 0$, let $f(x) = x^x$. What is the value of $f'(1)$?",
+      "optionsEn": [
+        "$0$",
+        "$1$",
+        "$e$",
+        "$2$"
+      ],
+      "explanationEn": "Write $f(x) = e^{x \\ln x}$. Differentiating gives $f'(x) = x^x (\\ln x + 1)$. Evaluating at $x = 1$ gives $f'(1) = 1^1 (0 + 1) = 1$. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Evaluate $\\lim_{x \\\\to 0} \\\\frac{1 - \\cos(4x)}{x^2}$.",
+      "optionsEn": [
+        "$2$",
+        "$4$",
+        "$16$",
+        "$8$"
+      ],
+      "explanationEn": "Using $1 - \\cos(4x) = 2\\sin^2(2x) \\approx 2(2x)^2 = 8x^2$ as $x \\\\to 0$ (or Taylor expansion $\\cos(4x) = 1 - \\\\frac{(4x)^2}{2} + O(x^4)$), the limit is $\\\\frac{16}{2} = 8$. Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the value of $\\lim_{x \\\\to \\infty} \\\\frac{4x^3 - 2x + 7}{2x^3 + 5x^2 - 1}$?",
+      "optionsEn": [
+        "$2$",
+        "$4$",
+        "$0$",
+        "$\\infty$"
+      ],
+      "explanationEn": "Dividing numerator and denominator by $x^3$ gives $\\lim_{x \\\\to \\infty} \\\\frac{4 - 2/x^2 + 7/x^3}{2 + 5/x - 1/x^3} = \\\\frac{4}{2} = 2$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider $f(x) = (x - 1)^3 + 4$ for $x \\in \\mathbb{R}$. At $x = 1$, the function $f$ has:",
+      "optionsEn": [
+        "A strict local minimum",
+        "A strict local maximum",
+        "A stationary point of inflection (neither local minimum nor local maximum)",
+        "A discontinuity in its first derivative"
+      ],
+      "explanationEn": "We have $f'(x) = 3(x - 1)^2 \\ge 0$ everywhere with $f'(1) = 0$ and $f''(1) = 0$. Since $f$ is strictly increasing across $x = 1$, $x = 1$ is a stationary inflection point—neither a local minimum nor a local maximum. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements about a concave function $f: \\mathbb{R} \\\\to \\mathbb{R}$ is/are **TRUE**?",
+      "optionsEn": [
+        "$-f$ is a convex function",
+        "For all $x, y \\in \\mathbb{R}$ and $\\lambda \\in [0, 1]$, $f(\\lambda x + (1 - \\lambda)y) \\ge \\lambda f(x) + (1 - \\lambda)f(y)$",
+        "Every local maximum of $f$ is a global maximum of $f$",
+        "If $f$ is twice differentiable, then $f''(x) \\ge 0$ for all $x \\in \\mathbb{R}$"
+      ],
+      "explanationEn": "By definition, $f$ is concave iff $-f$ is convex (A) and Jensen's inequality holds with $\\ge$ (B). Consequently, every local maximum of a concave function is a global maximum (C). Twice-differentiable concave functions satisfy $f''(x) \\le 0$, not $\\ge 0$ (D false). Hence, options (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following Maclaurin series expansions is/are **CORRECT** for $|x| < 1$?",
+      "optionsEn": [
+        "$\\\\frac{1}{1 - x} = \\sum_{n=0}^{\\infty} x^n$",
+        "$\\\\frac{1}{1 + x} = \\sum_{n=0}^{\\infty} (-1)^n x^n$",
+        "$\\sin(x) = \\sum_{n=0}^{\\infty} (-1)^n \\\\frac{x^{2n}}{(2n)!}$",
+        "$e^{-x} = \\sum_{n=0}^{\\infty} (-1)^n \\\\frac{x^n}{n!}$"
+      ],
+      "explanationEn": "(A), (B), and (D) are exact Maclaurin series for $|x| < 1$. (C) is the Maclaurin series of $\\cos(x)$, not $\\sin(x)$ (which has odd powers $x^{2n+1}/(2n+1)!$). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "6",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 6.0,
+      "natMax": 6.0,
+      "questionTextEn": "The minimum value of $f(x) = x + \\\\frac{9}{x}$ for $x > 0$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Setting $f'(x) = 1 - \\\\frac{9}{x^2} = 0$ for $x > 0$ gives $x = 3$, with $f''(3) = \\\\frac{18}{27} > 0$. Thus the minimum value is $f(3) = 3 + \\\\frac{9}{3} = 6$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "9",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 9.0,
+      "natMax": 9.0,
+      "questionTextEn": "Let $f(x) = (x^2 + 3x)e^{x - 1}$. The value of $f'(1)$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "By the product rule, $f'(x) = (2x + 3)e^{x - 1} + (x^2 + 3x)e^{x - 1} = (x^2 + 5x + 3)e^{x - 1}$. At $x = 1$, $f'(1) = (1 + 5 + 3)e^0 = 9$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "0.25",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.25,
+      "natMax": 0.25,
+      "questionTextEn": "The value of $\\lim_{x \\\\to 0} \\\\frac{\\sqrt{x + 4} - 2}{x}$ is ________ (Rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "Multiply numerator and denominator by $\\sqrt{x + 4} + 2$: $\\lim_{x \\\\to 0} \\\\frac{(x + 4) - 4}{x(\\sqrt{x + 4} + 2)} = \\lim_{x \\\\to 0} \\\\frac{1}{\\sqrt{x + 4} + 2} = \\\\frac{1}{2 + 2} = 0.25$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Hard",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider $f(x) = \\\\begin{cases} x^2 \\sin\\left(\\\\frac{1}{x}\\\\right), & x \\neq 0 \\\\ 0, & x = 0 \\end{cases}$. Which of the following statements is **TRUE**?",
+      "optionsEn": [
+        "$f$ is differentiable at $x = 0$, but $f'$ is not continuous at $x = 0$",
+        "$f$ is continuous at $x = 0$, but not differentiable at $x = 0$",
+        "$f$ is continuously differentiable ($C^1$) at $x = 0$",
+        "$f$ is discontinuous at $x = 0$"
+      ],
+      "explanationEn": "At $x = 0$, $f'(0) = \\lim_{h \\\\to 0} \\\\frac{h^2 \\sin(1/h)}{h} = \\lim_{h \\\\to 0} h\\sin(1/h) = 0$, so $f$ is differentiable at $0$. For $x \\neq 0$, $f'(x) = 2x\\sin(1/x) - \\cos(1/x)$, which oscillates between $-1$ and $1$ as $x \\\\to 0$ and has no limit. Thus $f'$ is not continuous at $0$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For which values of the real parameter $p$ is the function $f(x) = x^p$ convex on $(0, \\infty)$?",
+      "optionsEn": [
+        "$p \\le 0$ or $p \\ge 1$",
+        "$p \\ge 1$ only",
+        "$0 \\le p \\le 1$",
+        "$p > 0$ only"
+      ],
+      "explanationEn": "The second derivative is $f''(x) = p(p - 1)x^{p - 2}$. Since $x^{p - 2} > 0$ for all $x > 0$, convexity requires $p(p - 1) \\ge 0$, which holds iff $p \\le 0$ or $p \\ge 1$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the value of $\\lim_{x \\\\to 0} \\\\frac{x - \\sin x}{x^3}$?",
+      "optionsEn": [
+        "$0$",
+        "$\\\\frac{1}{6}$",
+        "$\\\\frac{1}{3}$",
+        "$\\\\frac{1}{2}$"
+      ],
+      "explanationEn": "Using the Maclaurin expansion $\\sin x = x - \\\\frac{x^3}{6} + O(x^5)$, we obtain $\\\\frac{x - \\sin x}{x^3} = \\\\frac{x^3/6 + O(x^5)}{x^3} \\\\to \\\\frac{1}{6}$ as $x \\\\to 0$. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose $f: \\mathbb{R} \\\\to \\mathbb{R}$ is infinitely differentiable, and at $x = c$ we have $f'(c) = f''(c) = f^{(3)}(c) = 0$ and $f^{(4)}(c) = -12$. What can be concluded about $x = c$?",
+      "optionsEn": [
+        "$x = c$ is a strict local minimum",
+        "$x = c$ is an inflection point",
+        "$x = c$ is a strict local maximum",
+        "No conclusion can be drawn without computing $f^{(5)}(c)$"
+      ],
+      "explanationEn": "By Taylor's theorem, $f(x) - f(c) = \\\\frac{f^{(4)}(c)}{4!}(x - c)^4 + o((x - c)^4) = -\\\\frac{1}{2}(x - c)^4 + o((x - c)^4) < 0$ for all $x \\neq c$ sufficiently close to $c$. Thus $x = c$ is a strict local maximum. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider $f(x) = \\sin x + \\cos x$ on $[0, 2\\pi]$. Which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "The global maximum value of $f$ is $\\sqrt{2}$, attained at $x = \\\\frac{\\pi}{4}$",
+        "The global minimum value of $f$ is $-\\sqrt{2}$, attained at $x = \\\\frac{5\\pi}{4}$",
+        "$f$ has four stationary points in $(0, 2\\pi)$",
+        "$x = \\\\frac{3\\pi}{4}$ is an inflection point of $f$"
+      ],
+      "explanationEn": "Write $f(x) = \\sqrt{2}\\sin\\left(x + \\\\frac{\\pi}{4}\\\\right)$. Its global max is $\\sqrt{2}$ at $x = \\\\frac{\\pi}{4}$ (A) and global min is $-\\sqrt{2}$ at $x = \\\\frac{5\\pi}{4}$ (B). $f'(x) = \\cos x - \\sin x = 0$ has only $2$ solutions in $(0, 2\\pi)$: $\\\\frac{\\pi}{4}, \\\\frac{5\\pi}{4}$ (C false). Since $f''(x) = -f(x) = 0$ at $x = \\\\frac{3\\pi}{4}$ with a sign change, it is an inflection point (D). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following 1D loss functions (as a function of prediction score $z \\in \\mathbb{R}$, for fixed label $y = 1$) is/are **convex** on $\\mathbb{R}$?",
+      "optionsEn": [
+        "Hinge loss: $\\ell(z) = \\max(0, 1 - z)$",
+        "Logistic loss: $\\ell(z) = \\ln(1 + e^{-z})$",
+        "Exponential loss: $\\ell(z) = e^{-z}$",
+        "0-1 loss: $\\ell(z) = \\mathbb{I}(z < 0)$"
+      ],
+      "explanationEn": "Hinge loss is the pointwise maximum of two affine functions (convex, A). Logistic loss has $\\ell''(z) = \\\\frac{e^{-z}}{(1+e^{-z})^2} > 0$ (strictly convex, B). Exponential loss has $\\ell''(z) = e^{-z} > 0$ (strictly convex, C). The 0-1 step loss is discontinuous and non-convex (D false). Hence, options (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following limits is/are **CORRECT**?",
+      "optionsEn": [
+        "$\\lim_{x \\\\to \\infty} \\left(1 + \\\\frac{2}{x}\\\\right)^x = e^2$",
+        "$\\lim_{x \\\\to \\infty} \\left(1 - \\\\frac{1}{x}\\\\right)^x = e^{-1}$",
+        "$\\lim_{x \\\\to \\infty} \\left(1 + \\\\frac{1}{x^2}\\\\right)^x = 1$",
+        "$\\lim_{x \\\\to \\infty} \\left(1 + \\\\frac{1}{x}\\\\right)^{x^2} = e$"
+      ],
+      "explanationEn": "Taking logarithms: (A) $x \\ln(1 + 2/x) \\\\to 2 \\implies e^2$ (true); (B) $x \\ln(1 - 1/x) \\\\to -1 \\implies e^{-1}$ (true); (C) $x \\ln(1 + 1/x^2) \\approx 1/x \\\\to 0 \\implies e^0 = 1$ (true); (D) $x^2 \\ln(1 + 1/x) \\approx x \\\\to \\infty$, so the limit is $\\infty$, not $e$ (false). Hence, options (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": "14",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 14.0,
+      "natMax": 14.0,
+      "questionTextEn": "The smallest real constant $L > 0$ such that the derivative of $f(x) = 3x^2 - 2\\sin(2x)$ is $L$-Lipschitz continuous on $\\mathbb{R}$ (i.e., $|f''(x)| \\le L$ for all $x \\in \\mathbb{R}$) is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Compute $f'(x) = 6x - 4\\cos(2x)$ and $f''(x) = 6 + 8\\sin(2x)$. Since $\\sin(2x) \\in [-1, 1]$, the maximum value of $|f''(x)|$ is $6 + 8(1) = 14$ (attained at $x = \\\\frac{\\pi}{4}$). Thus $L = 14$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "12",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 12.0,
+      "natMax": 12.0,
+      "questionTextEn": "The global minimum value of $f(x) = x^2 + \\\\frac{16}{x}$ on the interval $[1, 4]$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Setting $f'(x) = 2x - \\\\frac{16}{x^2} = 0$ gives $x^3 = 8 \\implies x = 2 \\in [1, 4]$. Since $f''(x) = 2 + \\\\frac{32}{x^3} > 0$, $x = 2$ is the unique global minimum on $[1, 4]$, with $f(2) = 4 + 8 = 12$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_01_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "1.5",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 1.5,
+      "natMax": 1.5,
+      "questionTextEn": "The value of $\\lim_{x \\\\to \\infty} \\left(\\sqrt{4x^2 + 6x} - 2x\\\\right)$ is ________ (Rounded off to one decimal place).",
+      "optionsEn": [],
+      "explanationEn": "Multiply and divide by the conjugate $\\sqrt{4x^2 + 6x} + 2x$: $\\lim_{x \\\\to \\infty} \\\\frac{6x}{x\\sqrt{4 + 6/x} + 2x} = \\\\frac{6}{2 + 2} = 1.5$."
+    }
+  ],
+  "partId": "part_04_calc_opt",
+  "part_id": "part_04_calc_opt",
+  "partTitle": "Calculus & Optimization"
+}

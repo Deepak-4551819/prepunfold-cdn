@@ -1,0 +1,599 @@
+{
+  "testId": "gate_da_topic_calculus_optimization_02",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_calculus_optimization_02",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 4: Calculus & Optimization — Set 02",
+  "titleEn": "GATE 2027 DA Topic Test: Section 4: Calculus & Optimization — Set 02",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Calculus & Optimization • Set 02",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the coefficient of $x^3$ in the Maclaurin series expansion of $f(x) = e^{2x}$?",
+      "optionsEn": [
+        "$\\\\frac{1}{6}$",
+        "$\\\\frac{2}{3}$",
+        "$\\\\frac{4}{3}$",
+        "$\\\\frac{8}{3}$"
+      ],
+      "explanationEn": "Since $e^u = \\sum_{n=0}^\\infty \\\\frac{u^n}{n!}$, substituting $u = 2x$ gives the $x^3$ term as $\\\\frac{(2x)^3}{3!} = \\\\frac{8}{6}x^3 = \\\\frac{4}{3}x^3$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the degree-$3$ Taylor polynomial of $f(x) = \\ln(1 + x)$ centered at $x = 0$?",
+      "optionsEn": [
+        "$x + \\\\frac{x^2}{2} + \\\\frac{x^3}{3}$",
+        "$x - \\\\frac{x^2}{2} + \\\\frac{x^3}{3}$",
+        "$x - \\\\frac{x^2}{2} + \\\\frac{x^3}{6}$",
+        "$1 + x - \\\\frac{x^2}{2} + \\\\frac{x^3}{3}$"
+      ],
+      "explanationEn": "The Maclaurin series of $\\ln(1 + x)$ is $\\sum_{n=1}^\\infty (-1)^{n-1} \\\\frac{x^n}{n} = x - \\\\frac{x^2}{2} + \\\\frac{x^3}{3} - \\cdots$. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the coefficient of $x^4$ in the Maclaurin series of $f(x) = \\cos(x)$?",
+      "optionsEn": [
+        "$-\\\\frac{1}{24}$",
+        "$\\\\frac{1}{12}$",
+        "$\\\\frac{1}{24}$",
+        "$\\\\frac{1}{4}$"
+      ],
+      "explanationEn": "The Maclaurin series is $\\cos(x) = 1 - \\\\frac{x^2}{2!} + \\\\frac{x^4}{4!} - \\cdots$. Thus the coefficient of $x^4$ is $\\\\frac{1}{4!} = \\\\frac{1}{24}$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "At what value of $x$ does the function $f(x) = 2x^3 - 9x^2 + 12x - 5$ have an inflection point?",
+      "optionsEn": [
+        "$x = \\\\frac{3}{2}$",
+        "$x = 1$",
+        "$x = 2$",
+        "$x = 3$"
+      ],
+      "explanationEn": "We have $f'(x) = 6x^2 - 18x + 12$ and $f''(x) = 12x - 18$. Setting $f''(x) = 0$ gives $x = \\\\frac{18}{12} = \\\\frac{3}{2}$, where $f''$ changes sign from negative to positive. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For the function $f(x) = x^2 - 4x + 3$ on $[1, 3]$, what value $c \\in (1, 3)$ satisfies Rolle's theorem ($f'(c) = 0$)?",
+      "optionsEn": [
+        "$1.5$",
+        "$2$",
+        "$2.5$",
+        "$1.75$"
+      ],
+      "explanationEn": "Since $f(1) = 0 = f(3)$ and $f'(x) = 2x - 4$, setting $f'(c) = 0$ yields $c = 2 \\in (1, 3)$. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $f: \\mathbb{R} \\\\to \\mathbb{R}$ be a differentiable convex function. Which of the following statements is/are **ALWAYS** true?",
+      "optionsEn": [
+        "Every local minimum of $f$ is a global minimum of $f$",
+        "$f$ must have at least one global minimum on $\\mathbb{R}$",
+        "If $f'(x^*) = 0$, then $x^*$ is a global minimum of $f$",
+        "$f'(x)$ is non-decreasing on $\\mathbb{R}$"
+      ],
+      "explanationEn": "For differentiable convex functions: any local minimum is global (A), $f'(x^*) = 0$ is sufficient for global optimality (C), and $f'$ is non-decreasing (D). However, $f(x) = e^x$ has no global minimum on $\\mathbb{R}$ (B false). Hence, options (A), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider gradient descent $x_{k+1} = x_k - \\eta f'(x_k)$ with constant learning rate $\\eta > 0$ on a differentiable function $f: \\mathbb{R} \\\\to \\mathbb{R}$. Which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "If $f'(x_k) = 0$, then $x_{k+1} = x_k$ (stationary points are fixed points of gradient descent)",
+        "If $\\eta$ is chosen too large on $f(x) = x^2$, the iterates $\\{x_k\\}$ can diverge to infinity",
+        "Gradient descent always converges to the global minimum for any non-convex differentiable function",
+        "Gradient descent requires computing the second derivative $f''(x_k)$ at every iteration"
+      ],
+      "explanationEn": "When $f'(x_k) = 0$, $x_{k+1} = x_k$ (A). On $f(x) = x^2$, $x_{k+1} = (1 - 2\\eta)x_k$, which diverges if $\\eta > 1$ (B). On non-convex functions it can get trapped in local minima or saddle points (C false), and it is a first-order method needing only $f'$ (D false). Hence, options (A) and (B) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "0.32",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.32,
+      "natMax": 0.32,
+      "questionTextEn": "Gradient descent with step size $\\eta = 0.2$ is applied to minimize $f(x) = 2x^2$ starting at $x_0 = 8$. The value of the iterate $x_2$ after $2$ iterations is ________ (Rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "Since $f'(x) = 4x$, the update is $x_{k+1} = x_k - 0.2(4x_k) = 0.2 x_k$. Thus $x_1 = 0.2(8) = 1.6$ and $x_2 = 0.2(1.6) = 0.32$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "1.25",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 1.25,
+      "natMax": 1.25,
+      "questionTextEn": "One step of Newton's method for finding a stationary point of $f(x) = x^3 - 3x + 1$ is performed starting from $x_0 = 2$. The value of $x_1$ is ________ (Rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "We have $f'(x) = 3x^2 - 3$ and $f''(x) = 6x$. At $x_0 = 2$, $f'(2) = 9$ and $f''(2) = 12$. Thus $x_1 = 2 - \\\\frac{9}{12} = 2 - 0.75 = 1.25$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "3",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 3.0,
+      "natMax": 3.0,
+      "questionTextEn": "The value of $\\lim_{x \\\\to 2} \\\\frac{x^3 - 8}{x^2 - 4}$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Factoring gives $\\lim_{x \\\\to 2} \\\\frac{(x - 2)(x^2 + 2x + 4)}{(x - 2)(x + 2)} = \\\\frac{4 + 4 + 4}{2 + 2} = \\\\frac{12}{4} = 3$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Compute the limit $\\lim_{x \\\\to 0} \\\\frac{e^x - e^{-x} - 2x}{x - \\sin x}$.",
+      "optionsEn": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$6$"
+      ],
+      "explanationEn": "Using Maclaurin expansions: $e^x - e^{-x} = 2\\left(x + \\\\frac{x^3}{6} + O(x^5)\\\\right)$, so the numerator is $\\\\frac{x^3}{3} + O(x^5)$. The denominator is $x - \\left(x - \\\\frac{x^3}{6} + O(x^5)\\\\right) = \\\\frac{x^3}{6} + O(x^5)$. Taking the ratio as $x \\\\to 0$ yields $\\\\frac{1/3}{1/6} = 2$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "On which interval is the Gaussian function $f(x) = e^{-x^2/2}$ **concave**?",
+      "optionsEn": [
+        "$(-\\infty, -1]$",
+        "$[1, \\infty)$",
+        "$[-1, 1]$",
+        "$(-\\infty, 0]$"
+      ],
+      "explanationEn": "Computing derivatives: $f'(x) = -x e^{-x^2/2}$ and $f''(x) = (x^2 - 1)e^{-x^2/2}$. Since $e^{-x^2/2} > 0$, $f''(x) \\le 0 \\iff x^2 - 1 \\le 0 \\iff x \\in [-1, 1]$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the value of $\\lim_{x \\\\to \\infty} x^3 e^{-2x}$?",
+      "optionsEn": [
+        "$0$",
+        "$\\\\frac{3}{4}$",
+        "$\\\\frac{3}{8}$",
+        "$\\infty$"
+      ],
+      "explanationEn": "Applying L'Hôpital's rule three times to $\\\\frac{x^3}{e^{2x}}$ yields $\\lim_{x \\\\to \\infty} \\\\frac{6}{8e^{2x}} = 0$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the value of $\\lim_{x \\\\to 0^+} x^x$?",
+      "optionsEn": [
+        "$0$",
+        "$e^{-1}$",
+        "$1$",
+        "$e$"
+      ],
+      "explanationEn": "Write $x^x = e^{x \\ln x}$. Using L'Hôpital's rule, $\\lim_{x \\\\to 0^+} x \\ln x = \\lim_{x \\\\to 0^+} \\\\frac{\\ln x}{1/x} = \\lim_{x \\\\to 0^+} \\\\frac{1/x}{-1/x^2} = \\lim_{x \\\\to 0^+} (-x) = 0$. Therefore, $\\lim_{x \\\\to 0^+} x^x = e^0 = 1$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider the function $f(x) = x^3 - 3x^2 - 9x + 5$ on the closed interval $[-1, 4]$. Which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "The global minimum of $f$ on $[-1, 4]$ is $-22$, attained at $x = 3$",
+        "The global maximum of $f$ on $[-1, 4]$ is $10$, attained at $x = -1$",
+        "$f$ is convex on the entire interval $[-1, 4]$",
+        "$x = 1$ is an inflection point of $f$"
+      ],
+      "explanationEn": "We have $f'(x) = 3(x - 3)(x + 1)$ and $f''(x) = 6x - 6$. Evaluating at critical points and endpoints: $f(-1) = 10$, $f(3) = -22$, and $f(4) = -15$. Thus global min is $-22$ at $x = 3$ (A) and global max is $10$ at $x = -1$ (B). Since $f''(x) < 0$ on $[-1, 1)$ and $f''(x) > 0$ on $(1, 4]$, $f$ is not convex on all of $[-1, 4]$ (C false) and $x = 1$ is an inflection point (D). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Hard",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $g: \\mathbb{R} \\\\to \\mathbb{R}$ and $h: \\mathbb{R} \\\\to \\mathbb{R}$ be twice-differentiable functions, and define $f(x) = h(g(x))$. Which of the following conditions **GUARANTEES** that $f$ is convex on $\\mathbb{R}$?",
+      "optionsEn": [
+        "$g$ is convex, and $h$ is convex and non-decreasing",
+        "$g$ is concave, and $h$ is convex and non-increasing",
+        "$g$ is convex, and $h$ is convex (without any monotonicity assumption on $h$)",
+        "$g$ is affine ($g(x) = ax + b$), and $h$ is convex"
+      ],
+      "explanationEn": "By the chain rule, $f''(x) = h''(g(x))(g'(x))^2 + h'(g(x))g''(x)$. This is guaranteed $\\ge 0$ when $h'' \\ge 0$ and either ($h' \\ge 0, g'' \\ge 0$) (A), ($h' \\le 0, g'' \\le 0$) (B), or $g'' = 0$ (D). Without monotonicity on $h$, (C) fails (e.g., $g(x) = x^2$ and $h(u) = e^{-u}$ are both convex, yet $h(g(x)) = e^{-x^2}$ is not convex). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Hard",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A twice-differentiable function $f: \\mathbb{R} \\\\to \\mathbb{R}$ is $\\mu$-strongly convex ($\\mu > 0$), meaning $f''(x) \\ge \\mu$ for all $x \\in \\mathbb{R}$. Which of the following statements is/are **ALWAYS** true?",
+      "optionsEn": [
+        "$f$ is strictly convex on $\\mathbb{R}$",
+        "$f$ has a unique global minimizer $x^* \\in \\mathbb{R}$",
+        "$f(x)$ is bounded above on $\\mathbb{R}$",
+        "For all $x, y \\in \\mathbb{R}$, $f(y) \\ge f(x) + f'(x)(y - x) + \\\\frac{\\mu}{2}(y - x)^2$"
+      ],
+      "explanationEn": "Since $f''(x) \\ge \\mu > 0$, $f$ is strictly convex (A), satisfies the quadratic lower bound (D), which implies $f(x) \\\\to +\\infty$ as $|x| \\\\to \\infty$ (so $f$ is coercive and attains a unique global minimum, B; and is unbounded above, C false). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "5",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 5.0,
+      "natMax": 5.0,
+      "questionTextEn": "Let $f(x) = \\\\begin{cases} ax^2 + bx, & x \\le 2 \\\\ 10x - 12, & x > 2 \\end{cases}$ be differentiable at $x = 2$. The value of $a - b$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Continuity at $x = 2$ gives $4a + 2b = 10(2) - 12 = 8$. Matching derivatives at $x = 2$ gives $4a + b = 10$. Subtracting yields $b = -2$, and hence $4a = 12 \\implies a = 3$. Therefore, $a - b = 3 - (-2) = 5$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "22",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 22.0,
+      "natMax": 22.0,
+      "questionTextEn": "The global maximum value of $f(x) = 2x^3 - 3x^2 - 12x + 15$ on the closed interval $[-2, 3]$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Critical points: $f'(x) = 6x^2 - 6x - 12 = 6(x - 2)(x + 1) = 0 \\implies x = -1, 2$. Evaluating $f$ at critical points and endpoints: $f(-2) = 11$, $f(-1) = 22$, $f(2) = -5$, and $f(3) = 6$. Thus the global maximum is $22$."
+    },
+    {
+      "questionId": "gate_da_topic_calculus_optimization_02_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "9",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 9.0,
+      "natMax": 9.0,
+      "questionTextEn": "Gradient descent with step size $\\eta = 0.5$ is applied to minimize $f(x) = \\\\frac{1}{2}(x - 10)^2$ starting from $x_0 = 2$. The value of $x_3$ after $3$ iterations is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Since $f'(x) = x - 10$, the update is $x_{k+1} - 10 = (1 - 0.5)(x_k - 10) = 0.5(x_k - 10)$. Starting from $x_0 - 10 = -8$, after 3 steps $x_3 - 10 = -8(0.5)^3 = -1$, so $x_3 = 9$."
+    }
+  ],
+  "partId": "part_04_calc_opt",
+  "part_id": "part_04_calc_opt",
+  "partTitle": "Calculus & Optimization"
+}

@@ -1,0 +1,599 @@
+{
+  "testId": "gate_da_topic_machine_learning_02",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_machine_learning_02",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 7: Machine Learning — Set 02",
+  "titleEn": "GATE 2027 DA Topic Test: Section 7: Machine Learning — Set 02",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Machine Learning • Set 02",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Why does standard Information Gain tend to favor categorical attributes with a very large number of distinct values (such as a unique Student ID) when building a decision tree?",
+      "optionsEn": [
+        "Splitting on a high-cardinality attribute creates many tiny, nearly pure child nodes with near-zero conditional entropy, inflating Information Gain.",
+        "High-cardinality attributes always have smaller split information (intrinsic value).",
+        "Information Gain divides by the number of attribute values, which favors larger cardinalities.",
+        "Entropy is undefined for attributes with fewer than three categories."
+      ],
+      "explanationEn": "Partitioning on an attribute like Student ID puts one sample in each child leaf, giving $0$ conditional entropy and maximal Information Gain equal to the parent entropy, despite terrible generalization. Gain Ratio (C4.5) corrects this by dividing by SplitInfo. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A symmetric function $K(\\mathbf{x}, \\mathbf{z})$ is a valid kernel (Mercer kernel) for an SVM if and only if for every finite set of inputs $\\{\\mathbf{x}_1, \\dots, \\mathbf{x}_n\\}$, the Gram matrix $G_{ij} = K(\\mathbf{x}_i, \\mathbf{x}_j)$ is:",
+      "optionsEn": [
+        "Strictly diagonally dominant",
+        "Orthogonal",
+        "Invertible with unit determinant",
+        "Positive semidefinite"
+      ],
+      "explanationEn": "By Mercer's theorem (finite-sample characterization), $K(\\mathbf{x}, \\mathbf{z}) = \\phi(\\mathbf{x})^T\\phi(\\mathbf{z})$ for some feature map $\\phi$ if and only if every finite Gram matrix $G$ is symmetric positive semidefinite ($\\mathbf{c}^T G \\mathbf{c} \\ge 0$ for all $\\mathbf{c} \\in \\mathbb{R}^n$). Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a $k$-Nearest Neighbour ($k$-NN) classifier trained on a fixed dataset of size $n$, how do bias and variance typically change as $k$ increases from $1$ toward $n$?",
+      "optionsEn": [
+        "Both bias and variance decrease",
+        "Both bias and variance increase",
+        "Bias increases and variance decreases",
+        "Bias decreases and variance increases"
+      ],
+      "explanationEn": "Small $k$ (e.g., $k=1$) yields highly flexible, jagged decision boundaries with low bias and high variance. Increasing $k$ smooths predictions over more neighbors, increasing bias while reducing variance. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In the expected squared prediction error decomposition $\\mathbb{E}[(y - \\hat{f}(x))^2] = \\\\text{Bias}[\\hat{f}(x)]^2 + \\\\text{Var}[\\hat{f}(x)] + \\sigma^2$ where $y = f(x) + \\varepsilon$ with $\\mathbb{E}[\\varepsilon] = 0$ and $\\\\text{Var}(\\varepsilon) = \\sigma^2$, which term cannot be reduced by collecting more training data or choosing a better model class?",
+      "optionsEn": [
+        "$\\\\text{Bias}[\\hat{f}(x)]^2$",
+        "$\\\\text{Var}[\\hat{f}(x)]$",
+        "$\\sigma^2$",
+        "$\\\\text{Bias}[\\hat{f}(x)]^2 + \\\\text{Var}[\\hat{f}(x)]$"
+      ],
+      "explanationEn": "The term $\\sigma^2 = \\\\text{Var}(\\varepsilon)$ represents the irreducible noise inherent in the data-generating process and sets a lower bound on the expected test MSE for any estimator. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For a binary classification node with class proportions $p$ and $1-p$, what are the maximum possible values of Shannon entropy $H(p)$ (in bits) and Gini impurity $G(p) = 1 - p^2 - (1-p)^2$, respectively?",
+      "optionsEn": [
+        "$H_{\\max} = 0.5,\\; G_{\\max} = 1.0$",
+        "$H_{\\max} = 1.0,\\; G_{\\max} = 0.5$",
+        "$H_{\\max} = 1.0,\\; G_{\\max} = 1.0$",
+        "$H_{\\max} = \\ln 2,\\; G_{\\max} = 0.25$"
+      ],
+      "explanationEn": "Both metrics achieve their maximum at $p = 0.5$: $H(0.5) = -0.5\\log_2(0.5) - 0.5\\log_2(0.5) = 1.0$ bit, and $G(0.5) = 1 - 0.25 - 0.25 = 0.5$. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements is/are TRUE regarding standard binary logistic regression (without polynomial feature expansion)?",
+      "optionsEn": [
+        "Its negative log-likelihood loss is a convex function of the parameters $(\\mathbf{w}, b)$.",
+        "Its decision boundary in the input feature space is a hyperplane.",
+        "On linearly separable training data with no regularization, the MLE weight vector $\\hat{\\mathbf{w}}$ has a unique finite norm.",
+        "Adding an $L_2$ regularization term $\\\\frac{\\lambda}{2}\\|\\mathbf{w}\\|_2^2$ ($\\lambda > 0$) makes the objective strictly convex."
+      ],
+      "explanationEn": "Binary cross-entropy for logistic regression is convex (A true), the boundary $\\mathbf{w}^T\\mathbf{x}+b=0$ is linear/hyperplane (B true), and adding $\\\\frac{\\lambda}{2}\\|\\mathbf{w}\\|_2^2$ adds positive-definite curvature making it strictly convex (D true). On linearly separable data without regularization, scaling $\\mathbf{w} \\\\to \\infty$ drives loss toward $0$, so no finite MLE exists (C false). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements correctly distinguish Fisher's Linear Discriminant Analysis (LDA) from Principal Component Analysis (PCA)?",
+      "optionsEn": [
+        "LDA is a supervised method that uses class labels, whereas PCA is an unsupervised method.",
+        "LDA maximizes the ratio of between-class scatter to within-class scatter, whereas PCA maximizes total data variance.",
+        "The projection vectors found by multi-class LDA are always mutually orthogonal.",
+        "Both PCA and LDA can extract up to $d$ non-trivial components for a $2$-class problem in $\\mathbb{R}^d$ ($d > 2$)."
+      ],
+      "explanationEn": "LDA is supervised (A true) and maximizes $u^T S_B u / u^T S_W u$ while PCA maximizes total variance (B true). Since $S_W^{-1}S_B$ is generally non-symmetric, LDA eigenvectors need not be orthogonal (C false), and binary LDA yields at most $C-1 = 1$ direction (D false). Hence, options (A) and (B) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "2.25",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 2.25,
+      "natMax": 2.25,
+      "questionTextEn": "A multiple linear regression model predicts $\\hat{y} = 2.5 + 1.5x_1 - 0.5x_2$. For an observation $(x_1, x_2, y) = (4, 6, 7)$, the squared residual $(y - \\hat{y})^2$ is ________ (rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "Evaluating $\\hat{y} = 2.5 + 1.5(4) - 0.5(6) = 2.5 + 6.0 - 3.0 = 5.5$. The squared residual is $(7 - 5.5)^2 = (1.5)^2 = 2.25$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "40",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 40.0,
+      "natMax": 40.0,
+      "questionTextEn": "To select the best regularization parameter $\\lambda \\in \\{0.01, 0.1, 1, 10\\}$ for Ridge regression, $10$-fold cross-validation is performed on a training set of $500$ samples. Excluding the final refit on the full training set, the total number of models fitted during cross-validation is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Each of the $4$ candidate values of $\\lambda$ is evaluated across $10$ folds, requiring $4 \\\\times 10 = 40$ model fits."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "10",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 10.0,
+      "natMax": 10.0,
+      "questionTextEn": "Five 1D data points $\\{1, 3, 5, 10, 12\\}$ are partitioned into two clusters $C_1 = \\{1, 3, 5\\}$ and $C_2 = \\{10, 12\\}$. The total within-cluster sum of squared Euclidean distances (WCSS) to their respective cluster centroids is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "The centroid of $C_1$ is $\\mu_1 = 3$, giving $\\sum_{x\\in C_1}(x-3)^2 = 4 + 0 + 4 = 8$. The centroid of $C_2$ is $\\mu_2 = 11$, giving $\\sum_{x\\in C_2}(x-11)^2 = 1 + 1 = 2$. Total WCSS $= 8 + 2 = 10$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A single neuron computes $\\hat{y} = \\sigma(wx)$ where $\\sigma(z) = \\\\frac{1}{1+e^{-z}}$, and is trained with squared loss $L = \\\\frac{1}{2}(\\hat{y} - y)^2$. For input $x = 2$, target $y = 1$, and current weight $w = 0$, what is the gradient $\\\\frac{\\partial L}{\\partial w}$?",
+      "optionsEn": [
+        "$-0.25$",
+        "$0.25$",
+        "$-0.50$",
+        "$-0.125$"
+      ],
+      "explanationEn": "At $w = 0$, $z = wx = 0$, so $\\hat{y} = \\sigma(0) = 0.5$ and $\\sigma'(0) = 0.5(1-0.5) = 0.25$. By the chain rule, $\\\\frac{\\partial L}{\\partial w} = (\\hat{y} - y)\\sigma'(z)x = (0.5 - 1)(0.25)(2) = -0.25$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Hard",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $\\mathbf{X} = \\mathbf{U}\\\\boldsymbol{\\Sigma}\\mathbf{V}^T$ be the thin SVD of a centered design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\\\times p}$ with singular values $\\sigma_1, \\dots, \\sigma_p$. For Ridge regression with penalty $\\lambda \\|\\mathbf{w}\\|_2^2$ ($\\lambda > 0$), the fitted values $\\hat{\\mathbf{y}}_{\\\\text{ridge}} = \\mathbf{X}\\hat{\\mathbf{w}}_{\\\\text{ridge}}$ can be written as $\\sum_{j=1}^p c_j (\\mathbf{u}_j^T \\mathbf{y})\\mathbf{u}_j$. What is the shrinkage factor $c_j$?",
+      "optionsEn": [
+        "$\\dfrac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}$",
+        "$\\dfrac{\\sigma_j}{\\sigma_j + \\lambda}$",
+        "$\\dfrac{\\sigma_j^2}{\\sigma_j^2 + \\lambda^2}$",
+        "$\\dfrac{\\lambda}{\\sigma_j^2 + \\lambda}$"
+      ],
+      "explanationEn": "Substituting $\\mathbf{X} = \\mathbf{U}\\\\boldsymbol{\\Sigma}\\mathbf{V}^T$ into $\\mathbf{X}(\\mathbf{X}^T\\mathbf{X} + \\lambda\\mathbf{I})^{-1}\\mathbf{X}^T\\mathbf{y}$ gives $\\mathbf{U}\\\\boldsymbol{\\Sigma}(\\\\boldsymbol{\\Sigma}^2 + \\lambda\\mathbf{I})^{-1}\\\\boldsymbol{\\Sigma}\\mathbf{U}^T\\mathbf{y} = \\sum_{j=1}^p \\\\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}(\\mathbf{u}_j^T\\mathbf{y})\\mathbf{u}_j$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider binary logistic regression with negative log-likelihood $L(\\mathbf{w}) = -\\sum_{i=1}^n [y_i \\ln p_i + (1-y_i)\\ln(1-p_i)]$, where $y_i \\in \\{0, 1\\}$ and $p_i = \\sigma(\\mathbf{w}^T\\mathbf{x}_i) = \\\\frac{1}{1 + e^{-\\mathbf{w}^T\\mathbf{x}_i}}$. Which one of the following is the exact gradient $\\nabla_{\\mathbf{w}} L(\\mathbf{w})$?",
+      "optionsEn": [
+        "$\\sum_{i=1}^n (y_i - p_i)\\mathbf{x}_i$",
+        "$\\sum_{i=1}^n p_i(1 - p_i)(p_i - y_i)\\mathbf{x}_i$",
+        "$\\sum_{i=1}^n (p_i - y_i)\\mathbf{x}_i$",
+        "$-\\sum_{i=1}^n \\\\frac{y_i}{p_i}\\mathbf{x}_i$"
+      ],
+      "explanationEn": "Using $\\\\frac{dp_i}{dz_i} = p_i(1-p_i)$ where $z_i = \\mathbf{w}^T\\mathbf{x}_i$: $\\\\frac{\\partial L}{\\partial z_i} = -\\left(\\\\frac{y_i}{p_i} - \\\\frac{1-y_i}{1-p_i}\\\\right)p_i(1-p_i) = -(y_i(1-p_i) - (1-y_i)p_i) = p_i - y_i$. By the chain rule, $\\nabla_{\\mathbf{w}} L(\\mathbf{w}) = \\sum_{i=1}^n (p_i - y_i)\\mathbf{x}_i$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a 1D binary Gaussian Naïve Bayes classifier with equal class priors $P(Y=0) = P(Y=1) = 0.5$, suppose $X \\mid (Y=0) \\sim \\mathcal{N}(0, 1)$ and $X \\mid (Y=1) \\sim \\mathcal{N}(0, 4)$ (same mean $0$, different variances $\\sigma_0^2 = 1$ and $\\sigma_1^2 = 4$). The Bayes optimal decision region for predicting $Y = 0$ is:",
+      "optionsEn": [
+        "The half-line $x \\le 0$",
+        "The half-line $x \\ge 0$",
+        "Empty, since both classes have the same mean",
+        "A bounded interval $|x| < \\sqrt{\\\\frac{8}{3}\\ln 2}$"
+      ],
+      "explanationEn": "Predict $Y=0$ when $p(x|0) > p(x|1)$: $\\\\frac{1}{\\sqrt{2\\pi}}e^{-x^2/2} > \\\\frac{1}{2\\sqrt{2\\pi}}e^{-x^2/8} \\iff 2 > e^{3x^2/8} \\iff \\\\frac{3}{8}x^2 < \\ln 2 \\iff |x| < \\sqrt{\\\\frac{8}{3}\\ln 2}$. Because the variances differ, the boundary is quadratic (two symmetric thresholds). Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider Ridge regression minimizing $\\|\\mathbf{y} - \\mathbf{X}\\mathbf{w}\\|_2^2 + \\lambda \\|\\mathbf{w}\\|_2^2$ as the regularization parameter $\\lambda$ varies over $[0, \\infty)$ (assuming $\\mathbf{X}$ has full column rank). Which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "As $\\lambda \\\\to 0^+$, $\\hat{\\mathbf{w}}_{\\\\text{ridge}}$ converges to the OLS solution $\\hat{\\mathbf{w}}_{\\\\text{OLS}}$.",
+        "As $\\lambda$ increases, the training residual sum of squares $\\|\\mathbf{y} - \\mathbf{X}\\hat{\\mathbf{w}}_{\\\\text{ridge}}\\|_2^2$ strictly decreases.",
+        "As $\\lambda \\\\to \\infty$, $\\hat{\\mathbf{w}}_{\\\\text{ridge}}$ converges to the zero vector $\\mathbf{0}$.",
+        "The $L_2$ norm $\\|\\hat{\\mathbf{w}}_{\\\\text{ridge}}(\\lambda)\\|_2$ is a non-increasing function of $\\lambda$."
+      ],
+      "explanationEn": "At $\\lambda \\\\to 0^+$, Ridge reduces to OLS (A true); as $\\lambda \\\\to \\infty$, the penalty dominates forcing $\\hat{\\mathbf{w}} \\\\to \\mathbf{0}$ (C true); increasing $\\lambda$ shrinks the weight norm $\\|\\hat{\\mathbf{w}}\\|_2$ monotonically (D true) while increasing (not decreasing) the training RSS (B false). Hence, options (A), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        1,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements is/are TRUE regarding Principal Component Analysis (PCA)?",
+      "optionsEn": [
+        "PCA selects a subset of the original input features without creating linear combinations.",
+        "Each principal component is a linear combination of the original centered features.",
+        "Adding a constant vector $\\mathbf{c}$ to every data point $\\mathbf{x}_i \\mapsto \\mathbf{x}_i + \\mathbf{c}$ does not change the sample covariance matrix or the principal component directions.",
+        "If a dataset in $\\mathbb{R}^{50}$ has only $n = 20$ samples, at most $19$ eigenvalues of its sample covariance matrix can be strictly positive."
+      ],
+      "explanationEn": "PCA performs feature extraction via linear combinations, not feature selection (B true, A false). Shifting all points by $\\mathbf{c}$ shifts the mean by $\\mathbf{c}$, leaving $\\mathbf{x}_i - \\\\bar{\\mathbf{x}}$ unchanged (C true). With $n = 20$ centered points, $\\sum_{i=1}^{20}(\\mathbf{x}_i - \\\\bar{\\mathbf{x}}) = \\mathbf{0}$, so $\\\\text{rank}(\\mathbf{S}) \\le n - 1 = 19$ (D true). Hence, options (B), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A binary classifier evaluated on $100$ test samples produces the confusion matrix $TP = 40, FP = 10, FN = 10, TN = 40$. Which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "Precision, Recall, and $F_1$-score are all equal to $0.80$.",
+        "Specificity (True Negative Rate) is $0.80$.",
+        "False Positive Rate (FPR) is $0.20$.",
+        "Accuracy is $0.90$."
+      ],
+      "explanationEn": "Precision $= 40/50 = 0.80$, Recall $= 40/50 = 0.80$, $F_1 = 0.80$ (A true); Specificity $= TN/(TN+FP) = 40/50 = 0.80$ (B true); FPR $= FP/(TN+FP) = 10/50 = 0.20$ (C true). Accuracy $= (40+40)/100 = 0.80 \\neq 0.90$ (D false). Hence, options (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "0.08",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.08,
+      "natMax": 0.08,
+      "questionTextEn": "A decision tree node contains $6$ positive and $4$ negative samples. A binary split sends $(4+, 1-)$ to the left child and $(2+, 3-)$ to the right child. The Gini impurity reduction (Gini Gain) of this split is ________ (rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "Parent Gini $= 1 - (0.6^2 + 0.4^2) = 0.48$. Left child Gini $= 1 - (0.8^2 + 0.2^2) = 0.32$; right child Gini $= 1 - (0.4^2 + 0.6^2) = 0.48$. Weighted child Gini $= 0.5(0.32) + 0.5(0.48) = 0.40$, so Gini Gain $= 0.48 - 0.40 = 0.08$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "0.9",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.9,
+      "natMax": 0.9,
+      "questionTextEn": "A regression model produces predictions $\\hat{\\mathbf{y}} = [2, 5, 5, 8]^T$ for true target values $\\mathbf{y} = [2, 4, 6, 8]^T$. The coefficient of determination $R^2$ is ________ (rounded off to one decimal place).",
+      "optionsEn": [],
+      "explanationEn": "The sample mean is $\\\\bar{y} = 5$, so $\\\\text{TSS} = (2-5)^2 + (4-5)^2 + (6-5)^2 + (8-5)^2 = 20$. The residual sum of squares is $\\\\text{RSS} = 0^2 + (-1)^2 + 1^2 + 0^2 = 2$. Thus $R^2 = 1 - \\\\frac{2}{20} = 0.9$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_02_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "2.5",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 2.5,
+      "natMax": 2.5,
+      "questionTextEn": "Consider Ridge regression minimizing $\\|\\mathbf{y} - \\mathbf{X}\\mathbf{w}\\|_2^2 + \\lambda \\|\\mathbf{w}\\|_2^2$ with $\\lambda = 2$, design matrix $\\mathbf{X} = \\\\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$, and target $\\mathbf{y} = \\\\begin{bmatrix} 4 \\\\ 2 \\end{bmatrix}$. The squared Euclidean norm $\\|\\hat{\\mathbf{w}}_{\\\\text{ridge}}\\|_2^2$ of the optimal weight vector is ________ (rounded off to one decimal place).",
+      "optionsEn": [],
+      "explanationEn": "Compute $\\mathbf{X}^T\\mathbf{X} = \\\\begin{bmatrix} 2 & 0 \\\\ 0 & 2 \\end{bmatrix}$ and $\\mathbf{X}^T\\mathbf{y} = \\\\begin{bmatrix} 6 \\\\ 2 \\end{bmatrix}$. Adding $\\lambda\\mathbf{I} = 2\\mathbf{I}$ gives $4\\mathbf{I}\\hat{\\mathbf{w}} = [6, 2]^T \\implies \\hat{\\mathbf{w}} = [1.5, 0.5]^T$. Thus $\\|\\hat{\\mathbf{w}}\\|_2^2 = 1.5^2 + 0.5^2 = 2.25 + 0.25 = 2.5$."
+    }
+  ],
+  "partId": "part_07_ml",
+  "part_id": "part_07_ml",
+  "partTitle": "Machine Learning"
+}

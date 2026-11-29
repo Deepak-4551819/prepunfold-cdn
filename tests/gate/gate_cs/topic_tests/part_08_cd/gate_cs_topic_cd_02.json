@@ -482,9 +482,9 @@
       "correct_indices": [],
       "natMin": 4.0,
       "natMax": 4.0,
-      "questionTextEn": "Consider the grammar:\n`E -> T E'`\n`E' -> + T E' | ε`\n`T -> F T'`\n`T' -> * F T' | ε`\n`F -> ( E ) | id`\nHow many symbols (including `$`) are in `FOLLOW(F)`?",
+      "questionTextEn": "Consider the grammar:\n`E -> T E'`\n`E' -> + T E' | ε`\n`T -> F T'`\n`T' -> * F T' | ε`\n`F -> ( E ) | id`\nHow many symbols (including $\\$$) are in `FOLLOW(F)`?",
       "optionsEn": [],
-      "explanationEn": "From `T -> F T'`, `FIRST(T') - {ε} = {*}` is in `FOLLOW(F)`. Since `T' =>* ε`, `FOLLOW(T)` is also in `FOLLOW(F)`. `FOLLOW(T)` contains `+` (from `FIRST(E')`) and `FOLLOW(E) = {$, )}`. Thus `FOLLOW(F) = {*, +, ), $}` — 4 symbols."
+      "explanationEn": "From `T -> F T'`, `FIRST(T') - {ε} = {*}` is in `FOLLOW(F)`. Since `T' =>* ε`, `FOLLOW(T)` is also in `FOLLOW(F)`. `FOLLOW(T)` contains `+` (from `FIRST(E')`) and `FOLLOW(E) = {\\$, )}`. Thus `FOLLOW(F) = {*, +, ), \\$}` — 4 symbols."
     },
     {
       "questionId": "gate_cs_topic_cd_02_q18",

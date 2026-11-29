@@ -1134,14 +1134,14 @@
       ],
       "natMin": null,
       "natMax": null,
-      "questionTextEn": "Consider the following grammar G, with S as the start symbol. The grammar G has three incomplete productions denoted by (1), (2), and (3):\nS -> aBa | (1)\nA -> cA | bc | (2)\nB -> (3) | b\nThe set of terminals is {a, b, c, d, f}. The FIRST and FOLLOW sets of the non-terminals are:\nFIRST(S) = {a, b, c}, FIRST(A) = {b, c, d}, FIRST(B) = {a, b}\nFOLLOW(S) = FOLLOW(A) = {a, f, $}, FOLLOW(B) = {a}\nWhich one of the following options CORRECTLY fills in the incomplete productions?",
+      "questionTextEn": "Consider the following grammar G, with S as the start symbol. The grammar G has three incomplete productions denoted by (1), (2), and (3):\nS -> aBa | (1)\nA -> cA | bc | (2)\nB -> (3) | b\nThe set of terminals is {a, b, c, d, f}. The FIRST and FOLLOW sets of the non-terminals are:\nFIRST(S) = {a, b, c}, FIRST(A) = {b, c, d}, FIRST(B) = {a, b}\nFOLLOW(S) = FOLLOW(A) = {a, f, \\$}, FOLLOW(B) = {a}\nWhich one of the following options CORRECTLY fills in the incomplete productions?",
       "optionsEn": [
         "(1) S -> bA    (2) A -> d      (3) B -> aSc",
         "(1) S -> bA    (2) A -> d      (3) B -> cAa",
         "(1) S -> cA    (2) A -> dc     (3) B -> aSc",
         "(1) S -> cA    (2) A -> cd     (3) B -> bA"
       ],
-      "explanationEn": "1. In production (2) for A, FIRST(A) contains 'd', but current rules A -> cA | bc only provide 'c' and 'b'. Hence (2) must start with 'd', so A -> d.\n2. In production (3) for B, FIRST(B) = {a, b}. Since B -> b already exists, the other rule (3) must start with 'a'. Thus (3) is B -> aSc (not cAa).\n3. In production (1) for S, FIRST(S) must contain {a, b, c}. With S -> aBa, S needs productions yielding 'b' and 'c'. With (1) S -> bA, FIRST(S) includes 'b' and FIRST(bA) = {b}. Also, from B -> aSc, FOLLOW(S) gets FIRST(c) = {c}? Wait, FOLLOW(A) gets FOLLOW(S), matching {a, f, $}.\nOption (A) matches all FIRST and FOLLOW sets perfectly."
+      "explanationEn": "1. In production (2) for A, FIRST(A) contains 'd', but current rules A -> cA | bc only provide 'c' and 'b'. Hence (2) must start with 'd', so A -> d.\n2. In production (3) for B, FIRST(B) = {a, b}. Since B -> b already exists, the other rule (3) must start with 'a'. Thus (3) is B -> aSc (not cAa).\n3. In production (1) for S, FIRST(S) must contain {a, b, c}. With S -> aBa, S needs productions yielding 'b' and 'c'. With (1) S -> bA, FIRST(S) includes 'b' and FIRST(bA) = {b}. Also, from B -> aSc, FOLLOW(S) gets FIRST(c) = {c}? Wait, FOLLOW(A) gets FOLLOW(S), matching {a, f, \\$}.\nOption (A) matches all FIRST and FOLLOW sets perfectly."
     },
     {
       "questionId": "gate_cs_2024_s1_q39",

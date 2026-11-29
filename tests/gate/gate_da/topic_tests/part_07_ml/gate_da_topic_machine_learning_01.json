@@ -1,0 +1,597 @@
+{
+  "testId": "gate_da_topic_machine_learning_01",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_machine_learning_01",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 7: Machine Learning — Set 01",
+  "titleEn": "GATE 2027 DA Topic Test: Section 7: Machine Learning — Set 01",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Machine Learning • Set 01",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For a $C$-class classification problem with $d$-dimensional features ($d > C$), what is the maximum number of non-zero eigenvalues of $S_W^{-1}S_B$ (and thus the maximum reduced dimensionality achievable by multi-class Fisher Linear Discriminant Analysis)?",
+      "optionsEn": [
+        "$C$",
+        "$C - 1$",
+        "$d - 1$",
+        "$\\min(d, C)$"
+      ],
+      "explanationEn": "The between-class scatter matrix $S_B = \\sum_{c=1}^C n_c (\\\\boldsymbol{\\mu}_c - \\\\boldsymbol{\\mu})(\\\\boldsymbol{\\mu}_c - \\\\boldsymbol{\\mu})^T$ is a sum of $C$ rank-1 matrices subject to the linear constraint $\\sum_{c=1}^C n_c(\\\\boldsymbol{\\mu}_c - \\\\boldsymbol{\\mu}) = \\mathbf{0}$, so $\\\\text{rank}(S_B) \\le C - 1$. Hence at most $C - 1$ discriminant directions exist. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a binary classification dataset with $N$ distinct feature vectors $\\mathbf{x}_1, \\dots, \\mathbf{x}_N$ (no two points share identical coordinates). What is the training error of a $1$-Nearest Neighbour ($1$-NN) classifier using Euclidean distance?",
+      "optionsEn": [
+        "Always $0$",
+        "Always $1/N$",
+        "Depends on whether the dataset is linearly separable",
+        "Always equal to the Bayes error rate"
+      ],
+      "explanationEn": "Since all feature vectors are distinct, the nearest neighbor of any training point $\\mathbf{x}_i$ in the training set is $\\mathbf{x}_i$ itself at distance $0$. Hence every training point is predicted with its own true label, yielding $0$ training error. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In binary logistic regression where $P(y=1 \\mid \\mathbf{x}) = \\sigma(\\mathbf{w}^T\\mathbf{x} + b)$ with $\\sigma(z) = \\\\frac{1}{1+e^{-z}}$, the decision boundary corresponding to $P(y=1 \\mid \\mathbf{x}) = 0.5$ is given by which condition on the log-odds $\\ln\\\\frac{P(y=1\\mid \\mathbf{x})}{P(y=0\\mid \\mathbf{x})}$?",
+      "optionsEn": [
+        "Log-odds equals $0.5$",
+        "Log-odds equals $1$",
+        "Log-odds equals $-1$",
+        "Log-odds equals $0$"
+      ],
+      "explanationEn": "At $P(y=1\\mid\\mathbf{x}) = 0.5$, $P(y=0\\mid\\mathbf{x}) = 0.5$, so the odds ratio is $0.5/0.5 = 1$ and the log-odds is $\\ln(1) = 0$, which corresponds to $\\mathbf{w}^T\\mathbf{x} + b = 0$. Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the primary purpose of applying Laplace (add-one) smoothing when estimating class-conditional probabilities in a discrete Naïve Bayes classifier?",
+      "optionsEn": [
+        "To eliminate the conditional independence assumption among features",
+        "To convert a generative classifier into a discriminative classifier",
+        "To guarantee that all class priors become equal",
+        "To prevent zero probability estimates for unseen feature-class combinations from zeroing out the entire posterior product"
+      ],
+      "explanationEn": "Because Naïve Bayes multiplies class-conditional probabilities $\\prod_j P(x_j \\mid y)$, a single zero count forces the entire product to zero. Laplace smoothing adds a pseudocount of $1$ to every numerator (and vocabulary size to the denominator) to prevent zero probabilities. Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "How does $k$-medoids clustering differ from $k$-means clustering?",
+      "optionsEn": [
+        "$k$-medoids restricts cluster centers to be actual data points from the dataset and can work with arbitrary dissimilarity metrics.",
+        "$k$-medoids always requires fewer distance computations per iteration than $k$-means.",
+        "$k$-medoids only works with squared Euclidean distance.",
+        "$k$-medoids produces a hierarchical dendrogram instead of flat partitions."
+      ],
+      "explanationEn": "In $k$-medoids (e.g., PAM), each cluster representative (medoid) must be an observed data point, making it more robust to outliers and compatible with any pairwise dissimilarity matrix. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "When performing $k$-fold cross-validation with feature standardization (z-score scaling), which of the following practices is/are statistically valid and free of data leakage?",
+      "optionsEn": [
+        "Compute mean and standard deviation using only the $k-1$ training folds, then apply them to transform both the training folds and the held-out validation fold.",
+        "Standardize the entire dataset (including test set) once before splitting into train/validation/test sets.",
+        "Use stratified $k$-fold cross-validation when class proportions are imbalanced so every fold maintains similar class ratios.",
+        "Select hyperparameters directly by minimizing test-set error and report that same test error as the unbiased generalization estimate."
+      ],
+      "explanationEn": "Fitting scalers exclusively on training folds prevents leakage (A true), and stratified $k$-fold preserves class distributions across folds (C true). Scaling before splitting leaks validation/test statistics (B false), and tuning on the test set biases the test estimate (D false). Hence, options (A) and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements is/are TRUE about common neural network activation functions?",
+      "optionsEn": [
+        "The sigmoid function maps $\\mathbb{R}$ strictly into the open interval $(0, 1)$.",
+        "The $\\tanh$ function is zero-centered, mapping $\\mathbb{R}$ into $(-1, 1)$.",
+        "The ReLU function $\\max(0, z)$ saturates for large positive values of $z$.",
+        "ReLU can suffer from the 'dying ReLU' problem when a neuron's pre-activation stays negative for all training inputs."
+      ],
+      "explanationEn": "Sigmoid maps to $(0, 1)$ (A true), $\\tanh$ is zero-centered in $(-1, 1)$ (B true), and negative pre-activations yield zero gradient in ReLU ('dying ReLU', D true). ReLU has constant slope $1$ for $z > 0$ and does not saturate on the positive side (C false). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "For the degree-$2$ polynomial kernel $K(\\mathbf{x}, \\mathbf{z}) = (\\mathbf{x}^T\\mathbf{z} + 1)^2$, the value of $K(\\mathbf{x}, \\mathbf{z})$ for $\\mathbf{x} = [1, -2]^T$ and $\\mathbf{z} = [3, 1]^T$ is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Compute $\\mathbf{x}^T\\mathbf{z} = 1(3) + (-2)(1) = 1$. Then $K(\\mathbf{x}, \\mathbf{z}) = (1 + 1)^2 = 4$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "0.62",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.62,
+      "natMax": 0.62,
+      "questionTextEn": "A decision tree node contains $100$ training examples belonging to three classes with counts $50$, $30$, and $20$. The Gini impurity of this node is ________ (rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "Class probabilities are $p_1 = 0.5, p_2 = 0.3, p_3 = 0.2$. Gini impurity $= 1 - (0.5^2 + 0.3^2 + 0.2^2) = 1 - (0.25 + 0.09 + 0.04) = 1 - 0.38 = 0.62$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "1.3",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 1.3,
+      "natMax": 1.3,
+      "questionTextEn": "Consider minimizing the $L_2$-regularized squared loss $J(w) = \\\\frac{1}{2}(wx - y)^2 + \\\\frac{\\lambda}{2}w^2$ using gradient descent with learning rate $\\eta = 0.1$ and $\\lambda = 0.5$. Starting at $w = 2.0$, after one update on the training point $(x, y) = (3, 4)$, the updated weight $w_{\\\\text{new}}$ is ________ (rounded off to one decimal place).",
+      "optionsEn": [],
+      "explanationEn": "The gradient is $\\\\frac{dJ}{dw} = (wx - y)x + \\lambda w = (2\\cdot 3 - 4)(3) + 0.5(2) = 6 + 1 = 7$. Thus $w_{\\\\text{new}} = 2.0 - 0.1(7) = 1.3$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A hard-margin linear SVM is trained on three 2D points: $(2, 2)$ and $(2, 0)$ with label $+1$, and $(0, 0)$ with label $-1$. What are the optimal canonical weight vector $\\mathbf{w}$, bias $b$, and margin width $M$?",
+      "optionsEn": [
+        "$\\mathbf{w} = [1, 1]^T,\\; b = -1,\\; M = \\sqrt{2}$",
+        "$\\mathbf{w} = [1, 0]^T,\\; b = -1,\\; M = 2$",
+        "$\\mathbf{w} = [2, 0]^T,\\; b = -2,\\; M = 1$",
+        "$\\mathbf{w} = [0.5, 0.5]^T,\\; b = -1,\\; M = 2\\sqrt{2}$"
+      ],
+      "explanationEn": "The convex hull of the positive class is the vertical segment joining $(2,0)$ and $(2,2)$, whose closest point to the negative point $(0,0)$ is $(2,0)$ at distance $2$. Thus the maximum-margin hyperplane is the perpendicular bisector $x_1 = 1$, giving $\\mathbf{w} = [1, 0]^T$, $b = -1$ (so $x_1 - 1 = +1$ at $(2,0)$ and $(2,2)$, and $-1$ at $(0,0)$), and margin $M = \\\\frac{2}{\\|\\mathbf{w}\\|_2} = 2$. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A CART regression tree node contains four samples $(x_i, y_i) \\in \\{(1, 2), (2, 4), (3, 10), (4, 12)\\}$. If the node is split using the rule $x \\le 2.5$, what is the reduction in Mean Squared Error (MSE) achieved by this split?",
+      "optionsEn": [
+        "$16$",
+        "$17$",
+        "$15$",
+        "$8$"
+      ],
+      "explanationEn": "Parent mean is $\\\\bar{y} = 7$, so parent $\\\\text{MSE} = \\\\frac{1}{4}[(-5)^2 + (-3)^2 + 3^2 + 5^2] = \\\\frac{68}{4} = 17$. Left child $\\{2, 4\\}$ has mean $3$ and $\\\\text{MSE}_L = 1$; right child $\\\\text{MSE}_R$ for $\\{10, 12\\}$ (mean $11$) is also $1$. Weighted child MSE $= 0.5(1) + 0.5(1) = 1$, so MSE reduction $= 17 - 1 = 16$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A Multinomial Naïve Bayes spam filter uses a vocabulary of size $V = 4$ with Laplace (add-one) smoothing and equal class priors $P(\\\\text{Spam}) = P(\\\\text{Ham}) = 0.5$. In the training corpus:\n- Spam has $6$ total word tokens with $\\\\text{count}(\\\\text{free}) = 3$ and $\\\\text{count}(\\\\text{meet}) = 0$.\n- Ham has $6$ total word tokens with $\\\\text{count}(\\\\text{free}) = 1$ and $\\\\text{count}(\\\\text{meet}) = 2$.\n\nFor a new message containing the two words `\"free meet\"`, what is the posterior probability $P(\\\\text{Ham} \\mid \\\\text{\"free meet\"})$?",
+      "optionsEn": [
+        "$0.60$",
+        "$0.40$",
+        "$0.75$",
+        "$0.50$"
+      ],
+      "explanationEn": "With add-one smoothing, denominator is $6 + 4 = 10$ for both classes. For Spam: $P(\\\\text{free}\\mid S) = 4/10$, $P(\\\\text{meet}\\mid S) = 1/10 \\implies P(S)P(d\\mid S) = 0.5 \\\\times 0.04 = 0.02$. For Ham: $P(\\\\text{free}\\mid H) = 2/10$, $P(\\\\text{meet}\\mid H) = 3/10 \\implies P(H)P(d\\mid H) = 0.5 \\\\times 0.06 = 0.03$. Thus $P(H\\mid d) = \\\\frac{0.03}{0.02 + 0.03} = 0.60$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A centered 2D dataset has sample covariance matrix $\\mathbf{S} = \\\\begin{bmatrix} 5 & 2 \\\\ 2 & 2 \\end{bmatrix}$. Which unit vector represents the first principal component (direction of maximum variance)?",
+      "optionsEn": [
+        "$\\\\frac{1}{\\sqrt{5}}[1, -2]^T$",
+        "$\\\\frac{1}{\\sqrt{2}}[1, 1]^T$",
+        "$\\\\frac{1}{\\sqrt{5}}[2, 1]^T$",
+        "$\\\\frac{1}{\\sqrt{5}}[1, 2]^T$"
+      ],
+      "explanationEn": "The characteristic equation of $\\mathbf{S}$ is $\\lambda^2 - 7\\lambda + 6 = 0$, giving eigenvalues $\\lambda_1 = 6$ and $\\lambda_2 = 1$. For $\\lambda_1 = 6$, $(\\mathbf{S} - 6\\mathbf{I})\\mathbf{v} = \\\\begin{bmatrix} -1 & 2 \\\\ 2 & -4 \\end{bmatrix}\\mathbf{v} = \\mathbf{0} \\implies v_1 = 2v_2$. Normalizing gives $\\\\frac{1}{\\sqrt{5}}[2, 1]^T$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a deep $L$-layer feed-forward neural network ($L = 20$) trained via backpropagation. Which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "Using sigmoid activations in all hidden layers can cause gradients at early layers to vanish exponentially because $|\\sigma'(z)| \\le 0.25$.",
+        "Initializing all weights in every layer to the exact same non-zero constant $c = 0.5$ breaks symmetry effectively and allows hidden neurons to learn distinct features.",
+        "Using ReLU activations helps mitigate vanishing gradients for positive pre-activations because its derivative is $1$ for $z > 0$.",
+        "Backpropagation computes exact second-order Hessian matrices at every layer in $O(W)$ time."
+      ],
+      "explanationEn": "Multiplying $20$ factors $\\le 0.25$ shrinks gradients exponentially (A true), while ReLU has unit gradient for $z > 0$ (C true). Identical constant weight initialization causes all neurons in a layer to receive identical gradients and remain symmetric forever (B false). Backpropagation computes first-order gradients, not Hessians (D false). Hence, options (A) and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $I(p)$ be an impurity measure for a binary node with class proportion $p \\in [0, 1]$ (such as Shannon entropy or Gini impurity). Which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "Both Shannon entropy and Gini impurity are strictly concave functions of $p \\in [0, 1]$.",
+        "By Jensen's inequality, any split of a node into child nodes yields a weighted average child impurity less than or equal to the parent impurity.",
+        "Classification error rate $E(p) = 1 - \\max(p, 1-p)$ is strictly concave on $[0, 1]$.",
+        "Both Shannon entropy and Gini impurity equal $0$ if and only if the node is completely pure ($p = 0$ or $p = 1$)."
+      ],
+      "explanationEn": "Entropy ($H''(p) < 0$) and Gini ($G''(p) = -2 < 0$) are strictly concave (A true), vanish iff $p \\in \\{0, 1\\}$ (D true), and concavity ensures non-negative impurity reduction by Jensen's inequality (B true). Misclassification error $1 - \\max(p, 1-p)$ is piecewise linear (concave, not strictly concave, C false). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose two predictor columns $\\mathbf{x}_1$ and $\\mathbf{x}_2$ in the design matrix $\\mathbf{X} \\in \\mathbb{R}^{n \\\\times p}$ are exact duplicates ($\\mathbf{x}_1 = \\mathbf{x}_2$). Which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "The matrix $\\mathbf{X}^T\\mathbf{X}$ is singular, so the OLS estimator $\\hat{\\\\boldsymbol{\\\\beta}}_{\\\\text{OLS}}$ is not unique.",
+        "Ridge regression with $\\lambda > 0$ also fails to have a unique solution.",
+        "Ridge regression with $\\lambda > 0$ has a unique solution and assigns equal weights $\\hat{w}_1 = \\hat{w}_2$ to the two identical predictors.",
+        "The OLS fitted vector $\\hat{\\mathbf{y}} = \\mathbf{X}\\hat{\\\\boldsymbol{\\\\beta}}_{\\\\text{OLS}}$ remains unique even though $\\hat{\\\\boldsymbol{\\\\beta}}_{\\\\text{OLS}}$ is not unique."
+      ],
+      "explanationEn": "Exact collinearity makes $\\mathbf{X}^T\\mathbf{X}$ singular so infinitely many $\\hat{\\\\boldsymbol{\\\\beta}}$ achieve the same projection $\\hat{\\mathbf{y}}$ onto $\\\\text{Col}(\\mathbf{X})$ (A, D true). In Ridge regression ($\\lambda > 0$), $\\mathbf{X}^T\\mathbf{X} + \\lambda \\mathbf{I}$ is strictly positive definite, yielding a unique solution; by convexity of $w_1^2 + w_2^2$ for fixed $w_1 + w_2$, the penalty is minimized at $w_1 = w_2$ (C true; B false). Hence, options (A), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "3.5",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 3.5,
+      "natMax": 3.5,
+      "questionTextEn": "A linear SVM has exactly two support vectors: $\\mathbf{x}_1 = [1, 2]^T$ ($y_1 = +1, \\alpha_1 = 0.5$) and $\\mathbf{x}_2 = [2, 0]^T$ ($y_2 = -1, \\alpha_2 = 0.5$), with bias $b = 0.5$. The decision score $f(\\mathbf{x}) = \\mathbf{w}^T\\mathbf{x} + b$ evaluated at $\\mathbf{x} = [4, 5]^T$ is ________ (rounded off to one decimal place).",
+      "optionsEn": [],
+      "explanationEn": "Reconstruct $\\mathbf{w} = \\sum_i \\alpha_i y_i \\mathbf{x}_i = 0.5[1, 2]^T - 0.5[2, 0]^T = [-0.5, 1.0]^T$. Then $f([4, 5]^T) = (-0.5)(4) + (1.0)(5) + 0.5 = -2 + 5 + 0.5 = 3.5$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "After projecting a binary dataset onto a 1D direction $\\mathbf{u}$, the projected points are $C_1 = \\{1, 3\\}$ and $C_2 = \\{5, 7\\}$. Using the Fisher criterion $J(\\mathbf{u}) = \\\\frac{(\\\\tilde{\\mu}_1 - \\\\tilde{\\mu}_2)^2}{\\\\tilde{s}_1^2 + \\\\tilde{s}_2^2}$ where $\\\\tilde{s}_k^2 = \\sum_{z \\in C_k}(z - \\\\tilde{\\mu}_k)^2$, the value of $J(\\mathbf{u})$ is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Compute $\\\\tilde{\\mu}_1 = 2$, $\\\\tilde{\\mu}_2 = 6$, $\\\\tilde{s}_1^2 = (1-2)^2 + (3-2)^2 = 2$, and $\\\\tilde{s}_2^2 = (5-6)^2 + (7-6)^2 = 2$. Thus $J(\\mathbf{u}) = \\\\frac{(2 - 6)^2}{2 + 2} = \\\\frac{16}{4} = 4$."
+    },
+    {
+      "questionId": "gate_da_topic_machine_learning_01_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "In agglomerative hierarchical clustering using Euclidean distance, compute the **average linkage** (UPGMA) distance between cluster $C_1 = \\{(0, 0), (0, 4)\\}$ and cluster $C_2 = \\{(3, 0), (3, 4)\\}$. The average linkage distance is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "The four pairwise Euclidean distances between $C_1$ and $C_2$ are $d((0,0),(3,0)) = 3$, $d((0,0),(3,4)) = 5$, $d((0,4),(3,0)) = 5$, and $d((0,4),(3,4)) = 3$. Their average is $\\\\frac{3 + 5 + 5 + 3}{4} = 4$."
+    }
+  ],
+  "partId": "part_07_ml",
+  "part_id": "part_07_ml",
+  "partTitle": "Machine Learning"
+}

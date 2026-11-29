@@ -1,0 +1,597 @@
+{
+  "testId": "gate_da_topic_artificial_intelligence_02",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_artificial_intelligence_02",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 8: Artificial Intelligence — Set 02",
+  "titleEn": "GATE 2027 DA Topic Test: Section 8: Artificial Intelligence — Set 02",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Artificial Intelligence • Set 02",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A Bayesian network has directed edges $A \\\\to B$, $A \\\\to C$, $B \\\\to D$, and $C \\\\to D$. Which expression is the exact joint probability distribution $P(A, B, C, D)$?",
+      "optionsEn": [
+        "$P(A)P(B)P(C)P(D \\mid B, C)$",
+        "$P(A)P(B \\mid A)P(C \\mid A, B)P(D \\mid B, C)$",
+        "$P(A \\mid B, C)P(B)P(C)P(D \\mid B, C)$",
+        "$P(A)P(B \\mid A)P(C \\mid A)P(D \\mid B, C)$"
+      ],
+      "explanationEn": "By the Bayesian network chain rule $P(X_1, \\dots, X_n) = \\prod_i P(X_i \\mid \\\\text{Pa}(X_i))$: $\\\\text{Pa}(A)=\\emptyset$, $\\\\text{Pa}(B)=\\{A\\}$, $\\\\text{Pa}(C)=\\{A\\}$, $\\\\text{Pa}(D)=\\{B, C\\}$, yielding $P(A)P(B\\mid A)P(C\\mid A)P(D\\mid B, C)$. Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A propositional sentence $\\alpha$ is **valid** (a tautology) if and only if:",
+      "optionsEn": [
+        "$\\neg \\alpha$ is unsatisfiable.",
+        "$\\alpha$ is satisfiable.",
+        "$\\neg \\alpha$ is satisfiable.",
+        "$\\alpha \\lor \\neg \\alpha$ is unsatisfiable."
+      ],
+      "explanationEn": "A sentence $\\alpha$ is true in every interpretation iff its negation $\\neg \\alpha$ is false in every interpretation (unsatisfiable). This equivalence is the basis of resolution refutation. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In **Gibbs Sampling** (an MCMC approximate inference algorithm) for a Bayesian network with evidence $\\mathbf{e}$, each non-evidence variable $X_i$ is iteratively resampled from which conditional distribution?",
+      "optionsEn": [
+        "$P(X_i \\mid \\\\text{MB}(X_i))$, where $\\\\text{MB}(X_i)$ is the Markov blanket of $X_i$",
+        "$P(X_i \\mid \\\\text{Pa}(X_i))$, where $\\\\text{Pa}(X_i)$ are the parents of $X_i$",
+        "$P(X_i)$, the marginal prior of $X_i$",
+        "$P(\\mathbf{e} \\mid X_i)$, the evidence likelihood"
+      ],
+      "explanationEn": "Gibbs sampling samples $X_i$ conditioned on all other variables $\\mathbf{X}_{-i}$. By the Markov blanket property, $P(X_i \\mid \\mathbf{X}_{-i}) = P(X_i \\mid \\\\text{MB}(X_i))$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "When converting a first-order logic sentence to Conjunctive Normal Form (CNF) for resolution, what is the exact role of **Skolemization**?",
+      "optionsEn": [
+        "Eliminating existential quantifiers by replacing existentially quantified variables with fresh Skolem constants or functions of enclosing universally quantified variables.",
+        "Eliminating universal quantifiers by substituting domain constants.",
+        "Renaming variables so that all clauses share the same variable names.",
+        "Converting implications into conjunctions."
+      ],
+      "explanationEn": "Skolemization removes $\\exists$ quantifiers while preserving satisfiability by introducing a fresh Skolem constant (if no $\\forall$ encloses it) or a Skolem function of all enclosing $\\forall$-bound variables. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For a two-player game tree with uniform branching factor $b$ and maximum depth $m$, what is the asymptotic number of leaf nodes examined by Minimax with $\\alpha$-$\\\\beta$ pruning under **optimal move ordering**?",
+      "optionsEn": [
+        "$O(b^m)$",
+        "$O(b^{m-1})$",
+        "$O(b^{m/2})$",
+        "$O(m \\log b)$"
+      ],
+      "explanationEn": "Under perfect move ordering (best moves evaluated first), $\\alpha$-$\\\\beta$ pruning cuts the effective branching factor from $b$ to $\\sqrt{b}$, reducing worst-case time complexity from $O(b^m)$ to $O(b^{m/2})$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a Bayesian network with four variables and directed edges $B \\\\to A$, $B \\\\to C$, and $C \\\\to D$. Which of the following conditional independence statements is/are guaranteed by d-separation?",
+      "optionsEn": [
+        "$A \\perp C \\mid B$",
+        "$A \\perp D \\mid B$",
+        "$A \\perp D$ (marginally, with no evidence)",
+        "$A \\perp D \\mid C$"
+      ],
+      "explanationEn": "The single trail between $A$ and $D$ is $A \\leftarrow B \\\\to C \\\\to D$, which has a fork at $B$ and a chain at $C$ (no colliders). Conditioning on $B$ blocks both $A \\leftarrow B \\\\to C$ (A true) and $A \\leftarrow B \\\\to C \\\\to D$ (B true). Conditioning on $C$ also blocks the chain $B \\\\to C \\\\to D$, separating $A$ and $D$ (D true). Without evidence, the trail is active (C false). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For arbitrary unary predicates $P(x)$ and $Q(x)$ over a non-empty domain, which of the following first-order logic equivalences is/are ALWAYS VALID?",
+      "optionsEn": [
+        "$\\forall x \\, (P(x) \\land Q(x)) \\equiv (\\forall x \\, P(x)) \\land (\\forall x \\, Q(x))$",
+        "$\\forall x \\, (P(x) \\lor Q(x)) \\equiv (\\forall x \\, P(x)) \\lor (\\forall x \\, Q(x))$",
+        "$\\exists x \\, (P(x) \\lor Q(x)) \\equiv (\\exists x \\, P(x)) \\lor (\\exists x \\, Q(x))$",
+        "$\\exists x \\, (P(x) \\land Q(x)) \\equiv (\\exists x \\, P(x)) \\land (\\exists x \\, Q(x))$"
+      ],
+      "explanationEn": "$\\forall$ distributes over $\\land$ (A true) and $\\exists$ distributes over $\\lor$ (C true). However, $\\forall$ does NOT distribute over $\\lor$ (every integer is even or odd, but not all are even or all odd; B false) and $\\exists$ does NOT distribute over $\\land$ (D false). Hence, options (A) and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "5",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 5.0,
+      "natMax": 5.0,
+      "questionTextEn": "A directed weighted graph has start node $S$, goal node $G$, and edges $S \\\\to A$ (cost $2$), $S \\\\to B$ (cost $5$), $A \\\\to B$ (cost $1$), $A \\\\to G$ (cost $6$), and $B \\\\to G$ (cost $2$). The optimal path cost found by Uniform-Cost Search from $S$ to $G$ is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Comparing all $S$-to-$G$ paths: $S \\\\to A \\\\to G$ has cost $2 + 6 = 8$; $S \\\\to B \\\\to G$ has cost $5 + 2 = 7$; $S \\\\to A \\\\to B \\\\to G$ has cost $2 + 1 + 2 = 5$. Thus Uniform-Cost Search returns cost $5$."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "9",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 9.0,
+      "natMax": 9.0,
+      "questionTextEn": "A robot moves on a 2D integer grid using only unit-cost 4-connected moves (Up, Down, Left, Right). The Manhattan distance heuristic value $h(n)$ from state $(1, 2)$ to the goal state $(5, 7)$ is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "The Manhattan distance is $|1 - 5| + |2 - 7| = 4 + 5 = 9$."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "When the propositional formula $(A \\land B) \\lor (C \\land D)$ is converted into Conjunctive Normal Form (CNF) using the distributive law (without introducing auxiliary Tseitin variables), the minimum number of clauses in the resulting CNF is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Applying distributivity: $(A \\land B) \\lor (C \\land D) \\equiv (A \\lor C) \\land (A \\lor D) \\land (B \\lor C) \\land (B \\lor D)$, which consists of $4$ distinct clauses."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For the 8-puzzle problem, let $h_1(n)$ be the number of misplaced tiles (excluding the blank) and $h_2(n)$ be the sum of Manhattan distances of all tiles from their goal positions. Which statement is ALWAYS TRUE for every valid 8-puzzle state $n$?",
+      "optionsEn": [
+        "$h_1(n) \\ge h_2(n) \\ge h^*(n)$",
+        "$h_2(n) \\le h_1(n) \\le h^*(n)$",
+        "$h_1(n) \\le h_2(n) \\le h^*(n)$",
+        "$h_2(n)$ is inadmissible while $h_1(n)$ is admissible"
+      ],
+      "explanationEn": "Each misplaced tile must move at least $1$ step to reach its goal, and at least its Manhattan distance in steps; hence $h_1(n) \\le h_2(n) \\le h^*(n)$ for every state $n$, meaning $h_2$ dominates $h_1$ and both are admissible (and consistent). Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a directed graph with edges $S \\\\to A\\,(1)$, $A \\\\to G\\,(2)$, $S \\\\to B\\,(10)$, and $B \\\\to G\\,(1)$, and heuristic values $h(S)=3, h(A)=5, h(B)=1, h(G)=0$. What path costs are returned by **Greedy Best-First Search** and **Uniform-Cost Search** from $S$ to $G$, respectively?",
+      "optionsEn": [
+        "Greedy: $3$; UCS: $3$",
+        "Greedy: $3$; UCS: $11$",
+        "Greedy: $11$; UCS: $11$",
+        "Greedy: $11$; UCS: $3$"
+      ],
+      "explanationEn": "Greedy Best-First Search orders solely by $h(n)$: from $S$, it picks $B$ ($h(B)=1 < h(A)=5$) and reaches $G$ via $S \\\\to B \\\\to G$ with cost $10 + 1 = 11$. Uniform-Cost Search orders by $g(n)$: it expands $A$ ($g=1$) and reaches $G$ via $S \\\\to A \\\\to G$ with optimal cost $1 + 2 = 3$. Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Likelihood Weighting is used to estimate $P(Q = 1 \\mid \\mathbf{e})$ from four weighted samples: $(Q=1, w=0.2)$, $(Q=0, w=0.3)$, $(Q=1, w=0.4)$, and $(Q=0, w=0.1)$. What is the resulting Likelihood Weighting estimate of $P(Q = 1 \\mid \\mathbf{e})$?",
+      "optionsEn": [
+        "$0.60$",
+        "$0.50$",
+        "$0.40$",
+        "$0.30$"
+      ],
+      "explanationEn": "Likelihood Weighting normalizes the sum of weights for $Q=1$ by the total weight: $\\hat{P}(Q=1\\mid\\mathbf{e}) = \\\\frac{0.2 + 0.4}{0.2 + 0.3 + 0.4 + 0.1} = \\\\frac{0.6}{1.0} = 0.60$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Hard",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a star-shaped Bayesian network of $6$ binary variables where central hub $C$ has outgoing edges to $X_1, X_2, X_3, X_4,$ and $X_5$ ($C \\\\to X_i$ for $i=1,\\dots,5$). To compute the marginal $P(X_5)$ via Variable Elimination, what is the number of variables in the largest intermediate factor (before summing out) if $C$ is eliminated **first** versus if $X_1, X_2, X_3, X_4$ are eliminated **before** $C$?",
+      "optionsEn": [
+        "$C$ first: $2$ variables; $C$ last: $6$ variables",
+        "$C$ first: $6$ variables; $C$ last: $2$ variables",
+        "$C$ first: $5$ variables; $C$ last: $5$ variables",
+        "$C$ first: $6$ variables; $C$ last: $5$ variables"
+      ],
+      "explanationEn": "Eliminating $C$ first requires multiplying every factor mentioning $C$ — namely $P(C)$ and all five $P(X_i \\mid C)$ — creating a joint factor over all $6$ variables $\\{C, X_1, X_2, X_3, X_4, X_5\\}$. Eliminating each $X_i$ ($i \\le 4$) first only involves the 2-variable factor $P(X_i \\mid C)$ (which sums to $1$), so the largest factor ever formed has only $2$ variables. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For a finite state-space tree with branching factor $b \\ge 2$, maximum depth $m$, shallowest goal depth $d \\le m$, and strictly positive (possibly non-uniform) step costs, which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "Iterative Deepening Search (IDS) has space complexity $O(bd)$, which is exponentially smaller than BFS's $O(b^d)$.",
+        "Breadth-First Search (BFS) is always optimal even when step costs are non-uniform.",
+        "Uniform-Cost Search (UCS) is guaranteed to find a minimum-cost path to a goal.",
+        "Depth-First Search (DFS) has space complexity $O(bm)$."
+      ],
+      "explanationEn": "IDS uses $O(bd)$ space vs BFS's $O(b^d)$ (A true), UCS is optimal for strictly positive edge costs (C true), and DFS uses $O(bm)$ space (D true). BFS minimizes edge count, not weighted path cost, so it can be suboptimal under non-uniform step costs (B false). Hence, options (A), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following propositional clauses is/are valid **Horn clauses**?",
+      "optionsEn": [
+        "$\\neg P \\lor \\neg Q \\lor R$",
+        "$P \\lor Q \\lor \\neg R$",
+        "$\\neg P \\lor \\neg Q$",
+        "$S$"
+      ],
+      "explanationEn": "A Horn clause has at most one positive literal: (A) has $1$ positive literal ($R$, definite clause); (C) has $0$ positive literals (goal clause); (D) has $1$ positive literal ($S$, unit fact). (B) has $2$ positive literals ($P$ and $Q$), so it is NOT a Horn clause. Hence, options (A), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Assuming $x, y, z$ are variables, $a, b$ are constants, and $f, g$ are function symbols, which of the following pairs of first-order logic terms is/are **unifiable** (using standard unification with occurs check)?",
+      "optionsEn": [
+        "$f(x, g(y))$ and $f(a, z)$",
+        "$f(x, x)$ and $f(g(a), y)$",
+        "$f(x, g(x))$ and $f(y, y)$",
+        "$f(a, x)$ and $f(b, x)$"
+      ],
+      "explanationEn": "(A) unifies with $\\{x/a, z/g(y)\\}$; (B) unifies with $\\{x/g(a), y/g(a)\\}$. (C) fails the occurs check (requires $y = x$ and $y = g(x) \\implies x = g(x)$), and (D) fails because distinct constants $a$ and $b$ cannot unify. Hence, options (A) and (B) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "6",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 6.0,
+      "natMax": 6.0,
+      "questionTextEn": "Consider a propositional Horn knowledge base over variables $\\{A, B, C, D, E, F, G, H\\}$ consisting of facts $A, B$ and definite clauses $A \\land B \\\\to C$, $C \\\\to D$, $D \\land E \\\\to F$, $C \\land B \\\\to G$, and $G \\\\to H$. In the unique minimal satisfying assignment (where a variable is True if and only if it is entailed by the KB), the number of variables assigned True is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Forward chaining from $\\{A, B\\}$ infers $C$ (from $A, B$), $D$ (from $C$), $G$ (from $C, B$), and $H$ (from $G$). Variables $E$ and $F$ are never derived. Thus the minimal model sets $\\{A, B, C, D, G, H\\}$ to True — exactly $6$ variables."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": "0.85 to 0.87",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.85,
+      "natMax": 0.87,
+      "questionTextEn": "In a binary Bayesian network $A \\\\to B \\\\to C$, both $A = 1$ and $C = 1$ are observed evidence. Given $P(B=1 \\mid A=1) = 0.4$, $P(C=1 \\mid B=1) = 0.9$, and $P(C=1 \\mid B=0) = 0.1$, the conditional probability $P(B = 1 \\mid A = 1, C = 1)$ used by Gibbs sampling to resample $B$ is ________ (rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "By the Markov blanket of $B$ ($\\{A, C\\}$), $P(B \\mid A=1, C=1) \\propto P(B \\mid A=1)P(C=1 \\mid B)$. For $B=1$: $0.4 \\\\times 0.9 = 0.36$; for $B=0$: $0.6 \\\\times 0.1 = 0.06$. Thus $P(B=1 \\mid A=1, C=1) = \\\\frac{0.36}{0.36 + 0.06} = \\\\frac{6}{7} \\approx 0.86$."
+    },
+    {
+      "questionId": "gate_da_topic_artificial_intelligence_02_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "Consider a directed graph with edges $S \\\\to A\\,(2)$, $S \\\\to B\\,(3)$, $A \\\\to C\\,(3)$, $A \\\\to D\\,(6)$, $B \\\\to D\\,(2)$, $B \\\\to E\\,(4)$, $C \\\\to G\\,(5)$, $D \\\\to G\\,(3)$, and $E \\\\to G\\,(2)$. The consistent heuristic values are $h(S)=7, h(A)=7, h(B)=4, h(C)=4, h(D)=2, h(E)=2, h(G)=0$. Including both the start node $S$ and the goal node $G$, the total number of nodes expanded by $A^*$ search before terminating at $G$ is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Tracing $f(n)=g(n)+h(n)$: (1) Expand $S$: push $A(f=2+7=9)$, $B(f=3+4=7)$. (2) Expand $B$ ($f=7$): push $D(f=5+2=7)$, $E(f=7+2=9)$. (3) Expand $D$ ($f=7$): push $G(f=8+0=8)$. (4) Expand $G$ ($f=8 < 9$) and terminate. Expanded nodes: $S, B, D, G$ — a total of $4$ nodes."
+    }
+  ],
+  "partId": "part_08_ai",
+  "part_id": "part_08_ai",
+  "partTitle": "Artificial Intelligence"
+}

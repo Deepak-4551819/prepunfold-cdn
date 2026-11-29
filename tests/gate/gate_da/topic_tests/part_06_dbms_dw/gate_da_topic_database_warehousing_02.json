@@ -1,0 +1,603 @@
+{
+  "testId": "gate_da_topic_database_warehousing_02",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_database_warehousing_02",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 6: Database Management & Warehousing — Set 02",
+  "titleEn": "GATE 2027 DA Topic Test: Section 6: Database Management & Warehousing — Set 02",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Database Management & Warehousing • Set 02",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a binary $1:N$ relationship $R$ between strong entity sets $E_1$ (on the $1$-side) and $E_2$ (on the $N$-side), with no multi-valued attributes. What is the minimum number of relations needed to represent $E_1$, $E_2$, and $R$ without redundancy?",
+      "optionsEn": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "explanationEn": "In a $1:N$ relationship, the relationship $R$ (along with its descriptive attributes and the primary key of $E_1$ as a foreign key) can be merged directly into the $N$-side entity table $E_2$, requiring only $2$ relations."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Table `A(x)` contains rows `(1), (2), (3)` and table `B(y)` contains rows `(2), (NULL)`. How many rows are returned by `SELECT x FROM A WHERE x NOT IN (SELECT y FROM B);`?",
+      "optionsEn": [
+        "`0`",
+        "`1`",
+        "`2`",
+        "`3`"
+      ],
+      "explanationEn": "`x NOT IN (2, NULL)` expands to `x <> 2 AND x <> NULL`. Because `x <> NULL` evaluates to `UNKNOWN`, the `AND` is never `TRUE` (either `FALSE` or `UNKNOWN`), so `0` rows are returned."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A numeric attribute has values ranging from $-986$ to $917$. In normalization by **decimal scaling** ($v' = v / 10^j$, where $j$ is the smallest integer such that $\\max(|v'|) < 1$), what is the normalized value of $v = -986$?",
+      "optionsEn": [
+        "$-9.86$",
+        "$-0.986$",
+        "$-0.0986$",
+        "$-98.6$"
+      ],
+      "explanationEn": "Since $\\max(|v|) = 986$, the smallest integer $j$ with $986 / 10^j < 1$ is $j = 3$ ($10^3 = 1000$). Thus $v' = -986 / 1000 = -0.986$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A retail enterprise data warehouse contains two fact tables—`Sales_Fact` and `Shipping_Fact`—that share common conformed dimension tables `Time_Dim`, `Product_Dim`, and `Location_Dim`. What is this multidimensional schema called?",
+      "optionsEn": [
+        "Star schema",
+        "Snowflake schema",
+        "Fact constellation (Galaxy) schema",
+        "Entity-Attribute-Value schema"
+      ],
+      "explanationEn": "A collection of multiple fact tables that share common dimension tables is called a **fact constellation** (or **galaxy**) schema."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In relational database normalization, an attribute $X$ of relation $R$ is called a **prime attribute** if:",
+      "optionsEn": [
+        "$X$ is the primary key of $R$ by itself",
+        "$X$ belongs to at least one candidate key of $R$",
+        "$X$ appears on the left-hand side of some functional dependency",
+        "$X$ cannot take `NULL` values"
+      ],
+      "explanationEn": "By definition, a prime attribute is any attribute that is a member of at least one candidate key of $R$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following inference rules for functional dependencies are sound (valid) in relational database theory?",
+      "optionsEn": [
+        "Reflexivity: If $Y \\subseteq X$, then $X \\\\to Y$.",
+        "Augmentation: If $X \\\\to Y$, then $XZ \\\\to YZ$.",
+        "Transitivity: If $X \\\\to Y$ and $Y \\\\to Z$, then $X \\\\to Z$.",
+        "Projectivity / Decomposition of LHS: If $XY \\\\to Z$, then $X \\\\to Z$."
+      ],
+      "explanationEn": "Reflexivity (A), Augmentation (B), and Transitivity (C) are Armstrong's three sound and complete axioms. Decomposing the left-hand side (`XY -> Z` implies `X -> Z`) is INVALID (e.g., `(StudentID, CourseID) -> Grade` does not imply `StudentID -> Grade`) (D false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following aggregate functions in a data warehouse are classified as **distributive** measures?",
+      "optionsEn": [
+        "`COUNT()`",
+        "`SUM()`",
+        "`MIN()`",
+        "`VARIANCE()`"
+      ],
+      "explanationEn": "`COUNT`, `SUM`, `MIN`, and `MAX` can each be computed by applying a function to the single-scalar results of sub-partitions (distributive). `VARIANCE` requires multiple intermediate aggregates (e.g., sum, sum of squares, count), so it is **algebraic**, not distributive (D false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "20",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 20.0,
+      "natMax": 20.0,
+      "questionTextEn": "A continuous attribute has minimum value $12$ and maximum value $92$. If it is discretized into $4$ bins using equal-width partitioning, what is the width of each bin?",
+      "optionsEn": [],
+      "explanationEn": "Equal-width bin width is $W = \\\\frac{\\max - \\min}{k} = \\\\frac{92 - 12}{4} = \\\\frac{80}{4} = 20$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "59",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 59.0,
+      "natMax": 59.0,
+      "questionTextEn": "A file stores $1000$ fixed-length records in unspanned disk blocks where each block holds at most $17$ records. What is the minimum number of disk blocks required to store the file?",
+      "optionsEn": [],
+      "explanationEn": "The number of blocks required is $\\lceil 1000 / 17 \\rceil = \\lceil 58.82 \\rceil = 59$ blocks."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "20",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 20.0,
+      "natMax": 20.0,
+      "questionTextEn": "A fact table `Sales(Region, Category, Revenue)` has $4$ distinct `Region` values and $3$ distinct `Category` values, with every `(Region, Category)` combination present. How many rows are returned by `SELECT Region, Category, SUM(Revenue) FROM Sales GROUP BY CUBE(Region, Category);`?",
+      "optionsEn": [],
+      "explanationEn": "`CUBE(Region, Category)` produces $4 \\\\times 3 = 12$ `(Region, Category)` rows, $4$ `(Region)` subtotals, $3$ `(Category)` subtotals, and $1$ grand total row: $(4 + 1)(3 + 1) = 20$ rows."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider relation $R(A, B, C)$ with functional dependencies $\\{AB \\\\to C, C \\\\to B\\}$. What is the **highest** normal form satisfied by $R$?",
+      "optionsEn": [
+        "1NF only",
+        "2NF",
+        "3NF",
+        "BCNF"
+      ],
+      "explanationEn": "Candidate keys are $AB$ and $AC$, so all three attributes $A, B, C$ are prime. In $C \\\\to B$, $B$ is a prime attribute so 3NF is satisfied; however, $C$ is not a superkey, so BCNF is violated. Thus the highest normal form is 3NF."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider relation $R(A, B, C, D)$ with functional dependencies $\\{AB \\\\to C, B \\\\to D\\}$. What is the **highest** normal form satisfied by $R$?",
+      "optionsEn": [
+        "1NF",
+        "2NF",
+        "3NF",
+        "BCNF"
+      ],
+      "explanationEn": "The sole candidate key is $AB$. Non-prime attribute $D$ depends on proper subset $B \\subset AB$ (a partial dependency), which violates 2NF. Hence $R$ is in 1NF only."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider relations `Student(sid, sname)` and `Enrolled(sid, cid)`. Which relational algebra expression finds the `sname` of all students who are **NOT** enrolled in course `cid = 'DA101'`?",
+      "optionsEn": [
+        "$\\pi_{\\\\text{sname}}(\\sigma_{\\\\text{cid} \\neq '\\\\text{DA101}'}(\\\\text{Student} \\bowtie \\\\text{Enrolled}))$",
+        "$\\pi_{\\\\text{sname}}(\\\\text{Student} \\bowtie (\\pi_{\\\\text{sid}}(\\\\text{Student}) - \\pi_{\\\\text{sid}}(\\sigma_{\\\\text{cid} = '\\\\text{DA101}'}(\\\\text{Enrolled}))))$",
+        "$\\pi_{\\\\text{sname}}(\\\\text{Student}) - \\pi_{\\\\text{sname}}(\\sigma_{\\\\text{cid} = '\\\\text{DA101}'}(\\\\text{Student} \\bowtie \\\\text{Enrolled}))$",
+        "$\\pi_{\\\\text{sname}}(\\\\text{Student} - \\sigma_{\\\\text{cid} = '\\\\text{DA101}'}(\\\\text{Enrolled}))$"
+      ],
+      "explanationEn": "Option (A) misses students with zero enrollments and wrongly includes students enrolled in both `'DA101'` and another course. Option (C) fails if two different students share the same `sname`. Option (D) is not union-compatible. Option (B) subtracts the `sid`s of `'DA101'` enrollees from all `sid`s first, then joins with `Student` to project `sname`."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a data warehouse containing $50$ million sales records, on which of the following attributes is a **bitmap index** MOST space-efficient and effective for accelerating `AND`/`OR` filter queries?",
+      "optionsEn": [
+        "`TransactionID` (50 million unique values)",
+        "`PaymentMode` (`Cash`, `Card`, `UPI`, `NetBanking` — 4 distinct values)",
+        "`CustomerEmail` (12 million unique values)",
+        "`Timestamp_ms` (48 million unique values)"
+      ],
+      "explanationEn": "A bitmap index maintains one bit-vector of length $N$ per distinct attribute value. It is most compact and fast (via bitwise `AND`/`OR`) on low-cardinality attributes like `PaymentMode` (only 4 bit-vectors)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Hard",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider relation $R(A, B, C, D, E)$ with FD set $F = \\{AB \\\\to CD,\\; C \\\\to E,\\; D \\\\to A\\}$. Which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "The candidate keys of $R$ are $AB$ and $BD$.",
+        "$R$ is in 2NF.",
+        "$R$ is in 3NF.",
+        "$D \\\\to A$ violates BCNF."
+      ],
+      "explanationEn": "$(AB)^+ = \\{A, B, C, D, E\\}$ and $(BD)^+ = \\{B, D, A, C, E\\}$, so the candidate keys are $AB$ and $BD$ (A). Prime attributes are $\\{A, B, D\\}$, non-prime are $\\{C, E\\}$. Singletons $A^+=\\{A\\}, B^+=\\{B\\}, D^+=\\{D, A\\}$ determine no non-prime attribute, so $R$ is in 2NF (B). $C \\\\to E$ has non-superkey LHS and non-prime RHS, violating 3NF (C false). $D \\\\to A$ has non-superkey $D$, violating BCNF (D)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a query `SELECT A, B, C, SUM(val) FROM T GROUP BY ROLLUP(A, B, C);`. Which of the following grouping sets are computed by this query?",
+      "optionsEn": [
+        "`(A, B, C)`",
+        "`(A, B)`",
+        "`(A)` and `()`",
+        "`(B, C)`"
+      ],
+      "explanationEn": "`ROLLUP(A, B, C)` produces only prefix hierarchies: `(A, B, C)`, `(A, B)`, `(A)`, and `()`. Non-prefix combinations like `(B, C)` are produced by `CUBE(A, B, C)`, not `ROLLUP(A, B, C)` (D false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider relation $R(A, B, C, D, E)$ with functional dependencies $F = \\{A \\\\to BC,\\; B \\\\to D,\\; CD \\\\to E,\\; E \\\\to A\\}$. Which of the following attribute sets is/are **candidate keys** of $R$?",
+      "optionsEn": [
+        "$A$",
+        "$E$",
+        "$BC$",
+        "$CD$"
+      ],
+      "explanationEn": "Checking closures: $A^+ = \\{A, B, C, D, E\\}$; $E^+ = \\{E, A, B, C, D\\}$; $(BC)^+ = \\{B, C, D, E, A\\}$ (neither $B^+ = \\{B, D\\}$ nor $C^+ = \\{C\\}$ is a key); $(CD)^+ = \\{C, D, E, A, B\\}$ (neither $C^+$ nor $D^+$ is a key). All four are minimal superkeys, hence all four are candidate keys."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "59",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 59.0,
+      "natMax": 59.0,
+      "questionTextEn": "After z-score standardization of a feature with mean $\\mu = 80$ and standard deviation $\\sigma = 14$, a data point has standardized value $z = -1.5$. What was its original value $x$?",
+      "optionsEn": [],
+      "explanationEn": "From $z = \\\\frac{x - \\mu}{\\sigma}$, we get $x = \\mu + z\\sigma = 80 + (-1.5)(14) = 80 - 21 = 59$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "90",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 90.0,
+      "natMax": 90.0,
+      "questionTextEn": "A $4$-dimensional data warehouse has concept hierarchies: `Time` (`Day -> Month -> Quarter -> Year`), `Location` (`City -> Country`), `Product` (`Item -> Category`), and `Channel` (single level, no hierarchy). How many total cuboids exist in this data cube?",
+      "optionsEn": [],
+      "explanationEn": "Counting hierarchy levels $L_i$ (excluding `ALL`): $L_{\\\\text{Time}} = 4$, $L_{\\\\text{Location}} = 2$, $L_{\\\\text{Product}} = 2$, $L_{\\\\text{Channel}} = 1$. Total cuboids $= (4+1)(2+1)(2+1)(1+1) = 5 \\\\times 3 \\\\times 3 \\\\times 2 = 90$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_02_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "30",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 30.0,
+      "natMax": 30.0,
+      "questionTextEn": "An attribute with original range $[15, 95]$ is transformed via min-max normalization to the new range $[10, 50]$. What is the normalized value corresponding to $x = 55$?",
+      "optionsEn": [],
+      "explanationEn": "$x' = \\\\frac{55 - 15}{95 - 15}(50 - 10) + 10 = \\\\frac{40}{80}(40) + 10 = 20 + 10 = 30$."
+    }
+  ],
+  "partId": "part_06_dbms_dw",
+  "part_id": "part_06_dbms_dw",
+  "partTitle": "Database Management & Warehousing"
+}

@@ -93,18 +93,46 @@ def validate():
             elif part_id not in valid_parts:
                 errors.append(f"TOPIC test {tid} has part_id '{part_id}' not found in category {cid} parts[] ({valid_parts})")
 
-    # 3. Check all JSON files on disk for corruption
+    import re
+    # 3. Check all JSON files on disk for corruption and LaTeX formatting
     disk_json_files = glob.glob("tests/**/*.json", recursive=True)
     broken_files = []
+    latex_errors = []
+
+    def check_latex_field(text, field_name, file_path, qid):
+        if not isinstance(text, str) or not text:
+            return
+
+        # Only validate LaTeX rules for gate files as requested
+        if 'tests/gate' not in file_path.replace('\\', '/'):
+            return
+
+        # 1. Check for control characters
+        if any(c in text for c in ['\x09', '\x08', '\x0c', '\x0d']):
+            latex_errors.append(f"Control char in {qid} {field_name} in {file_path}")
+
+        # 2. Check for unbalanced unescaped $ counts
+        t = text.replace(r'\$', '').replace('$$', '')
+        if len(re.findall(r'(?<!\\)\$', t)) % 2 != 0:
+            latex_errors.append(f"Unbalanced unescaped $ in {qid} {field_name} in {file_path}")
+
     for f in disk_json_files:
         try:
             with open(f, "r", encoding="utf-8") as jf:
-                json.load(jf)
+                data = json.load(jf)
+                for q in data.get('questions', []):
+                    qid = q.get('questionId', 'unknown')
+                    check_latex_field(q.get('questionTextEn', ''), 'questionTextEn', f, qid)
+                    check_latex_field(q.get('explanationEn', ''), 'explanationEn', f, qid)
+                    for i, opt in enumerate(q.get('optionsEn', [])):
+                        check_latex_field(opt, f'optionsEn[{i}]', f, qid)
         except Exception as e:
             broken_files.append((f, str(e)))
 
     if broken_files:
         errors.append(f"Found {len(broken_files)} broken JSON files on disk: {broken_files}")
+    if latex_errors:
+        errors.extend(latex_errors)
 
     # 4. Check tests/geography_pyq_1993_2026/ is untouched
     geo_pyq_dir = "tests/geography_pyq_1993_2026"

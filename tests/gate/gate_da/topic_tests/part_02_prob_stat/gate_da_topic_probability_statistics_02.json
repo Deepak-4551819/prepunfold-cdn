@@ -1,0 +1,597 @@
+{
+  "testId": "gate_da_topic_probability_statistics_02",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_probability_statistics_02",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 2: Probability & Statistics — Set 02",
+  "titleEn": "GATE 2027 DA Topic Test: Section 2: Probability & Statistics — Set 02",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Probability & Statistics • Set 02",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For a Poisson random variable $X \\sim \\\\text{Poisson}(\\lambda = 4.7)$, at which integer value $k$ does the probability mass function $P(X = k)$ attain its maximum?",
+      "optionsEn": [
+        "$4$",
+        "$5$",
+        "$4$ and $5$ equally",
+        "$3$"
+      ],
+      "explanationEn": "When $\\lambda$ is not an integer, the unique mode of $\\\\text{Poisson}(\\lambda)$ is $\\lfloor \\lambda \\rfloor = \\lfloor 4.7 \\rfloor = 4$ (since $P(X=4)/P(X=5) = 5/4.7 > 1$ and $P(X=4)/P(X=3) = 4.7/4 > 1$). Option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "The joint probability density function of $(X, Y)$ is constant, $f_{X,Y}(x, y) = c$, over the rectangle $0 \\le x \\le 2$, $0 \\le y \\le 3$, and $0$ elsewhere. What is the marginal PDF $f_X(x)$ for $0 \\le x \\le 2$?",
+      "optionsEn": [
+        "$1/6$",
+        "$1/2$",
+        "$1/3$",
+        "$2/3$"
+      ],
+      "explanationEn": "Integrating $c$ over the rectangle of area $2 \\\\times 3 = 6$ gives $c = \\\\frac{1}{6}$. The marginal PDF is $f_X(x) = \\int_0^3 \\\\frac{1}{6}\\,dy = \\\\frac{3}{6} = \\\\frac{1}{2}$ for $0 \\le x \\le 2$. Option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Holding the sample size $n$ and known population standard deviation $\\sigma$ fixed, changing a two-sided confidence interval for the population mean $\\mu$ from a $95\\%$ confidence level to a $99\\%$ confidence level will:",
+      "optionsEn": [
+        "decrease the margin of error.",
+        "leave the width unchanged.",
+        "shift the center of the interval.",
+        "increase the width of the interval."
+      ],
+      "explanationEn": "A higher confidence level requires a larger critical value ($z_{0.005} \\approx 2.576 > z_{0.025} \\approx 1.96$), which increases the margin of error $z_{\\alpha/2}\\\\frac{\\sigma}{\\sqrt{n}}$ and widens the interval. Option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "If a random variable $W$ follows a chi-squared distribution with $k$ degrees of freedom ($k \\ge 1$), what is the ratio $\\dfrac{\\\\text{Var}(W)}{E[W]}$?",
+      "optionsEn": [
+        "$1$",
+        "$2$",
+        "$k$",
+        "$2/k$"
+      ],
+      "explanationEn": "For $W \\sim \\chi^2_k$, $E[W] = k$ and $\\\\text{Var}(W) = 2k$. Hence $\\\\frac{\\\\text{Var}(W)}{E[W]} = \\\\frac{2k}{k} = 2$ for every $k \\ge 1$. Option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "If $X$ is a continuous random variable with probability density function $f_X(x) = 3x^2$ for $0 \\le x \\le 1$ (and $0$ otherwise), what is $P(X = 0.5)$?",
+      "optionsEn": [
+        "$0.75$",
+        "$0.125$",
+        "$0.50$",
+        "$0$"
+      ],
+      "explanationEn": "For any continuous random variable, the probability of taking any single exact real value is $0$ because the integral over a single point has zero width: $P(X = 0.5) = \\int_{0.5}^{0.5} f_X(x)\\,dx = 0$. Option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $f_X(x)$ be the probability density function (PDF) of a continuous random variable $X$. Which of the following statements is/are ALWAYS true?",
+      "optionsEn": [
+        "$f_X(x) \\ge 0$ for all $x \\in \\mathbb{R}$.",
+        "$f_X(x) \\le 1$ for all $x \\in \\mathbb{R}$.",
+        "$\\displaystyle\\int_{-\\infty}^{\\infty} f_X(x)\\,dx = 1$.",
+        "$f_X(x) = P(X = x)$ for all $x \\in \\mathbb{R}$."
+      ],
+      "explanationEn": "A valid PDF must be non-negative everywhere (A) and integrate to $1$ (C). However, a PDF can exceed $1$ (e.g., $U(0, 0.5)$ has $f(x) = 2$), so (B) is false, and $f_X(x)$ is a density, not a point probability (D is false). Hence (A) and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider the dataset $\\{4, 6, 6, 8, 10, 12\\}$. Suppose the largest value $12$ is replaced by $120$. Which of the following summary statistics remain UNCHANGED?",
+      "optionsEn": [
+        "Median",
+        "Arithmetic mean",
+        "Sample standard deviation",
+        "Mode"
+      ],
+      "explanationEn": "For $\\{4, 6, 6, 8, 10, 12\\}$ and $\\{4, 6, 6, 8, 10, 120\\}$, the two middle values remain $6$ and $8$ (median $= 7$, unchanged) and the unique most frequent value remains $6$ (mode $= 6$, unchanged). Both mean and standard deviation increase substantially. Hence (A) and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "-0.6",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": -0.6,
+      "natMax": -0.6,
+      "questionTextEn": "If $\\\\text{Var}(X) = 16$, $\\\\text{Var}(Y) = 25$, and $\\\\text{Cov}(X, Y) = -12$, the Pearson correlation coefficient $\\\\rho(X, Y)$ is ________. (Rounded off to one decimal place)",
+      "optionsEn": [],
+      "explanationEn": "Using $\\\\rho(X, Y) = \\\\frac{\\\\text{Cov}(X, Y)}{\\sqrt{\\\\text{Var}(X)\\\\text{Var}(Y)}} = \\\\frac{-12}{4 \\\\times 5} = -0.6$."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "0.031 to 0.033",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.031,
+      "natMax": 0.033,
+      "questionTextEn": "Plant A manufactures $60\\%$ of a firm's sensors with a $2\\%$ defect rate, and Plant B manufactures the remaining $40\\%$ with a $5\\%$ defect rate. The probability that a randomly selected sensor is defective is ________. (Rounded off to three decimal places)",
+      "optionsEn": [],
+      "explanationEn": "By the Law of Total Probability, $P(D) = P(A)P(D \\mid A) + P(B)P(D \\mid B) = (0.60)(0.02) + (0.40)(0.05) = 0.012 + 0.020 = 0.032$."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "3",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 3.0,
+      "natMax": 3.0,
+      "questionTextEn": "An i.i.d. random sample of size $n = 25$ is drawn from a population with standard deviation $\\sigma = 15$. The standard deviation (standard error) of the sample mean $\\\\bar{X}$ is ________. (Answer in integer)",
+      "optionsEn": [],
+      "explanationEn": "The standard error of the sample mean is $\\\\text{SD}(\\\\bar{X}) = \\\\frac{\\sigma}{\\sqrt{n}} = \\\\frac{15}{\\sqrt{25}} = 3$."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Two fair coins are tossed independently. Define three events: $A = \\{\\\\text{first toss is Head}\\}$, $B = \\{\\\\text{second toss is Head}\\}$, and $C = \\{\\\\text{both tosses show the same face}\\}$. Which one of the following statements is TRUE?",
+      "optionsEn": [
+        "$A, B,$ and $C$ are pairwise independent, but not mutually independent.",
+        "$A, B,$ and $C$ are mutually independent.",
+        "$A$ and $C$ are dependent, while $A$ and $B$ are independent.",
+        "$A, B,$ and $C$ are mutually exclusive."
+      ],
+      "explanationEn": "We have $P(A) = P(B) = P(C) = \\\\frac{1}{2}$ and $P(A \\cap B) = P(A \\cap C) = P(B \\cap C) = \\\\frac{1}{4}$, so all pairs are independent. However, $P(A \\cap B \\cap C) = P(\\{HH\\}) = \\\\frac{1}{4} \\neq \\\\frac{1}{8} = P(A)P(B)P(C)$, so they are not mutually independent. Option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Two independent random samples of size $n_1 = 50$ and $n_2 = 50$ are drawn from normal populations with known standard deviations $\\sigma_1 = \\sigma_2 = 10$. The sample means are $\\\\bar{x}_1 = 82$ and $\\\\bar{x}_2 = 78$. To test $H_0: \\mu_1 = \\mu_2$ against $H_1: \\mu_1 \\neq \\mu_2$, what is the value of the two-sample $z$-statistic?",
+      "optionsEn": [
+        "$2.0$",
+        "$2.83$",
+        "$1.41$",
+        "$4.0$"
+      ],
+      "explanationEn": "The standard error of $\\\\bar{X}_1 - \\\\bar{X}_2$ is $\\sqrt{\\\\frac{\\sigma_1^2}{n_1} + \\\\frac{\\sigma_2^2}{n_2}} = \\sqrt{\\\\frac{100}{50} + \\\\frac{100}{50}} = \\sqrt{4} = 2$. Hence $z = \\\\frac{82 - 78}{2} = 2.0$. Option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $(X, Y)$ have joint probability density function $f_{X,Y}(x, y) = 8xy$ for $0 < y < x < 1$, and $0$ otherwise. What is the conditional expectation $E[Y \\mid X = x]$ for $0 < x < 1$?",
+      "optionsEn": [
+        "$\\\\frac{1}{2}x$",
+        "$\\\\frac{2}{3}x$",
+        "$\\\\frac{3}{4}x$",
+        "$\\\\frac{1}{3}x$"
+      ],
+      "explanationEn": "The marginal PDF of $X$ is $f_X(x) = \\int_0^x 8xy\\,dy = 4x^3$ for $0 < x < 1$. Thus the conditional PDF is $f_{Y \\mid X}(y \\mid x) = \\\\frac{8xy}{4x^3} = \\\\frac{2y}{x^2}$ for $0 < y < x$. Therefore, $E[Y \\mid X = x] = \\int_0^x y \\cdot \\\\frac{2y}{x^2}\\,dy = \\\\frac{2}{x^2}\\cdot\\\\frac{x^3}{3} = \\\\frac{2}{3}x$. Option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A continuous random variable $X$ has PDF $f_X(x) = 2(1 - x)$ for $0 \\le x \\le 1$, and $0$ otherwise. Which one of the following correctly orders its mode, median, and mean?",
+      "optionsEn": [
+        "$\\\\text{Mode} < \\\\text{Median} < \\\\text{Mean}$",
+        "$\\\\text{Mean} < \\\\text{Median} < \\\\text{Mode}$",
+        "$\\\\text{Mode} = \\\\text{Median} = \\\\text{Mean}$",
+        "$\\\\text{Median} < \\\\text{Mode} < \\\\text{Mean}$"
+      ],
+      "explanationEn": "The PDF is strictly decreasing on $[0, 1]$, so $\\\\text{Mode} = 0$. The mean is $E[X] = \\int_0^1 2x(1-x)\\,dx = \\\\frac{1}{3} \\approx 0.333$. The median satisfies $1 - (1 - m)^2 = 0.5 \\implies m = 1 - \\\\frac{1}{\\sqrt{2}} \\approx 0.293$. Hence $\\\\text{Mode} < \\\\text{Median} < \\\\text{Mean}$. Option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a one-sample two-sided $z$-confidence interval $\\\\bar{X} \\pm z_{\\alpha/2}\\\\frac{\\sigma}{\\sqrt{n}}$ for $\\mu$ (with known $\\sigma > 0$). Which of the following actions will strictly DECREASE the width of the confidence interval?",
+      "optionsEn": [
+        "Increasing the sample size $n$ (holding $\\alpha$ and $\\sigma$ fixed).",
+        "Increasing the significance level $\\alpha$ from $0.01$ to $0.05$ (holding $n$ and $\\sigma$ fixed).",
+        "Reducing the population measurement noise $\\sigma$ (holding $n$ and $\\alpha$ fixed).",
+        "Increasing the confidence level $1 - \\alpha$ from $90\\%$ to $99\\%$ (holding $n$ and $\\sigma$ fixed)."
+      ],
+      "explanationEn": "Width $= 2 z_{\\alpha/2}\\\\frac{\\sigma}{\\sqrt{n}}$. Increasing $n$ (A), increasing $\\alpha$ (which decreases $1 - \\alpha$ and $z_{\\alpha/2}$, B), or decreasing $\\sigma$ (C) all strictly reduce the width. Increasing confidence level $1 - \\alpha$ widens the interval (D false). Hence (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A $2 \\\\times 2$ contingency table of $100$ observations is given below:\n\n| | Success | Failure |\n| :--- | :---: | :---: |\n| **Method A** | 30 | 20 |\n| **Method B** | 10 | 40 |\n\nFor Pearson's chi-squared test of independence (without Yates' continuity correction), which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "The expected count for the cell (Method A, Success) under $H_0$ is $20$.",
+        "The degrees of freedom for the test is $1$.",
+        "The Pearson $\\chi^2$ test statistic equals $10.0$.",
+        "The Pearson $\\chi^2$ test statistic equals $\\dfrac{50}{3}$."
+      ],
+      "explanationEn": "Row totals are $50, 50$ and column totals are $40, 60$ out of $100$. Expected counts are $E_{11}=E_{21}=\\\\frac{50\\\\times 40}{100}=20$ (A true) and $E_{12}=E_{22}=30$. Degrees of freedom $= (2-1)(2-1) = 1$ (B true). The statistic is $\\chi^2 = \\\\frac{10^2}{20} + \\\\frac{(-10)^2}{30} + \\\\frac{(-10)^2}{20} + \\\\frac{10^2}{30} = 5 + \\\\frac{10}{3} + 5 + \\\\frac{10}{3} = \\\\frac{50}{3}$ (D true, C false). Hence (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose $U$ and $V$ are statistically independent variables distributed as $\\chi^2_m$ and $\\chi^2_n$, respectively, with positive integer degrees of freedom $m$ and $n$. Identify ALL valid properties:",
+      "optionsEn": [
+        "$U + V \\sim \\chi^2_{m + n}$.",
+        "$E[U + V] = m + n$ and $\\\\text{Var}(U + V) = 2(m + n)$.",
+        "$P(U > 0) = 1$.",
+        "$U - V \\sim \\chi^2_{m - n}$ whenever $m > n$."
+      ],
+      "explanationEn": "Independent chi-squared RVs add in degrees of freedom (A true), giving mean $m+n$ and variance $2(m+n)$ (B true), and chi-squared RVs are strictly positive almost surely (C true). $U - V$ can be negative, so it cannot follow a chi-squared distribution (D false). Hence (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "97",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 97.0,
+      "natMax": 97.0,
+      "questionTextEn": "An i.i.d. sample of size $n$ is drawn from a population with standard deviation $\\sigma = 5$. Using the Central Limit Theorem with $z_{0.025} = 1.96$, the minimum integer sample size $n$ required so that $P(|\\\\bar{X}_n - \\mu| \\le 1) \\ge 0.95$ is ________. (Answer in integer)",
+      "optionsEn": [],
+      "explanationEn": "By CLT, $P(|\\\\bar{X}_n - \\mu| \\le 1) \\approx P\\left(|Z| \\le \\\\frac{\\sqrt{n}}{5}\\\\right) \\ge 0.95 \\iff \\\\frac{\\sqrt{n}}{5} \\ge 1.96 \\implies \\sqrt{n} \\ge 9.8 \\implies n \\ge 96.04$. Thus the minimum integer is $n = 97$."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "1.1 to 1.12",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 1.1,
+      "natMax": 1.12,
+      "questionTextEn": "The joint PDF of $(X, Y)$ is $f_{X,Y}(x, y) = \\\\frac{1}{15}(x + y)$ for $0 \\le x \\le 3$ and $0 \\le y \\le 2$, and $0$ otherwise. The conditional expectation $E[Y \\mid X = 2]$ is ________. (Rounded off to two decimal places)",
+      "optionsEn": [],
+      "explanationEn": "At $X = 2$, the marginal density is $f_X(2) = \\\\frac{1}{15}\\int_0^2 (2 + y)\\,dy = \\\\frac{6}{15}$. Thus $f_{Y \\mid X}(y \\mid 2) = \\\\frac{2 + y}{6}$ for $0 \\le y \\le 2$, and $E[Y \\mid X = 2] = \\\\frac{1}{6}\\int_0^2 (2y + y^2)\\,dy = \\\\frac{1}{6}\\left(4 + \\\\frac{8}{3}\\\\right) = \\\\frac{10}{9} \\approx 1.11$."
+    },
+    {
+      "questionId": "gate_da_topic_probability_statistics_02_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "0.81 to 0.83",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.81,
+      "natMax": 0.83,
+      "questionTextEn": "Let $X \\sim \\mathcal{N}(\\mu = 50, \\sigma^2 = 25)$. Given $\\Phi(1) = 0.8413$ and $\\Phi(2) = 0.9772$ for the standard normal CDF $\\Phi$, the probability $P(45 \\le X \\le 60)$ is ________. (Rounded off to two decimal places)",
+      "optionsEn": [],
+      "explanationEn": "Standardizing with $\\mu = 50$ and $\\sigma = 5$ gives $P(-1 \\le Z \\le 2) = \\Phi(2) - \\Phi(-1) = \\Phi(2) - (1 - \\Phi(1)) = 0.9772 - (1 - 0.8413) = 0.8185 \\approx 0.82$."
+    }
+  ],
+  "partId": "part_02_prob_stat",
+  "part_id": "part_02_prob_stat",
+  "partTitle": "Probability & Statistics"
+}

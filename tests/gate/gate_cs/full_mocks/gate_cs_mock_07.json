@@ -1576,7 +1576,7 @@
       "correct_indices": [],
       "natMin": 7.0,
       "natMax": 7.0,
-      "questionTextEn": "In any bottom-up shift-reduce parse of an input string of length 7 (excluding the end-marker `$`), how many SHIFT operations are performed?",
+      "questionTextEn": "In any bottom-up shift-reduce parse of an input string of length 7 (excluding the end-marker $\\$$), how many SHIFT operations are performed?",
       "optionsEn": [],
       "explanationEn": "Every terminal symbol of the input string is shifted onto the parser stack exactly once, so a string of length 7 always requires 7 shift operations."
     },

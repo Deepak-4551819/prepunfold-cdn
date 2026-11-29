@@ -1,0 +1,1906 @@
+{
+  "testId": "gate_da_mock_02",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_mock_02",
+  "category_id": "gate_da",
+  "title": "GATE 2027 Data Science & Artificial Intelligence (DA) Full-Length Mock Test 02",
+  "titleEn": "GATE 2027 Data Science & Artificial Intelligence (DA) Full-Length Mock Test 02",
+  "testType": "FULL_MOCK",
+  "test_type": "FULL_MOCK",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 180,
+  "duration_minutes": 180,
+  "totalQuestions": 65,
+  "total_questions": 65,
+  "maxMarks": 100.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Full Mock 02",
+  "sections": [
+    {
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "sectionTitleEn": "General Aptitude",
+      "questionCount": 10,
+      "totalMarks": 15.0
+    },
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 55,
+      "totalMarks": 85.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_mock_02_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Quantitative Aptitude",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the difference between compound interest (compounded annually) and simple interest on ₹$10{,}000$ for $2$ years at an annual rate of $8\\%$?",
+      "optionsEn": [
+        "₹$32$",
+        "₹$64$",
+        "₹$80$",
+        "₹$128$"
+      ],
+      "explanationEn": "For $2$ years at rate $r$, the difference $\\\\text{CI} - \\\\text{SI} = P\\left(\\\\frac{r}{100}\\\\right)^2 = 10000 \\\\times (0.08)^2 = ₹64$. Option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Verbal Aptitude",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Select the most appropriate option to complete the sentence:\n\nNeither the project lead nor the junior analysts ________ aware of the schema migration scheduled for midnight.",
+      "optionsEn": [
+        "was",
+        "were",
+        "has been",
+        "is"
+      ],
+      "explanationEn": "With 'neither ... nor', the verb agrees with the nearer subject ('the junior analysts', which is plural). Hence 'were' is grammatically correct. Option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Quantitative Aptitude",
+      "difficulty": "Medium",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the units digit of $3^{53} + 7^{42}$?",
+      "optionsEn": [
+        "$0$",
+        "$4$",
+        "$8$",
+        "$2$"
+      ],
+      "explanationEn": "The units digits of powers of $3$ cycle with period $4$ ($3, 9, 7, 1$): since $53 \\equiv 1 \\pmod{4}$, $3^{53}$ ends in $3$. Powers of $7$ cycle with period $4$ ($7, 9, 3, 1$): since $42 \\equiv 2 \\pmod{4}$, $7^{42}$ ends in $9$. Thus $3 + 9 = 12$, giving units digit $2$. Option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Spatial Aptitude",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A solid $4 \\\\times 4 \\\\times 4$ cube is painted blue on all outer faces and cut into $64$ unit cubes. How many unit cubes have **no** painted faces?",
+      "optionsEn": [
+        "$1$",
+        "$4$",
+        "$16$",
+        "$8$"
+      ],
+      "explanationEn": "Unpainted unit cubes form the inner $(n - 2) \\\\times (n - 2) \\\\times (n - 2)$ core. For $n = 4$, $(4 - 2)^3 = 2^3 = 8$. Option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Spatial Aptitude",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A solid $3 \\\\times 3 \\\\times 3$ cube is painted red on all six outer faces and then sliced into $27$ identical $1 \\\\times 1 \\\\times 1$ unit cubes. How many unit cubes have **exactly one** face painted red?",
+      "optionsEn": [
+        "$1$",
+        "$4$",
+        "$6$",
+        "$12$"
+      ],
+      "explanationEn": "For an $n \\\\times n \\\\times n$ painted cube, unit cubes with exactly one painted face lie in the interior of each face: $6(n - 2)^2$. For $n = 3$, this equals $6(1)^2 = 6$. Option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Analytical Aptitude",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A data engineering pipeline consists of five tasks with durations and dependencies as follows (independent tasks may run in parallel):\n\n- Task A: $3\\\\text{ h}$ (no prerequisite)\n- Task B: $4\\\\text{ h}$ (requires A)\n- Task C: $6\\\\text{ h}$ (requires A)\n- Task D: $2\\\\text{ h}$ (requires both B and C)\n- Task E: $5\\\\text{ h}$ (requires C)\n\nWhat is the minimum total time required to complete all five tasks?",
+      "optionsEn": [
+        "$11\\\\text{ h}$",
+        "$12\\\\text{ h}$",
+        "$14\\\\text{ h}$",
+        "$20\\\\text{ h}$"
+      ],
+      "explanationEn": "Compute earliest finish times: $A = 3\\\\text{ h}$; $B = 3 + 4 = 7\\\\text{ h}$; $C = 3 + 6 = 9\\\\text{ h}$; $D = \\max(7, 9) + 2 = 11\\\\text{ h}$; $E = 9 + 5 = 14\\\\text{ h}$. The critical path $A \\\\to C \\\\to E$ takes $14\\\\text{ h}$. Option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Quantitative Aptitude",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a cohort of $120$ graduate students, $65$ know Python, $55$ know SQL, and $45$ know R. Furthermore, $25$ know both Python and SQL, $20$ know both SQL and R, $15$ know both Python and R, and $10$ know all three languages. How many students know **none** of the three languages?",
+      "optionsEn": [
+        "$0$",
+        "$5$",
+        "$10$",
+        "$15$"
+      ],
+      "explanationEn": "By the Principle of Inclusion-Exclusion, the number knowing at least one language is $65 + 55 + 45 - 25 - 20 - 15 + 10 = 115$. Therefore, $120 - 115 = 5$ students know none of the three. Option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Spatial Aptitude",
+      "difficulty": "Medium",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A robot moves on a 2D integer grid from $(0, 0)$ to $(4, 3)$ taking only unit steps East $(+1, 0)$ or North $(0, +1)$. If the grid point $(2, 1)$ is blocked by an obstacle, how many valid shortest paths can the robot take?",
+      "optionsEn": [
+        "$15$",
+        "$18$",
+        "$21$",
+        "$17$"
+      ],
+      "explanationEn": "Total shortest paths from $(0, 0)$ to $(4, 3)$ is $\\binom{4+3}{3} = 35$. Paths passing through $(2, 1)$ equal $\\binom{2+1}{1} \\\\times \\binom{(4-2)+(3-1)}{3-1} = \\binom{3}{1}\\binom{4}{2} = 3 \\\\times 6 = 18$. Valid paths avoiding $(2, 1)$ is $35 - 18 = 17$. Option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Spatial Aptitude",
+      "difficulty": "Medium",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A single $1 \\\\times 1 \\\\times 1$ corner unit cube is removed from a solid $4 \\\\times 4 \\\\times 4$ cube. Compared to the original cube, the total surface area of the resulting solid:",
+      "optionsEn": [
+        "decreases by $3$ square units",
+        "increases by $3$ square units",
+        "decreases by $1$ square unit",
+        "remains unchanged"
+      ],
+      "explanationEn": "Removing a corner unit cube removes $3$ outer unit faces ($1$ on each of the three meeting faces) while simultaneously exposing $3$ new inner unit faces of identical area. Thus the net change in total surface area is $0$. Option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_ga",
+      "sectionTitle": "General Aptitude",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Verbal Aptitude",
+      "difficulty": "Hard",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Read the passage:\n\n*In peer-reviewed science, null results—experiments showing no statistically significant effect—are published far less frequently than positive findings. This 'file-drawer effect' distorts meta-analyses, making weak or non-existent phenomena appear robust simply because contradictory studies remain unpublished.*\n\nWhich one of the following policies would most directly address the problem described in the passage?",
+      "optionsEn": [
+        "Preregistering study protocols and committing journals to publish results regardless of statistical significance.",
+        "Requiring researchers to increase the number of citations in every submitted manuscript.",
+        "Restricting meta-analyses to studies conducted within the past two years.",
+        "Banning the use of statistical hypothesis testing in experimental sciences."
+      ],
+      "explanationEn": "The file-drawer effect arises because journals favor statistically significant positive results over null results. Preregistration with result-blind publication directly eliminates this publication bias (A). Option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following characteristics is typical of an **OLAP** (Online Analytical Processing) data warehouse rather than an **OLTP** system?",
+      "optionsEn": [
+        "High volume of short, concurrent insert/update/delete transactions",
+        "Highly normalized (3NF/BCNF) schema to minimize update anomalies",
+        "Subject-oriented, historical, mostly read-only complex aggregation queries over denormalized star/snowflake schemas",
+        "Current operational snapshot covering only a few days of active orders"
+      ],
+      "explanationEn": "OLAP data warehouses store historical, subject-oriented, read-heavy data in denormalized multidimensional schemas (star/snowflake) optimized for complex analytical aggregations, whereas OLTP focuses on high-throughput normalized transactional updates."
+    },
+    {
+      "questionId": "gate_da_mock_02_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a hard-margin linear Support Vector Machine with canonical separating hyperplane $\\mathbf{w}^T\\mathbf{x} + b = 0$ satisfying $y_i(\\mathbf{w}^T\\mathbf{x}_i + b) \\ge 1$, the geometric distance between the two margin hyperplanes $\\mathbf{w}^T\\mathbf{x} + b = +1$ and $\\mathbf{w}^T\\mathbf{x} + b = -1$ is:",
+      "optionsEn": [
+        "$\\dfrac{2}{\\|\\mathbf{w}\\|_2}$",
+        "$\\dfrac{1}{\\|\\mathbf{w}\\|_2}$",
+        "$\\dfrac{2}{\\|\\mathbf{w}\\|_2^2}$",
+        "$2\\|\\mathbf{w}\\|_2$"
+      ],
+      "explanationEn": "The perpendicular distance between parallel hyperplanes $\\mathbf{w}^T\\mathbf{x} + b = 1$ and $\\mathbf{w}^T\\mathbf{x} + b = -1$ is $\\\\frac{|1 - (-1)|}{\\|\\mathbf{w}\\|_2} = \\\\frac{2}{\\|\\mathbf{w}\\|_2}$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In how many distinct ways can $6$ researchers be seated around a circular conference table (where rotations of the same arrangement are considered identical)?",
+      "optionsEn": [
+        "$720$",
+        "$120$",
+        "$60$",
+        "$360$"
+      ],
+      "explanationEn": "The number of circular permutations of $n$ distinct objects is $(n - 1)!$. For $n = 6$, $(6 - 1)! = 5! = 120$. Option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose a $3 \\\\times 3$ matrix $A$ is factored as $A = LU$, where $L$ is a unit lower triangular matrix and $U = \\\\begin{bmatrix} 2 & -1 & 4 \\\\ 0 & -3 & 5 \\\\ 0 & 0 & 4 \\end{bmatrix}$. What is $\\det(A)$?",
+      "optionsEn": [
+        "$24$",
+        "$-12$",
+        "$-24$",
+        "$3$"
+      ],
+      "explanationEn": "Since $L$ is unit lower triangular, $\\det(L) = 1$. Since $U$ is upper triangular, $\\det(U) = 2 \\\\times (-3) \\\\times 4 = -24$. Therefore, $\\det(A) = \\det(L)\\det(U) = -24$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the output of the following Python code?\n\n```python\ng = (x * x for x in range(1, 5))\na = sum(g)\nb = sum(g)\nprint(a, b)\n```",
+      "optionsEn": [
+        "`30 30`",
+        "`30 0`",
+        "`14 0`",
+        "Raises `StopIteration`"
+      ],
+      "explanationEn": "A generator expression is a single-pass iterator. The first `sum(g)` consumes `1 + 4 + 9 + 16 = 30` and exhausts `g`. The second `sum(g)` iterates over an exhausted generator and returns `0`. Hence `30 0` is printed."
+    },
+    {
+      "questionId": "gate_da_mock_02_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Breadth-First Search (BFS) is guaranteed to find an optimal (minimum-cost) path to a goal state whenever:",
+      "optionsEn": [
+        "All edge costs are strictly positive.",
+        "All edge costs are identical (or path cost is a non-decreasing function of depth).",
+        "The search graph is a directed acyclic graph (DAG).",
+        "The branching factor is at most $2$."
+      ],
+      "explanationEn": "BFS finds the shallowest goal (minimum number of edges). This is guaranteed to be minimum-cost when all step costs are equal (e.g., unit cost) or when path cost is a non-decreasing function of node depth. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A $3 \\\\times 3$ matrix $M$ has trace $4$ and determinant $-6$. If one of its eigenvalues is $2$, what are the other two eigenvalues?",
+      "optionsEn": [
+        "$3$ and $1$",
+        "$3$ and $-1$",
+        "$-3$ and $1$",
+        "$2$ and $-1$"
+      ],
+      "explanationEn": "Let the other two eigenvalues be $\\lambda_2, \\lambda_3$. From trace: $2 + \\lambda_2 + \\lambda_3 = 4 \\implies \\lambda_2 + \\lambda_3 = 2$. From determinant: $2\\lambda_2\\lambda_3 = -6 \\implies \\lambda_2\\lambda_3 = -3$. Solving $t^2 - 2t - 3 = (t - 3)(t + 1) = 0$ gives $3$ and $-1$. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose a 10-layer feed-forward neural network uses only linear activation functions $g(z) = c z$ ($c \\neq 0$) in every hidden layer and the output layer. Which class of functions can this network represent?",
+      "optionsEn": [
+        "All degree-10 polynomials of the input vector",
+        "All continuous functions on a compact domain",
+        "All piecewise-linear functions with up to $2^{10}$ regions",
+        "Only affine (linear + bias) transformations of the input vector"
+      ],
+      "explanationEn": "A composition of affine transformations $\\mathbf{W}_L(\\dots(\\mathbf{W}_1\\mathbf{x} + \\mathbf{b}_1)\\dots) + \\mathbf{b}_L$ collapses into a single affine map $\\mathbf{W}_{\\\\text{eff}}\\mathbf{x} + \\mathbf{b}_{\\\\text{eff}}$, regardless of depth. Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A table `T(id, val)` contains 5 rows with `val` values: `10, NULL, 10, 20, NULL`. What does `SELECT COUNT(*), COUNT(val), COUNT(DISTINCT val) FROM T;` return?",
+      "optionsEn": [
+        "`(5, 5, 3)`",
+        "`(5, 3, 2)`",
+        "`(3, 3, 2)`",
+        "`(5, 3, 3)`"
+      ],
+      "explanationEn": "`COUNT(*)` counts all rows including `NULL`s (`5`); `COUNT(val)` ignores `NULL`s (`3`); `COUNT(DISTINCT val)` counts distinct non-`NULL` values `{10, 20}` (`2`)."
+    },
+    {
+      "questionId": "gate_da_mock_02_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "For a sparse directed graph $G = (V, E)$ with $|V| = n$ vertices and $|E| = \\Theta(n)$ edges, what are the space complexities of storing $G$ using an adjacency matrix and an adjacency list, respectively?",
+      "optionsEn": [
+        "$\\Theta(n^2)$ and $\\Theta(n)$",
+        "$\\Theta(n)$ and $\\Theta(n^2)$",
+        "$\\Theta(n \\log n)$ and $\\Theta(n)$",
+        "$\\Theta(n^2)$ and $\\Theta(n^2)$"
+      ],
+      "explanationEn": "An adjacency matrix always stores $n \\\\times n = \\Theta(n^2)$ entries regardless of $|E|$. An adjacency list stores $|V| + |E| = \\Theta(n + n) = \\Theta(n)$ entries."
+    },
+    {
+      "questionId": "gate_da_mock_02_q21",
+      "questionNumber": 21,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "An engineer measures the latency of $n = 16$ independent API calls from a normal population with unknown variance and conducts a one-sample $t$-test for the population mean. Under $H_0$, the $t$-statistic follows a Student's $t$-distribution with how many degrees of freedom?",
+      "optionsEn": [
+        "$16$",
+        "$14$",
+        "$17$",
+        "$15$"
+      ],
+      "explanationEn": "A one-sample $t$-test estimates the unknown variance from $n$ observations using $S^2$, yielding $n - 1 = 16 - 1 = 15$ degrees of freedom. Option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q22",
+      "questionNumber": 22,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following functions is **strictly concave** on $(0, \\infty)$?",
+      "optionsEn": [
+        "$f(x) = \\ln(x)$",
+        "$f(x) = x^2$",
+        "$f(x) = e^{-x}$",
+        "$f(x) = \\\\frac{1}{x}$"
+      ],
+      "explanationEn": "Computing second derivatives on $(0, \\infty)$: $(\\ln x)'' = -\\\\frac{1}{x^2} < 0$ (strictly concave), whereas $(x^2)'' = 2 > 0$, $(e^{-x})'' = e^{-x} > 0$, and $(1/x)'' = 2/x^3 > 0$ are all strictly convex. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q23",
+      "questionNumber": 23,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "If $f(x) = \\ln(x^2 + 1)$, what is the value of $f'(2)$?",
+      "optionsEn": [
+        "$\\\\frac{1}{5}$",
+        "$\\\\frac{2}{5}$",
+        "$\\\\frac{4}{5}$",
+        "$\\\\frac{4}{3}$"
+      ],
+      "explanationEn": "By the chain rule, $f'(x) = \\\\frac{2x}{x^2 + 1}$. Evaluating at $x = 2$ gives $f'(2) = \\\\frac{4}{4 + 1} = \\\\frac{4}{5}$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q24",
+      "questionNumber": 24,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements about relational normal forms is/are ALWAYS **TRUE**?",
+      "optionsEn": [
+        "Every relation in BCNF is in 3NF.",
+        "Every relation in 3NF is in 2NF.",
+        "Every relation with no non-trivial functional dependencies is in BCNF.",
+        "Every relation in 2NF is in 3NF."
+      ],
+      "explanationEn": "Normal forms form a strict hierarchy: $\\\\text{BCNF} \\subset \\\\text{3NF} \\subset \\\\text{2NF} \\subset \\\\text{1NF}$ (A, B true; D false). If there are no non-trivial FDs, the BCNF condition holds vacuously (C true)."
+    },
+    {
+      "questionId": "gate_da_mock_02_q25",
+      "questionNumber": 25,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements about the Bellman-Ford single-source shortest path algorithm on a directed weighted graph $G = (V, E)$ is/are **TRUE**?",
+      "optionsEn": [
+        "It handles negative-weight edges correctly when no negative-weight cycle is reachable from the source.",
+        "It detects the presence of a negative-weight cycle reachable from the source.",
+        "Its worst-case time complexity is $O(|V||E|)$.",
+        "It requires a min-priority queue to select the next vertex to relax."
+      ],
+      "explanationEn": "Bellman-Ford relaxes all $|E|$ edges $|V| - 1$ times in $O(|V||E|)$ time (C), handling negative weights (A), and an extra pass detects reachable negative cycles if any edge still relaxes (B). It does not use a priority queue (D false)."
+    },
+    {
+      "questionId": "gate_da_mock_02_q26",
+      "questionNumber": 26,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements is/are TRUE about the Naïve Bayes classifier?",
+      "optionsEn": [
+        "It assumes features are conditionally independent given the class label.",
+        "It assumes features are marginally independent of one another.",
+        "It is a non-parametric lazy learner.",
+        "It models the class-conditional distribution $P(\\mathbf{x} \\mid y)$ and class prior $P(y)$."
+      ],
+      "explanationEn": "Naïve Bayes is a parametric generative model that estimates $P(y)$ and $P(\\mathbf{x}\\mid y) = \\prod_j P(x_j\\mid y)$ using conditional independence given $y$ (A, D true). Conditional independence does not imply marginal independence (B false), and it is not a lazy learner like $k$-NN (C false). Hence, options (A) and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q27",
+      "questionNumber": 27,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $f: [a, b] \\\\to \\mathbb{R}$ be continuous on the closed and bounded interval $[a, b]$. Which of the following statements is/are **ALWAYS** true?",
+      "optionsEn": [
+        "$f$ attains both a global maximum and a global minimum on $[a, b]$",
+        "$f$ is bounded on $[a, b]$",
+        "There exists $c \\in (a, b)$ such that $f'(c) = \\\\frac{f(b) - f(a)}{b - a}$",
+        "If $f(a) < 0 < f(b)$, then $f(c) = 0$ for at least one $c \\in (a, b)$"
+      ],
+      "explanationEn": "By the Extreme Value Theorem, $f$ is bounded and attains its global maximum and minimum on $[a, b]$ (A, B). By the Intermediate Value Theorem, $f$ has a root in $(a, b)$ when $f(a) < 0 < f(b)$ (D). (C) requires differentiability on $(a, b)$, which continuity alone does not guarantee. Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q28",
+      "questionNumber": 28,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $P \\in \\mathbb{R}^{n \\\\times n}$ be an orthogonal projection matrix ($P^T = P$ and $P^2 = P$). Which of the following statements is/are **ALWAYS** true?",
+      "optionsEn": [
+        "$\\|P\\mathbf{x}\\|_2 \\le \\|\\mathbf{x}\\|_2$ for all $\\mathbf{x} \\in \\mathbb{R}^n$",
+        "$P(I_n - P) = 0$",
+        "$P$ is positive semidefinite",
+        "$P$ is invertible whenever $P \\neq 0$"
+      ],
+      "explanationEn": "For any $\\mathbf{x}$, $\\|\\mathbf{x}\\|_2^2 = \\|P\\mathbf{x}\\|_2^2 + \\|(I - P)\\mathbf{x}\\|_2^2 \\ge \\|P\\mathbf{x}\\|_2^2$ (A). $P(I - P) = P - P^2 = 0$ (B). $\\mathbf{x}^T P \\mathbf{x} = \\mathbf{x}^T P^T P \\mathbf{x} = \\|P\\mathbf{x}\\|_2^2 \\ge 0$ (C). (D) is false: any projection onto a proper non-zero subspace has eigenvalue $0$ and is singular. Hence, options (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q29",
+      "questionNumber": 29,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $X \\sim \\\\text{Binomial}(n, p)$ with $n \\ge 1$ and $0 < p < 1$. Which of the following statements is/are ALWAYS true?",
+      "optionsEn": [
+        "$\\\\text{Var}(X) < E[X]$",
+        "$\\\\text{Var}(X) = E[X]$",
+        "$E[X] = n(1 - p)$",
+        "$n - X \\sim \\\\text{Binomial}(n, 1 - p)$"
+      ],
+      "explanationEn": "Since $0 < p < 1$, $1 - p < 1$, so $\\\\text{Var}(X) = np(1 - p) < np = E[X]$ ((A) true, (B) and (C) false). Counting failures $n - X$ follows $\\\\text{Binomial}(n, 1 - p)$ ((D) true). Hence (A) and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q30",
+      "questionNumber": 30,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "3",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 3.0,
+      "natMax": 3.0,
+      "questionTextEn": "The value of $\\lim_{x \\\\to 0} \\\\frac{e^{4x} - e^x}{x}$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Applying L'Hôpital's rule to the $0/0$ form: $\\lim_{x \\\\to 0} \\\\frac{4e^{4x} - e^x}{1} = 4(1) - 1 = 3$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q31",
+      "questionNumber": 31,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "12",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 12.0,
+      "natMax": 12.0,
+      "questionTextEn": "A relation $R(A, B, C, D)$ has exactly two candidate keys: $A$ and $B$. What is the total number of distinct **superkeys** of $R$?",
+      "optionsEn": [],
+      "explanationEn": "By inclusion-exclusion: subsets containing $A$ ($2^3 = 8$) $+$ subsets containing $B$ ($2^3 = 8$) $-$ subsets containing both $A$ and $B$ ($2^2 = 4$) $= 8 + 8 - 4 = 12$ superkeys."
+    },
+    {
+      "questionId": "gate_da_mock_02_q32",
+      "questionNumber": 32,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Easy",
+      "correctOption": "0.4 to 0.42",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.4,
+      "natMax": 0.42,
+      "questionTextEn": "A fair quality check flags a packet as corrupted with probability $0.2$ independently across packets. Out of $5$ independent packets, the probability that **exactly one** packet is flagged is ________. (Rounded off to two decimal places)",
+      "optionsEn": [],
+      "explanationEn": "Let $X \\sim \\\\text{Binomial}(5, 0.2)$. Then $P(X = 1) = \\binom{5}{1}(0.2)^1(0.8)^4 = 5(0.2)(0.4096) = 0.4096 \\approx 0.41$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q33",
+      "questionNumber": 33,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Easy",
+      "correctOption": "151",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 151.0,
+      "natMax": 151.0,
+      "questionTextEn": "A fully connected feed-forward neural network has $10$ input features, two hidden layers with $8$ and $5$ neurons respectively, and an output layer with $3$ neurons. Every hidden and output neuron has its own learnable bias parameter. The total number of learnable parameters (weights and biases) in the network is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Counting weights plus biases layer by layer: Layer 1: $10\\\\times 8 + 8 = 88$; Layer 2: $8\\\\times 5 + 5 = 45$; Output layer: $5\\\\times 3 + 3 = 18$. Total $= 88 + 45 + 18 = 151$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q34",
+      "questionNumber": 34,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "2",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 2.0,
+      "natMax": 2.0,
+      "questionTextEn": "Consider the 0-indexed binary min-heap `[5, 12, 8, 20, 15, 10]`. After inserting the key `6` into this min-heap using the standard sift-up procedure, what is the 0-based array index of key `6`?",
+      "optionsEn": [],
+      "explanationEn": "`6` is initially placed at index 6 (right child of index 2, whose value is `8`). Since `6 < 8`, they swap, moving `6` to index 2. Its new parent at index 0 is `5 < 6`, so sift-up stops. Key `6` ends at index `2`."
+    },
+    {
+      "questionId": "gate_da_mock_02_q35",
+      "questionNumber": 35,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Easy",
+      "correctOption": "3",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 3.0,
+      "natMax": 3.0,
+      "questionTextEn": "Let $A = \\\\begin{bmatrix} 2 & -1 & 0 \\\\ -1 & 3 & 2 \\\\ 0 & 2 & 1 \\end{bmatrix}$ and $\\mathbf{x} = \\\\begin{bmatrix} 1 \\\\ -2 \\\\ 3 \\end{bmatrix}$. The value of the quadratic form $\\mathbf{x}^T A \\mathbf{x}$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "First compute $A\\mathbf{x} = \\\\begin{bmatrix} 2(1) - 1(-2) + 0 \\\\ -1(1) + 3(-2) + 2(3) \\\\ 0 + 2(-2) + 1(3) \\end{bmatrix} = \\\\begin{bmatrix} 4 \\\\ -1 \\\\ -1 \\end{bmatrix}$. Then $\\mathbf{x}^T A \\mathbf{x} = 1(4) + (-2)(-1) + 3(-1) = 4 + 2 - 3 = 3$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q36",
+      "questionNumber": 36,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A binary tree has the following Inorder and Postorder traversals:\n- **Inorder:** `D B E A F C G`\n- **Postorder:** `D E B F G C A`\n\nWhat is the **Preorder** traversal of this binary tree?",
+      "optionsEn": [
+        "`A B D E C F G`",
+        "`A B E D C F G`",
+        "`A C F G B D E`",
+        "`A B D C E F G`"
+      ],
+      "explanationEn": "The last element of Postorder (`A`) is the root. In Inorder, `D B E` is the left subtree (Postorder `D E B` $\\\\to$ root `B`, left `D`, right `E`) and `F C G` is the right subtree (Postorder `F G C` $\\\\to$ root `C`, left `F`, right `G`). Preorder (Root-Left-Right) is `A B D E C F G`."
+    },
+    {
+      "questionId": "gate_da_mock_02_q37",
+      "questionNumber": 37,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "How many integer tuples $(x_1, x_2, x_3, x_4)$ satisfy $x_1 + x_2 + x_3 + x_4 = 15$ subject to $x_1 \\ge 2$, $x_2 \\ge 1$, $x_3 \\ge 3$, and $x_4 \\ge 0$?",
+      "optionsEn": [
+        "$220$",
+        "$165$",
+        "$286$",
+        "$455$"
+      ],
+      "explanationEn": "Let $y_1 = x_1 - 2$, $y_2 = x_2 - 1$, $y_3 = x_3 - 3$, and $y_4 = x_4$. Then $y_i \\ge 0$ and $y_1 + y_2 + y_3 + y_4 = 15 - 6 = 9$. By stars and bars, the number of non-negative integer solutions is $\\binom{9 + 4 - 1}{4 - 1} = \\binom{12}{3} = 220$. Option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q38",
+      "questionNumber": 38,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose $M$ identically distributed regression estimators $\\hat{f}_1(x), \\dots, \\hat{f}_M(x)$ each have variance $\\sigma^2$ and pairwise correlation $\\\\rho \\in [0, 1]$ at a point $x$. What is the variance of their average $\\\\bar{f}(x) = \\\\frac{1}{M}\\sum_{m=1}^M \\hat{f}_m(x)$?",
+      "optionsEn": [
+        "$\\dfrac{\\sigma^2}{M}$",
+        "$\\\\rho \\sigma^2$",
+        "$\\\\rho\\sigma^2 + \\dfrac{1 - \\\\rho}{M}\\sigma^2$",
+        "$\\dfrac{1 + \\\\rho}{M}\\sigma^2$"
+      ],
+      "explanationEn": "Expanding $\\\\text{Var}\\left(\\\\frac{1}{M}\\sum_{m=1}^M \\hat{f}_m\\\\right) = \\\\frac{1}{M^2}\\left[M\\sigma^2 + M(M-1)\\\\rho\\sigma^2\\\\right] = \\\\frac{\\sigma^2}{M} + \\\\frac{M-1}{M}\\\\rho\\sigma^2 = \\\\rho\\sigma^2 + \\\\frac{1-\\\\rho}{M}\\sigma^2$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q39",
+      "questionNumber": 39,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a Bayesian network with collider structure $A \\\\to B \\leftarrow C$, suppose $B = 1$ is observed evidence and the current Gibbs sampling state has $C = 1$. Given $P(A=1) = 0.5$, $P(B=1 \\mid A=1, C=1) = 0.9$, and $P(B=1 \\mid A=0, C=1) = 0.3$, what probability does Gibbs sampling use to resample $A = 1$?",
+      "optionsEn": [
+        "$0.50$",
+        "$0.90$",
+        "$0.75$",
+        "$0.60$"
+      ],
+      "explanationEn": "Gibbs sampling resamples $A$ from $P(A \\mid \\\\text{MB}(A)) = P(A \\mid B=1, C=1) \\propto P(A) P(B=1 \\mid A, C=1)$. For $A=1$: $0.5 \\\\times 0.9 = 0.45$; for $A=0$: $0.5 \\\\times 0.3 = 0.15$. Normalizing gives $\\\\frac{0.45}{0.45 + 0.15} = 0.75$. Hence, option (C) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q40",
+      "questionNumber": 40,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Medium",
+      "correctOption": "D",
+      "correctOptionsList": [
+        "D"
+      ],
+      "correct_index": 3,
+      "correct_indices": [
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the maximum value of the quadratic form $q(\\mathbf{x}) = 2x_1^2 + 2x_1 x_2 + 2x_2^2 + 5x_3^2$ subject to $x_1^2 + x_2^2 + x_3^2 = 1$?",
+      "optionsEn": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "explanationEn": "The symmetric matrix of $q$ is $A = \\\\begin{bmatrix} 2 & 1 & 0 \\\\ 1 & 2 & 0 \\\\ 0 & 0 & 5 \\end{bmatrix}$, which is block diagonal with eigenvalues $2 + 1 = 3$, $2 - 1 = 1$, and $5$. By the Rayleigh quotient theorem, $\\max_{\\|\\mathbf{x}\\|_2 = 1} \\mathbf{x}^T A \\mathbf{x} = \\lambda_{\\max}(A) = 5$. Hence, option (D) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q41",
+      "questionNumber": 41,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following is an eigenvector corresponding to the largest eigenvalue of $A = \\\\begin{bmatrix} 2 & 1 & 0 \\\\ 0 & 3 & 1 \\\\ 0 & 0 & 2 \\end{bmatrix}$?",
+      "optionsEn": [
+        "$(1, 1, 0)^T$",
+        "$(1, 0, 0)^T$",
+        "$(0, 1, 1)^T$",
+        "$(1, 1, 1)^T$"
+      ],
+      "explanationEn": "Since $A$ is upper triangular, its eigenvalues are $2, 3, 2$, so the largest eigenvalue is $\\lambda = 3$. Solving $(A - 3I)\\mathbf{v} = \\mathbf{0}$ gives $-v_1 + v_2 = 0$ and $v_3 = 0$, yielding $\\mathbf{v} = (1, 1, 0)^T$. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q42",
+      "questionNumber": 42,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Given `Emp(eid, dept, salary)`, what does the following Tuple Relational Calculus (TRC) query return?\n\n$$\\{t \\mid t \\in \\\\text{Emp} \\land \\forall s \\in \\\\text{Emp}\\; (s.\\\\text{dept} = t.\\\\text{dept} \\implies t.\\\\text{salary} \\ge s.\\\\text{salary})\\}$$",
+      "optionsEn": [
+        "Employees whose salary is strictly greater than every other employee in the company",
+        "Employees who earn the maximum salary within their own department",
+        "Employees who earn more than the average salary of their department",
+        "Departments where all employees earn the same salary"
+      ],
+      "explanationEn": "For a tuple $t \\in \\\\text{Emp}$, the condition requires that for every tuple $s \\in \\\\text{Emp}$ in the same department ($s.\\\\text{dept} = t.\\\\text{dept}$), $t.\\\\text{salary} \\ge s.\\\\text{salary}$. This selects all employees earning the highest salary in their respective department."
+    },
+    {
+      "questionId": "gate_da_mock_02_q43",
+      "questionNumber": 43,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose $Y = 2X + 3 + \\varepsilon$, where $X \\sim \\mathcal{N}(0, 4)$ and $\\varepsilon \\sim \\mathcal{N}(0, 5)$ are independent random variables. What are $\\\\text{Var}(Y \\mid X = 10)$ and $\\\\text{Var}(Y)$, respectively?",
+      "optionsEn": [
+        "$5$ and $21$",
+        "$5$ and $13$",
+        "$9$ and $21$",
+        "$0$ and $21$"
+      ],
+      "explanationEn": "Given $X = 10$, $2X + 3 = 23$ is constant, so $\\\\text{Var}(Y \\mid X = 10) = \\\\text{Var}(\\varepsilon) = 5$. Unconditionally, $\\\\text{Var}(Y) = 2^2 \\\\text{Var}(X) + \\\\text{Var}(\\varepsilon) = 4(4) + 5 = 21$. Option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q44",
+      "questionNumber": 44,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A binary dataset $S$ has $4$ positive and $4$ negative examples. Two binary features $A$ and $B$ partition $S$ as follows:\n- Feature $A$: $A=0$ contains $(3+, 1-)$ and $A=1$ contains $(1+, 3-)$.\n- Feature $B$: $B=0$ contains $(2+, 0-)$ and $B=1$ contains $(2+, 4-)$.\n\nWhich feature yields strictly higher Information Gain, and approximately what is its value?",
+      "optionsEn": [
+        "Feature $A$, with $\\\\text{{IG}} \\approx 0.19$ bits",
+        "Feature $B$, with $\\\\text{{IG}} \\approx 0.31$ bits",
+        "Feature $A$, with $\\\\text{{IG}} \\approx 0.31$ bits",
+        "Both features yield the exact same Information Gain of $0.25$ bits"
+      ],
+      "explanationEn": "Parent entropy $H(S) = 1.0$ bit. For $A$: $H(S\\mid A) = \\\\frac{4}{8}H(3/4) + \\\\frac{4}{8}H(1/4) \\approx 0.8113$, so $\\\\text{IG}(S, A) \\approx 0.1887$ bits. For $B$: $H(S\\mid B) = \\\\frac{2}{8}(0) + \\\\frac{6}{8}H(1/3) = 0.75(0.9183) \\approx 0.6887$, so $\\\\text{IG}(S, B) \\approx 0.3113 \\approx 0.31$ bits. Thus Feature $B$ is chosen. Hence, option (B) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q45",
+      "questionNumber": 45,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Elements `1, 2, 3, 4, 5` are pushed onto an initially empty stack in that exact order, with `pop` operations allowed at any time. Which of the following output permutations **CANNOT** be generated?",
+      "optionsEn": [
+        "`2, 1, 4, 3, 5`",
+        "`3, 2, 1, 5, 4`",
+        "`4, 2, 3, 1, 5`",
+        "`1, 4, 3, 2, 5`"
+      ],
+      "explanationEn": "A permutation is stack-sortable iff it avoids the 3-1-2 pattern (no three elements $c, a, b$ with $a < b < c$ appear in that order). In `4, 2, 3, 1, 5`, once `4` is popped, `1, 2, 3` are already on the stack with `3` on top of `2`, so `2` cannot be popped before `3`. The other three permutations are valid."
+    },
+    {
+      "questionId": "gate_da_mock_02_q46",
+      "questionNumber": 46,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider the softplus function $f(x) = \\ln(1 + e^x)$ for $x \\in \\mathbb{R}$. What is its second derivative $f''(x)$, and what does it imply?",
+      "optionsEn": [
+        "$f''(x) = \\\\frac{e^x}{(1 + e^x)^2} > 0$, so $f$ is strictly convex on $\\mathbb{R}$",
+        "$f''(x) = -\\\\frac{e^x}{(1 + e^x)^2} < 0$, so $f$ is strictly concave on $\\mathbb{R}$",
+        "$f''(x) = \\\\frac{e^x}{1 + e^x} > 0$, so $f$ is strictly convex on $\\mathbb{R}$",
+        "$f''(x)$ changes sign at $x = 0$, so $x = 0$ is an inflection point"
+      ],
+      "explanationEn": "First derivative is the sigmoid $f'(x) = \\\\frac{e^x}{1 + e^x} = \\sigma(x)$. Its derivative is $f''(x) = \\sigma(x)(1 - \\sigma(x)) = \\\\frac{e^x}{(1 + e^x)^2} > 0$ for all $x \\in \\mathbb{R}$, proving $f$ is strictly convex everywhere. Hence, option (A) is correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q47",
+      "questionNumber": 47,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider the following Python function for exponentiation:\n\n```python\ndef p(a, n):\n    if n == 0:\n        return 1\n    half = p(a, n // 2)\n    if n % 2 == 0:\n        return half * half\n    return a * half * half\n```\n\nWhich of the following statements about calling `p(2, 10)` is/are **TRUE**?",
+      "optionsEn": [
+        "It returns `1024`.",
+        "The total number of calls to `p` (including `p(2, 10)`) is `5`.",
+        "Its time complexity in terms of integer multiplications is $\\Theta(\\log n)$.",
+        "The maximum recursion stack depth is `10`."
+      ],
+      "explanationEn": "The call chain is `n = 10 -> 5 -> 2 -> 1 -> 0` (5 calls total, max stack depth 5, so B is true and D is false). It computes $2^{10} = 1024$ (A) using $\\Theta(\\log n)$ multiplications (C)."
+    },
+    {
+      "questionId": "gate_da_mock_02_q48",
+      "questionNumber": 48,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Hard",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In agglomerative hierarchical clustering of a finite dataset with a symmetric dissimilarity matrix, which of the following statements is/are ALWAYS TRUE?",
+      "optionsEn": [
+        "Under single linkage, the merge heights in the dendrogram are monotonically non-decreasing (no inversions).",
+        "Under complete linkage, the merge heights in the dendrogram are monotonically non-decreasing (no inversions).",
+        "Under centroid linkage, the merge heights are always monotonically non-decreasing (no inversions).",
+        "Single linkage is equivalent to finding the maximum spanning tree of the complete pairwise distance graph."
+      ],
+      "explanationEn": "Both single linkage and complete linkage satisfy the monotonicity property (no dendrogram inversions, A and B true). Centroid linkage can suffer from inversions where a later merge occurs at a smaller distance than an earlier merge (C false). Single linkage corresponds to the **minimum** spanning tree, not maximum (D false). Hence, options (A) and (B) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q49",
+      "questionNumber": 49,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider $f(x) = x^4 - 4x^3 + 4x^2$ for $x \\in \\mathbb{R}$. Which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "$f$ has two global minimizers, at $x = 0$ and $x = 2$",
+        "$x = 1$ is a strict local maximum of $f$",
+        "$f$ is non-negative for all $x \\in \\mathbb{R}$",
+        "$f$ is a convex function on $\\mathbb{R}$"
+      ],
+      "explanationEn": "Factoring gives $f(x) = x^2(x - 2)^2 \\ge 0$ (C), with global minimum $0$ attained at both $x = 0$ and $x = 2$ (A). Differentiating gives $f'(x) = 4x(x - 1)(x - 2)$ and $f''(x) = 12x^2 - 24x + 8$. At $x = 1$, $f''(1) = -4 < 0$, so $x = 1$ is a strict local maximum (B) and $f$ is not convex (D false). Hence, options (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q50",
+      "questionNumber": 50,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider weighted $A^*$ search using evaluation function $f_w(n) = g(n) + w \\cdot h(n)$, where $h$ is a consistent heuristic and $w \\ge 0$ is a constant weight. Which of the following statements is/are TRUE?",
+      "optionsEn": [
+        "When $w = 0$, weighted $A^*$ reduces to Uniform-Cost Search.",
+        "When $w = 1$, weighted $A^*$ reduces to standard optimal $A^*$ search.",
+        "When $w = 2$, weighted $A^*$ is still guaranteed to always return the exact optimal path.",
+        "When $w \\\\to \\infty$, weighted $A^*$ behaves like Breadth-First Search."
+      ],
+      "explanationEn": "$w = 0 \\implies f(n) = g(n)$ (UCS, A true); $w = 1 \\implies f(n) = g(n) + h(n)$ (standard $A^*$, B true). For $w = 2 > 1$, $2h$ is generally inadmissible, so solutions are bounded by $2 C^*$ rather than guaranteed optimal (C false). As $w \\\\to \\infty$, $h(n)$ dominates, mimicking Greedy Best-First Search, not BFS (D false). Hence, options (A) and (B) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q51",
+      "questionNumber": 51,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Suppose a matrix $B$ is obtained from $A \\in \\mathbb{R}^{m \\\\times n}$ by performing a sequence of elementary row operations. Which of the following is/are **ALWAYS** identical for $A$ and $B$?",
+      "optionsEn": [
+        "The row space",
+        "The column space",
+        "The null space",
+        "The rank"
+      ],
+      "explanationEn": "Elementary row operations correspond to left-multiplication by an invertible matrix $E$ ($B = EA$). This preserves row space (A), null space ($EA\\mathbf{x}=\\mathbf{0} \\iff A\\mathbf{x}=\\mathbf{0}$, C), and rank (D), but in general changes the column space (B false). Hence, options (A), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q52",
+      "questionNumber": 52,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Hard",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $X$ and $Y$ be random variables with finite second moments, and let $g^*(X) = E[Y \\mid X]$. Which of the following statements is/are ALWAYS true?",
+      "optionsEn": [
+        "$E[(Y - g^*(X))^2] \\le E[(Y - g(X))^2]$ for every measurable function $g$ with $E[g(X)^2] < \\infty$.",
+        "$\\\\text{Var}(E[Y \\mid X]) \\ge \\\\text{Var}(Y)$.",
+        "$E[Y - g^*(X)] = 0$.",
+        "$\\\\text{Cov}(g^*(X),\\; Y - g^*(X)) = 0$."
+      ],
+      "explanationEn": "$E[Y \\mid X]$ is the MMSE predictor of $Y$ given $X$ (A true). By the Law of Total Variance, $\\\\text{Var}(E[Y \\mid X]) = \\\\text{Var}(Y) - E[\\\\text{Var}(Y \\mid X)] \\le \\\\text{Var}(Y)$ (B false). By the tower property, $E[Y - g^*(X)] = 0$ (C true) and the residual $Y - g^*(X)$ is orthogonal to any function of $X$, giving zero covariance with $g^*(X)$ (D true). Hence (A), (C), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q53",
+      "questionNumber": 53,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider the function $f(x) = \\\\frac{2x^2 + 1}{x^2 + 3}$ on $\\mathbb{R}$. Which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "$\\lim_{x \\\\to \\infty} f(x) = \\lim_{x \\\\to -\\infty} f(x) = 2$",
+        "$f$ attains its global minimum at $x = 0$",
+        "$f$ attains its global maximum at $x = \\pm\\sqrt{3}$",
+        "The range of $f$ is $\\left[\\\\frac{1}{3}, 2\\\\right)$"
+      ],
+      "explanationEn": "Rewrite $f(x) = 2 - \\\\frac{5}{x^2 + 3}$. As $|x| \\\\to \\infty$, $f(x) \\\\to 2^-$ (A), so $2$ is never attained and $f$ has no global maximum (C false). The minimum occurs when $x^2 + 3$ is smallest, i.e., $x = 0$ with $f(0) = \\\\frac{1}{3}$ (B). Thus the range is $\\left[\\\\frac{1}{3}, 2\\\\right)$ (D). Hence, options (A), (B), and (D) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q54",
+      "questionNumber": 54,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Table `X(a)` contains two rows: `(1)` and `(NULL)`. Which of the following statements about SQL queries on `X` is/are **TRUE**?",
+      "optionsEn": [
+        "`SELECT * FROM X WHERE a = NULL;` returns `0` rows.",
+        "`SELECT * FROM X WHERE a IS NULL;` returns `1` row.",
+        "`SELECT * FROM X WHERE a = 1 OR a <> 1;` returns `1` row.",
+        "`SELECT * FROM X WHERE a = 1 OR a <> 1;` returns `2` rows."
+      ],
+      "explanationEn": "In SQL 3-valued logic, `NULL = NULL`, `NULL = 1`, and `NULL <> 1` all evaluate to `UNKNOWN` (not `TRUE`), so `WHERE a = NULL` returns `0` rows (A) and `WHERE a = 1 OR a <> 1` returns only `(1)` (C true, D false). Only `IS NULL` matches `NULL` (B)."
+    },
+    {
+      "questionId": "gate_da_mock_02_q55",
+      "questionNumber": 55,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements is/are TRUE regarding $k$-Nearest Neighbour ($k$-NN) classification?",
+      "optionsEn": [
+        "Rescaling one feature by a factor of $1000$ without rescaling other features can change the Euclidean $k$-NN predictions.",
+        "In high dimensions, the ratio of the distance to the farthest point to the distance to the nearest point typically grows toward infinity.",
+        "The $1$-NN decision boundary is piecewise linear when Euclidean distance is used.",
+        "Training a brute-force $k$-NN classifier takes $O(n^2 d)$ time, whereas predicting a single query point takes $O(1)$ time."
+      ],
+      "explanationEn": "Euclidean distance is not scale-invariant (A true). In Euclidean $1$-NN, each point owns a convex Voronoi cell bounded by perpendicular bisector hyperplanes, making the boundary piecewise linear (C true). Under the curse of dimensionality, nearest and farthest distances concentrate so their ratio approaches $1$ (B false). Brute-force $k$-NN has $O(1)$ training time and $O(nd)$ query time (D false). Hence, options (A) and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q56",
+      "questionNumber": 56,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Hard",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $X_1, X_2, \\dots, X_n$ ($n \\ge 2$) be i.i.d. random variables with finite mean $\\mu$ and finite variance $\\sigma^2 > 0$, and let $\\\\bar{X} = \\\\frac{1}{n}\\sum_{i=1}^n X_i$. Which of the following statements is/are ALWAYS true (even if $X_i$ are not normally distributed)?",
+      "optionsEn": [
+        "$\\\\text{Cov}(X_1 - \\\\bar{X},\\; \\\\bar{X}) = 0$.",
+        "$X_1 - \\\\bar{X}$ and $\\\\bar{X}$ are always statistically independent.",
+        "$\\\\text{Var}(X_1 - \\\\bar{X}) = \\dfrac{n - 1}{n}\\sigma^2$.",
+        "$\\\\text{Cov}(X_1, \\\\bar{X}) = \\sigma^2$."
+      ],
+      "explanationEn": "First, $\\\\text{Cov}(X_1, \\\\bar{X}) = \\\\frac{1}{n}\\\\text{Var}(X_1) = \\\\frac{\\sigma^2}{n}$ (D false). Therefore, $\\\\text{Cov}(X_1 - \\\\bar{X}, \\\\bar{X}) = \\\\frac{\\sigma^2}{n} - \\\\frac{\\sigma^2}{n} = 0$ (A true), and $\\\\text{Var}(X_1 - \\\\bar{X}) = \\\\text{Var}(X_1) - \\\\text{Var}(\\\\bar{X}) = \\\\frac{n - 1}{n}\\sigma^2$ (C true). Statistical independence of $X_1 - \\\\bar{X}$ and $\\\\bar{X}$ holds only for normal distributions (B false). Hence (A) and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_mock_02_q57",
+      "questionNumber": 57,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Artificial Intelligence",
+      "difficulty": "Medium",
+      "correctOption": "0.66 to 0.68",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.66,
+      "natMax": 0.68,
+      "questionTextEn": "In a Bayesian network $B \\leftarrow A \\\\to C$, Likelihood Weighting is run with evidence $B = 1, C = 1$ using $P(B=1 \\mid A=1) = 0.8$, $P(B=1 \\mid A=0) = 0.2$, and $P(C=1 \\mid A=1) = P(C=1 \\mid A=0) = 0.5$. Suppose three samples are generated with sampled values $A^{(1)} = 1$, $A^{(2)} = 0$, and $A^{(3)} = 0$. The Likelihood Weighting estimate of $P(A = 1 \\mid B = 1, C = 1)$ from these three samples is ________ (rounded off to two decimal places).",
+      "optionsEn": [],
+      "explanationEn": "Sample weights are $w_1 = P(B=1\\mid A=1)P(C=1\\mid A=1) = 0.8 \\\\times 0.5 = 0.40$ and $w_2 = w_3 = 0.2 \\\\times 0.5 = 0.10$. Normalizing gives $\\hat{P}(A=1 \\mid B=1, C=1) = \\\\frac{0.40}{0.40 + 0.10 + 0.10} = \\\\frac{2}{3} \\approx 0.67$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q58",
+      "questionNumber": 58,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "3",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 3.0,
+      "natMax": 3.0,
+      "questionTextEn": "Table `A(x)` has rows `(1), (2), (2), (3), (4), (5)` and table `B(x)` has rows `(2), (4), (6)`. How many rows are returned by `SELECT x FROM A EXCEPT SELECT x FROM B;`?",
+      "optionsEn": [],
+      "explanationEn": "`EXCEPT` performs set difference (eliminating duplicates): distinct values of `A` are `{1, 2, 3, 4, 5}`, subtracting `{2, 4, 6}` leaves `{1, 3, 5}` — `3` rows."
+    },
+    {
+      "questionId": "gate_da_mock_02_q59",
+      "questionNumber": 59,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Machine Learning",
+      "difficulty": "Medium",
+      "correctOption": "1",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 1.0,
+      "natMax": 1.0,
+      "questionTextEn": "A 1D logistic regression model without bias ($p = \\sigma(wx)$) is trained by minimizing the binary cross-entropy loss using gradient descent with learning rate $\\eta = 0.5$. Starting at $w = 0$, after one update on the single training example $(x, y) = (4, 1)$, the updated weight $w_{\\\\text{new}}$ is ________ (answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "At $w = 0$, $p = \\sigma(0) = 0.5$. The gradient of binary cross-entropy is $\\\\frac{\\partial L}{\\partial w} = (p - y)x = (0.5 - 1)(4) = -2$. Updating gives $w_{\\\\text{new}} = 0 - 0.5(-2) = 1$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q60",
+      "questionNumber": 60,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Calculus & Optimization",
+      "difficulty": "Easy",
+      "correctOption": "-8",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": -8.0,
+      "natMax": -8.0,
+      "questionTextEn": "The value of $\\lim_{x \\\\to 0} \\\\frac{\\ln(1 + 4x) - 4x}{x^2}$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "Using $\\ln(1 + u) = u - \\\\frac{u^2}{2} + O(u^3)$ with $u = 4x$: $\\ln(1 + 4x) - 4x = -\\\\frac{16x^2}{2} + O(x^3) = -8x^2 + O(x^3)$. Dividing by $x^2$ and taking $x \\\\to 0$ yields $-8$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q61",
+      "questionNumber": 61,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "31",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 31.0,
+      "natMax": 31.0,
+      "questionTextEn": "Dataset A contains $20$ numbers with mean $10$ and population variance $4$. Dataset B contains $30$ numbers with mean $20$ and population variance $9$. The population variance of the combined dataset of $50$ numbers is ________. (Answer in integer)",
+      "optionsEn": [],
+      "explanationEn": "The combined mean is $\\mu = \\\\frac{20(10) + 30(20)}{50} = 16$. Using the parallel-axis (law of total variance) formula: $\\sigma^2_{\\\\text{all}} = \\\\frac{20[4 + (10-16)^2] + 30[9 + (20-16)^2]}{50} = \\\\frac{20(40) + 30(25)}{50} = \\\\frac{1550}{50} = 31$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q62",
+      "questionNumber": 62,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": "42",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 42.0,
+      "natMax": 42.0,
+      "questionTextEn": "How many structurally distinct Binary Search Trees (BSTs) can be formed using the $5$ distinct keys $\\{10, 20, 30, 40, 50\\}$?",
+      "optionsEn": [],
+      "explanationEn": "The number of structurally distinct BSTs on $n$ distinct keys is the $n$-th Catalan number $C_n = \\\\frac{1}{n+1}\\binom{2n}{n}$. For $n = 5$, $C_5 = \\\\frac{1}{6}\\binom{10}{5} = \\\\frac{252}{6} = 42$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q63",
+      "questionNumber": 63,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Linear Algebra",
+      "difficulty": "Medium",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "The minimum value of the quadratic form $q(x_1, x_2) = 5x_1^2 - 4x_1 x_2 + 8x_2^2$ subject to $x_1^2 + x_2^2 = 1$ is ________ (Answer in integer).",
+      "optionsEn": [],
+      "explanationEn": "The symmetric matrix is $A = \\\\begin{bmatrix} 5 & -2 \\\\ -2 & 8 \\end{bmatrix}$, whose characteristic equation is $\\lambda^2 - 13\\lambda + 36 = 0 \\implies \\lambda = 4, 9$. By the Rayleigh quotient theorem, the minimum on the unit circle is $\\lambda_{\\min} = 4$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q64",
+      "questionNumber": 64,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Probability & Statistics",
+      "difficulty": "Medium",
+      "correctOption": "0.374 to 0.376",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 0.374,
+      "natMax": 0.376,
+      "questionTextEn": "Three production lines M1, M2, and M3 produce $50\\%$, $30\\%$, and $20\\%$ of a factory's microchips, with defect rates of $2\\%$, $4\\%$, and $5\\%$, respectively. If a randomly chosen microchip is found to be defective, the probability that it was produced by line M2 is ________. (Rounded off to three decimal places)",
+      "optionsEn": [],
+      "explanationEn": "Total defect probability $P(D) = (0.50)(0.02) + (0.30)(0.04) + (0.20)(0.05) = 0.010 + 0.012 + 0.010 = 0.032$. By Bayes' theorem, $P(M_2 \\mid D) = \\\\frac{0.012}{0.032} = \\\\frac{3}{8} = 0.375$."
+    },
+    {
+      "questionId": "gate_da_mock_02_q65",
+      "questionNumber": 65,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA 2027 Mock",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": "9",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 9.0,
+      "natMax": 9.0,
+      "questionTextEn": "Standard Insertion Sort is executed on the array `[8, 4, 6, 2, 5]` to sort it in ascending order. What is the total number of element-to-element comparisons performed?",
+      "optionsEn": [],
+      "explanationEn": "Tracing Insertion Sort: insert `4` into `[8]` (1 comp: 8>4); insert `6` into `[4,8]` (2 comps: 8>6, 4<6); insert `2` into `[4,6,8]` (3 comps: 8>2, 6>2, 4>2); insert `5` into `[2,4,6,8]` (3 comps: 8>5, 6>5, 4<5). Total comparisons $= 1 + 2 + 3 + 3 = 9$."
+    }
+  ]
+}

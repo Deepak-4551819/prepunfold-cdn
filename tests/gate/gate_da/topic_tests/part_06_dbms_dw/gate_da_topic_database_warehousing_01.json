@@ -1,0 +1,601 @@
+{
+  "testId": "gate_da_topic_database_warehousing_01",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_database_warehousing_01",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 6: Database Management & Warehousing — Set 01",
+  "titleEn": "GATE 2027 DA Topic Test: Section 6: Database Management & Warehousing — Set 01",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Database Management & Warehousing • Set 01",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A relation $R$ with FD set $F$ is decomposed into two relations $R_1$ and $R_2$. This decomposition is guaranteed to be **lossless-join** if and only if:",
+      "optionsEn": [
+        "$R_1 \\cap R_2 = \\emptyset$",
+        "$(R_1 \\cap R_2) \\\\to R_1 \\in F^+$ or $(R_1 \\cap R_2) \\\\to R_2 \\in F^+$",
+        "$R_1 \\cup R_2 \\subset R$",
+        "All functional dependencies in $F$ are preserved in $R_1$"
+      ],
+      "explanationEn": "Heath's theorem states that a binary decomposition $(R_1, R_2)$ of $R$ is lossless-join iff the common attributes $R_1 \\cap R_2$ form a superkey for at least one of $R_1$ or $R_2$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In an Entity-Relationship (ER) model, how is the primary key of a **weak entity set** formed when mapping it to a relational schema?",
+      "optionsEn": [
+        "By using only its own partial key (discriminator)",
+        "By combining the primary key of its identifying (owner) strong entity set with its own partial key",
+        "By assigning an arbitrary foreign key from any related entity",
+        "Weak entity sets do not require a primary key in the relational model"
+      ],
+      "explanationEn": "A weak entity set cannot be uniquely identified by its own attributes alone; its relational primary key is the union of the owner strong entity's primary key and the weak entity's partial key (discriminator)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A relation $R(A, B, C, D, E)$ has a single candidate key $AB$. How many distinct **superkeys** does $R$ have?",
+      "optionsEn": [
+        "$4$",
+        "$8$",
+        "$16$",
+        "$32$"
+      ],
+      "explanationEn": "Every superkey must contain the candidate key $AB$, and may include any subset of the remaining $5 - 2 = 3$ attributes $\\{C, D, E\\}$. Thus there are $2^3 = 8$ superkeys."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In an SQL `SELECT` query containing both `WHERE` and `HAVING` clauses along with `GROUP BY`, which statement is **TRUE**?",
+      "optionsEn": [
+        "`WHERE` filters groups after aggregation, whereas `HAVING` filters individual rows before grouping.",
+        "`WHERE` filters individual rows before grouping, whereas `HAVING` filters groups after `GROUP BY` and aggregation.",
+        "`HAVING` can be used only without `GROUP BY`.",
+        "`WHERE` and `HAVING` are evaluated in the exact same phase and are always interchangeable."
+      ],
+      "explanationEn": "SQL evaluates `FROM` $\\\\to$ `WHERE` (row-level filtering) $\\\\to$ `GROUP BY` $\\\\to$ `HAVING` (group-level filtering, allowing aggregate functions) $\\\\to$ `SELECT` $\\\\to$ `ORDER BY`."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "An attribute $X$ has minimum value $20$ and maximum value $100$. Using min-max normalization to map $X$ into the target range $[0, 1]$, what is the normalized value of $x = 60$?",
+      "optionsEn": [
+        "$0.40$",
+        "$0.50$",
+        "$0.60$",
+        "$0.75$"
+      ],
+      "explanationEn": "Using $x' = \\\\frac{x - \\min}{\\max - \\min} = \\\\frac{60 - 20}{100 - 20} = \\\\frac{40}{80} = 0.50$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following operations are statistically meaningful for an **ordinal** attribute (e.g., education level: `High School < Bachelor < Master < PhD`)?",
+      "optionsEn": [
+        "Testing equality ($=, \\neq$)",
+        "Comparing order ($<, >$)",
+        "Computing the median and mode",
+        "Computing the arithmetic mean and variance"
+      ],
+      "explanationEn": "Ordinal attributes support equality (A), rank ordering (B), and order-based statistics like mode and median (C), but differences between ranks are not uniform, so arithmetic mean and variance are not meaningful (D false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements about OLAP operations on a multidimensional data cube is/are **TRUE**?",
+      "optionsEn": [
+        "**Roll-up** aggregates data either by climbing up a concept hierarchy or by dropping one or more dimensions.",
+        "**Drill-down** is the reverse of roll-up, navigating to more detailed data or introducing additional dimensions.",
+        "**Pivot (Rotate)** changes the visual orientation of the data cube's axes without changing the underlying aggregated values.",
+        "**Dice** always reduces the number of dimensions of the data cube."
+      ],
+      "explanationEn": "Roll-up summarizes to coarser granularity (A), drill-down disaggregates to finer detail (B), and pivot rotates the view axes (C). Dice selects a sub-cube on value ranges across two or more dimensions without necessarily dropping any dimension (D false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "50",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 50.0,
+      "natMax": 50.0,
+      "questionTextEn": "In a $B^+$ tree index, each disk block is $1024\\\\text{ bytes}$. A search key is $12\\\\text{ bytes}$, a data record pointer is $8\\\\text{ bytes}$, and a block pointer (used to link to the next leaf node) is $8\\\\text{ bytes}$. What is the maximum number of `(key, record pointer)` entries that can fit in a single **leaf node**?",
+      "optionsEn": [],
+      "explanationEn": "A leaf node stores $n$ `(key, record pointer)` pairs plus $1$ block pointer to the next leaf: $n(12 + 8) + 8 \\le 1024 \\implies 20n \\le 1016 \\implies n \\le 50.8$. Thus, at most $50$ entries fit in a leaf node."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "2",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 2.0,
+      "natMax": 2.0,
+      "questionTextEn": "A feature in a dataset has mean $\\mu = 50$ and standard deviation $\\sigma = 12$. What is the z-score normalized value of $x = 74$?",
+      "optionsEn": [],
+      "explanationEn": "The z-score is $z = \\\\frac{x - \\mu}{\\sigma} = \\\\frac{74 - 50}{12} = \\\\frac{24}{12} = 2$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "17",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 17.0,
+      "natMax": 17.0,
+      "questionTextEn": "A disk block has size $2048\\\\text{ bytes}$ and each fixed-length database record occupies $120\\\\text{ bytes}$. Using unspanned record organization, what is the blocking factor (maximum number of records per block)?",
+      "optionsEn": [],
+      "explanationEn": "For unspanned records, the blocking factor is $\\lfloor \\\\text{Block Size} / \\\\text{Record Size} \\rfloor = \\lfloor 2048 / 120 \\rfloor = 17$ records per block."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Given disk block size $= 512\\\\text{ bytes}$, search key size $= 10\\\\text{ bytes}$, child block pointer $= 6\\\\text{ bytes}$, and data record pointer $= 8\\\\text{ bytes}$, what are the maximum orders (maximum child pointers in an internal node) of a **B-tree** and a **$B^+$ tree**, respectively?",
+      "optionsEn": [
+        "$22$ and $32$",
+        "$21$ and $31$",
+        "$32$ and $22$",
+        "$22$ and $28$"
+      ],
+      "explanationEn": "In a B-tree internal node: $6p + (10 + 8)(p - 1) \\le 512 \\implies 24p \\le 530 \\implies p = 22$. In a $B^+$ tree internal node (no record pointers): $6p + 10(p - 1) \\le 512 \\implies 16p \\le 522 \\implies p = 32$."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which OLAP server architecture stores detailed historical data in relational database tables while storing frequently accessed high-level summary aggregations in multidimensional array cubes?",
+      "optionsEn": [
+        "ROLAP (Relational OLAP)",
+        "MOLAP (Multidimensional OLAP)",
+        "HOLAP (Hybrid OLAP)",
+        "Transactional OLTP"
+      ],
+      "explanationEn": "HOLAP combines ROLAP's scalability for large, sparse detailed tables with MOLAP's fast precomputed multidimensional array storage for summary aggregations."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A $3$D sales cube has dimensions `(Day -> Month -> Quarter -> Year)`, `(Store -> City -> Country)`, and `(SKU -> Brand -> Category)`. Starting from the base cuboid `(Day, Store, SKU)`, an analyst wants total sales per `(Quarter, Country, Brand)` restricted to `Country IN {'India', 'Japan'}` and `Quarter IN {'Q1', 'Q2'}`. Which combination of OLAP operations achieves this?",
+      "optionsEn": [
+        "Roll-up on all three dimensions, followed by Dice on `Country` and `Quarter`",
+        "Drill-down on all three dimensions, followed by Slice on `Country`",
+        "Slice on `Quarter` and `Country`, followed by Pivot",
+        "Dice on `SKU`, followed by Drill-down on `Day`"
+      ],
+      "explanationEn": "Climbing from `Day -> Quarter`, `Store -> Country`, and `SKU -> Brand` is a **Roll-up** along all three concept hierarchies; filtering by ranges/sets across two dimensions (`Country` and `Quarter`) is a **Dice** operation."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider the sorted dataset `[4, 8, 15, 21, 21, 24, 25, 28, 34]` partitioned into $3$ equal-frequency bins. If smoothing by **bin means** is applied, what are the smoothed values of the three bins?",
+      "optionsEn": [
+        "`[9, 9, 9]`, `[22, 22, 22]`, `[29, 29, 29]`",
+        "`[4, 4, 15]`, `[21, 21, 24]`, `[25, 25, 34]`",
+        "`[8, 8, 8]`, `[21, 21, 21]`, `[28, 28, 28]`",
+        "`[9, 9, 9]`, `[21, 21, 21]`, `[30, 30, 30]`"
+      ],
+      "explanationEn": "Equal-frequency bins of size 3 are `[4, 8, 15]` (mean $= 27/3 = 9$), `[21, 21, 24]` (mean $= 66/3 = 22$), and `[25, 28, 34]` (mean $= 87/3 = 29$). Replacing each value by its bin mean gives `[9, 9, 9]`, `[22, 22, 22]`, `[29, 29, 29]`."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In dimensional data warehouse modelling, which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "A **factless fact table** contains dimension foreign keys but no numeric measurement columns (e.g., recording student daily attendance).",
+        "A **conformed dimension** is a dimension table shared consistently across multiple fact tables (e.g., `Date_Dim` shared by `Sales` and `Inventory`).",
+        "Additive measures (like `SalesAmount`) can be meaningfully summed across all dimensions of a fact table.",
+        "Semi-additive measures (like `AccountBalance`) can be meaningfully summed across the `Time` dimension."
+      ],
+      "explanationEn": "Factless fact tables track events/coverage without numeric facts (A), conformed dimensions enable drill-across queries across fact tables (B), and additive measures sum across all dimensions (C). Semi-additive measures like `AccountBalance` can be summed across accounts/branches but NOT across `Time` (D false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements about data reduction and sampling techniques is/are **TRUE**?",
+      "optionsEn": [
+        "In simple random sampling with replacement (SRSWR), the same tuple may appear more than once in the sample.",
+        "In simple random sampling without replacement (SRSWOR) of size $k$ from $N$ tuples, every subset of size $k$ has equal probability $1 / \\binom{N}{k}$ of being selected.",
+        "Equi-depth (equal-frequency) histograms partition sorted values into buckets containing approximately equal numbers of tuples.",
+        "Data compression via lossless methods permanently discards low-frequency attribute values."
+      ],
+      "explanationEn": "SRSWR allows duplicates (A), SRSWOR selects each $k$-subset uniformly with probability $1/\\binom{N}{k}$ (B), and equi-depth histograms balance tuple counts across buckets (C). Lossless compression allows exact reconstruction without discarding any data (D false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $R(A, B)$ and $S(B, C)$ be two relations, and let $p_1$ be a selection predicate involving only attribute $A$ and $p_2$ be a predicate involving only attribute $C$. Which of the following relational algebra equivalences hold(s) for ALL valid instances of $R$ and $S$?",
+      "optionsEn": [
+        "$\\sigma_{p_1 \\land p_2}(R \\bowtie S) \\equiv \\sigma_{p_1}(R) \\bowtie \\sigma_{p_2}(S)$",
+        "$\\sigma_{p_1}(\\sigma_{p_2}(R \\bowtie S)) \\equiv \\sigma_{p_2}(\\sigma_{p_1}(R \\bowtie S))$",
+        "$\\pi_{A}(R \\bowtie S) \\equiv \\pi_{A}(R)$",
+        "$R \\bowtie S \\equiv S \\bowtie R$ (up to attribute ordering)"
+      ],
+      "explanationEn": "Pushing single-relation predicates down before a natural join is valid (A), selections commute (B), and natural join is commutative up to column order (D). However, $\\pi_A(R \\bowtie S)$ omits tuples of $R$ whose $B$-value does not match any tuple in $S$, so it is generally a strict subset of $\\pi_A(R)$ (C false)."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "100",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 100.0,
+      "natMax": 100.0,
+      "questionTextEn": "A $B^+$ tree has internal node order $p = 5$ (at most $5$ child pointers per internal node) and each leaf node can store at most $4$ search keys. What is the maximum number of search keys that can be stored in this $B^+$ tree if its height is $2$ (i.e., root at level $0$, internal nodes at level $1$, and leaves at level $2$)?",
+      "optionsEn": [],
+      "explanationEn": "At level 0, the root has at most $5$ children (level-1 internal nodes). Each of those $5$ nodes has at most $5$ leaf children, giving at most $5 \\\\times 5 = 25$ leaves at level 2. With at most $4$ keys per leaf, the tree holds at most $25 \\\\times 4 = 100$ keys."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "5",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 5.0,
+      "natMax": 5.0,
+      "questionTextEn": "An ER schema has $3$ strong entity sets $E_1, E_2, E_3$. Entity $E_1$ has one multi-valued attribute. Relationship $R_1$ is a $1:N$ relationship between $E_1$ and $E_2$, and relationship $R_2$ is an $M:N$ relationship between $E_2$ and $E_3$. What is the minimum number of relations in 3NF required to represent this ER schema?",
+      "optionsEn": [],
+      "explanationEn": "We need: $3$ tables for $E_1, E_2, E_3$ (with $1:N$ relationship $R_1$ merged into $E_2$), $1$ table for $E_1$'s multi-valued attribute (required for 1NF/3NF), and $1$ table for the $M:N$ relationship $R_2$. Total $= 3 + 1 + 1 = 5$ relations."
+    },
+    {
+      "questionId": "gate_da_topic_database_warehousing_01_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Database Management & Warehousing",
+      "difficulty": "Medium",
+      "correctOption": "103",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 103.0,
+      "natMax": 103.0,
+      "questionTextEn": "In a $B^+$ tree index, disk block size is $2048\\\\text{ bytes}$, search key size is $14\\\\text{ bytes}$, child block pointer size is $6\\\\text{ bytes}$, and data record pointer size is $10\\\\text{ bytes}$. What is the maximum number of child block pointers (order $p$) in a **non-leaf** node?",
+      "optionsEn": [],
+      "explanationEn": "A non-leaf node of a $B^+$ tree contains only $p$ child pointers and $p - 1$ search keys (no record pointers): $6p + 14(p - 1) \\le 2048 \\implies 20p \\le 2062 \\implies p \\le 103.1$. Thus $p = 103$."
+    }
+  ],
+  "partId": "part_06_dbms_dw",
+  "part_id": "part_06_dbms_dw",
+  "partTitle": "Database Management & Warehousing"
+}

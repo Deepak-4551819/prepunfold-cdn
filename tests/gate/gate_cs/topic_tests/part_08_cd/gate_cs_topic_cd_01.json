@@ -210,7 +210,7 @@
       "correct_indices": [],
       "natMin": 2.0,
       "natMax": 2.0,
-      "questionTextEn": "Consider the grammar:\n`S -> A B`\n`A -> a | ε`\n`B -> b | c`\nHow many symbols (including `$` if present) are in `FOLLOW(A)`?",
+      "questionTextEn": "Consider the grammar:\n`S -> A B`\n`A -> a | ε`\n`B -> b | c`\nHow many symbols (including $\\$$ if present) are in `FOLLOW(A)`?",
       "optionsEn": [],
       "explanationEn": "`A` is immediately followed by `B` in `S -> A B`. Since `ε ∉ FIRST(B) = {b, c}`, `FOLLOW(A) = FIRST(B) = {b, c}`, which has 2 symbols."
     },

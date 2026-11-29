@@ -1,0 +1,601 @@
+{
+  "testId": "gate_da_topic_programming_dsa_01",
+  "categoryId": "gate_da",
+  "test_id": "gate_da_topic_programming_dsa_01",
+  "category_id": "gate_da",
+  "title": "GATE 2027 DA Topic Test: Section 5: Programming, Data Structures & Algorithms — Set 01",
+  "titleEn": "GATE 2027 DA Topic Test: Section 5: Programming, Data Structures & Algorithms — Set 01",
+  "testType": "TOPIC",
+  "test_type": "TOPIC",
+  "isFree": false,
+  "is_free": false,
+  "durationMinutes": 45,
+  "duration_minutes": 45,
+  "totalQuestions": 20,
+  "total_questions": 20,
+  "maxMarks": 30.0,
+  "positiveMarks": 2.0,
+  "negativeMarks": 0.33,
+  "examYear": 2027,
+  "shiftBadge": "GATE DA • Programming, Data Structures & Algorithms • Set 01",
+  "sections": [
+    {
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "sectionTitleEn": "Data Science & Artificial Intelligence",
+      "questionCount": 20,
+      "totalMarks": 30.0
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q01",
+      "questionNumber": 1,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "A binary tree has $25$ leaf nodes and $12$ nodes with exactly one child. How many total nodes does the binary tree have?",
+      "optionsEn": [
+        "$61$",
+        "$62$",
+        "$60$",
+        "$50$"
+      ],
+      "explanationEn": "In any non-empty binary tree, the number of degree-2 nodes is $n_2 = n_0 - 1 = 25 - 1 = 24$. With $n_1 = 12$ and $n_0 = 25$, the total number of nodes is $n_0 + n_1 + n_2 = 25 + 12 + 24 = 61$."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q02",
+      "questionNumber": 2,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a singly linked list with $n$ nodes where only a `head` pointer is maintained (no `tail` pointer), which of the following operations takes $\\Theta(n)$ time in the worst case?",
+      "optionsEn": [
+        "Inserting a new node at the beginning of the list",
+        "Deleting the first node of the list",
+        "Deleting the last node of the list",
+        "Inserting a new node immediately after a given node pointer `p`"
+      ],
+      "explanationEn": "Inserting or deleting at `head` and inserting after a given pointer `p` all require $O(1)$ pointer updates. Deleting the last node requires traversing from `head` to the second-to-last node to update its `next` pointer to `None`, taking $\\Theta(n)$ time."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q03",
+      "questionNumber": 3,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Why can Dijkstra's single-source shortest path algorithm fail to produce correct shortest path distances when a directed graph contains negative-weight edges (even without negative-weight cycles)?",
+      "optionsEn": [
+        "The priority queue enters an infinite loop on the first negative edge",
+        "Once a vertex is finalized (popped from the priority queue), Dijkstra assumes no later path through unvisited vertices can yield a shorter distance to it",
+        "Dijkstra requires the graph to be undirected",
+        "Edge relaxation cannot handle negative numbers"
+      ],
+      "explanationEn": "Dijkstra's greedy invariant relies on non-negative edge weights guaranteeing that distances along any path only increase. With negative edges, a longer path through an unfinalized vertex can later reduce the distance to an already finalized vertex."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q04",
+      "questionNumber": 4,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $G = (V, E)$ be a connected, undirected, weighted graph with $|V| = 15$ vertices and $|E| = 40$ edges, where all edge weights are distinct. How many edges are present in the unique Minimum Spanning Tree (MST) of $G$?",
+      "optionsEn": [
+        "$14$",
+        "$15$",
+        "$25$",
+        "$40$"
+      ],
+      "explanationEn": "Any spanning tree of a connected graph with $|V|$ vertices contains exactly $|V| - 1$ edges. Here $|V| = 15$, so the MST has $15 - 1 = 14$ edges."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q05",
+      "questionNumber": 5,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.33,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "In a hash table of $m$ slots using separate chaining to resolve collisions with $n$ stored keys, assuming simple uniform hashing, what is the expected time for an **unsuccessful** search?",
+      "optionsEn": [
+        "$\\Theta(1)$",
+        "$\\Theta(1 + \\alpha)$ where $\\alpha = n/m$",
+        "$\\Theta(\\log(n/m))$",
+        "$\\Theta(1/(1 - \\alpha))$"
+      ],
+      "explanationEn": "Under simple uniform hashing, any key hashes equally likely to any of the $m$ chains, each of expected length $\\alpha = n/m$. Traversing the chain plus computing the hash takes $\\Theta(1 + \\alpha)$ expected time."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q06",
+      "questionNumber": 6,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Given Python sets `X = {1, 2, 3, 4}` and `Y = {3, 4, 5}`, which of the following expressions evaluate(s) to `True`?",
+      "optionsEn": [
+        "`X ^ Y == {1, 2, 5}`",
+        "`X - Y == {1, 2}`",
+        "`X <= (X | Y)`",
+        "`len(X & Y) == 3`"
+      ],
+      "explanationEn": "`X ^ Y` is the symmetric difference `{1, 2, 5}` (True). `X - Y` is `{1, 2}` (True). `X <= (X | Y)` checks subset inclusion, which is always True. `X & Y` is `{3, 4}`, which has length 2, not 3 (False). Hence, (A), (B), and (C) are correct."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q07",
+      "questionNumber": 7,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following recurrences has/have asymptotic solution $\\Theta(n \\log n)$?",
+      "optionsEn": [
+        "$T(n) = 2T(n/2) + n$",
+        "$T(n) = 3T(n/3) + n$",
+        "$T(n) = 2T(n/2) + \\sqrt{n}$",
+        "$T(n) = 4T(n/2) + n^2$"
+      ],
+      "explanationEn": "By Master Theorem Case 2: $2T(n/2) + n$ has $n^{\\log_2 2} = n \\implies \\Theta(n \\log n)$ (A); $3T(n/3) + n$ has $n^{\\log_3 3} = n \\implies \\Theta(n \\log n)$ (B). For (C), $f(n)=\\sqrt{n} = O(n^{1-\\epsilon}) \\implies \\Theta(n)$. For (D), $n^{\\log_2 4} = n^2 \\implies \\Theta(n^2 \\log n)$."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q08",
+      "questionNumber": 8,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "16",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 16.0,
+      "natMax": 16.0,
+      "questionTextEn": "What integer is printed by the following Python snippet?\n\n```python\nnums = [2, 3, 2, 5, 3, 2, 7]\nfreq = {}\nfor n in nums:\n    freq[n] = freq.get(n, 0) + n\nprint(freq[2] + freq.get(4, 10))\n```",
+      "optionsEn": [],
+      "explanationEn": "`2` appears 3 times in `nums`, so `freq[2] = 2 + 2 + 2 = 6`. Key `4` is not in `freq`, so `freq.get(4, 10)` returns the default `10`. Therefore, `6 + 10 = 16`."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q09",
+      "questionNumber": 9,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "What is the minimum possible height of a binary tree with $31$ nodes (where the height of a single-node tree is $0$)?",
+      "optionsEn": [],
+      "explanationEn": "A binary tree of height $h$ has at most $2^{h+1} - 1$ nodes. Setting $2^{h+1} - 1 = 31$ gives $2^{h+1} = 32 = 2^5$, so $h = 4$."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q10",
+      "questionNumber": 10,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 1.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "Consider an unweighted undirected graph with vertices $\\{0, 1, 2, 3, 4, 5, 6\\}$ and edges $(0,1), (0,2), (1,3), (2,3), (2,4), (3,5), (4,5), (5,6)$. What is the length (number of edges) of the shortest path from vertex $0$ to vertex $6$?",
+      "optionsEn": [],
+      "explanationEn": "Running BFS from vertex $0$: level 0 is $\\{0\\}$; level 1 is $\\{1, 2\\}$; level 2 is $\\{3, 4\\}$; level 3 is $\\{5\\}$; level 4 is $\\{6\\}$. Thus the shortest path length from $0$ to $6$ is $4$."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q11",
+      "questionNumber": 11,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is the output of the following Python code?\n\n```python\ndef gen(n):\n    a, b = 1, 2\n    for _ in range(n):\n        yield a\n        a, b = b, a + b\ng = gen(5)\nnext(g)\nprint(list(g))\n```",
+      "optionsEn": [
+        "`[1, 2, 3, 5, 8]`",
+        "`[2, 3, 5, 8]`",
+        "`[2, 3, 5, 8, 13]`",
+        "`[1, 2, 3, 5]`"
+      ],
+      "explanationEn": "`gen(5)` yields 5 Fibonacci-like terms: `1, 2, 3, 5, 8`. Calling `next(g)` consumes the first yielded value `1`. Calling `list(g)` then consumes the remaining 4 values, printing `[2, 3, 5, 8]`."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q12",
+      "questionNumber": 12,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": "A",
+      "correctOptionsList": [
+        "A"
+      ],
+      "correct_index": 0,
+      "correct_indices": [
+        0
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider a Binary Search Tree obtained by inserting `50, 30, 70, 20, 40, 60, 80, 65` in that order. If key `50` is deleted by replacing it with its **inorder successor**, which key becomes the new root and what is the left child of `70` after deletion?",
+      "optionsEn": [
+        "New root is `60`; left child of `70` is `65`",
+        "New root is `60`; left child of `70` is `None`",
+        "New root is `40`; left child of `70` is `60`",
+        "New root is `65`; left child of `70` is `60`"
+      ],
+      "explanationEn": "In the BST, `50`'s right subtree has root `70`, left child `60`, and `60` has right child `65`. The inorder successor of `50` is `60`. Replacing `50` with `60` and splicing out `60` promotes `60`'s right child `65` to become the left child of `70`."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q13",
+      "questionNumber": 13,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": "B",
+      "correctOptionsList": [
+        "B"
+      ],
+      "correct_index": 1,
+      "correct_indices": [
+        1
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "What is printed by the following Python snippet?\n\n```python\nx = [1, 2, 3, 4]\ny = x\nx = x + [5]\ny += [6]\nprint(x, y)\n```",
+      "optionsEn": [
+        "`[1, 2, 3, 4, 5, 6] [1, 2, 3, 4, 5, 6]`",
+        "`[1, 2, 3, 4, 5] [1, 2, 3, 4, 6]`",
+        "`[1, 2, 3, 4, 5] [1, 2, 3, 4, 5, 6]`",
+        "`[1, 2, 3, 4, 6] [1, 2, 3, 4, 6]`"
+      ],
+      "explanationEn": "`x = x + [5]` creates a new list `[1, 2, 3, 4, 5]` and rebinds `x` to it, leaving `y` pointing to the original `[1, 2, 3, 4]`. Then `y += [6]` mutates `y`'s list in-place to `[1, 2, 3, 4, 6]`. Thus `[1, 2, 3, 4, 5] [1, 2, 3, 4, 6]` is printed."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q14",
+      "questionNumber": 14,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MCQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.67,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": "C",
+      "correctOptionsList": [
+        "C"
+      ],
+      "correct_index": 2,
+      "correct_indices": [
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Keys `22, 33, 44, 55` are inserted sequentially into an initially empty hash table of size $11$ (indices $0$ to $10$) using quadratic probing with probe sequence $h(k, i) = (k \\bmod 11 + i^2) \\bmod 11$ for $i = 0, 1, 2, \\dots$. At which index is key `55` stored?",
+      "optionsEn": [
+        "`3`",
+        "`4`",
+        "`9`",
+        "`10`"
+      ],
+      "explanationEn": "All four keys satisfy $k \\bmod 11 = 0$: `22` goes to $(0 + 0^2) = 0$; `33` probes $0$ (full), goes to $(0 + 1^2) = 1$; `44` probes $0, 1$ (full), goes to $(0 + 2^2) = 4$; `55` probes $0, 1, 4$ (full), goes to $(0 + 3^2) = 9$."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q15",
+      "questionNumber": 15,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Consider finding the Next Greater Element (to the right) for every element of an array of size $n$ using a monotonic decreasing stack. Which of the following statements is/are **TRUE**?",
+      "optionsEn": [
+        "Each array element is pushed onto the stack at most once.",
+        "Each array element is popped from the stack at most once.",
+        "The worst-case total time complexity across all $n$ elements is $\\Theta(n)$.",
+        "The worst-case total time complexity is $\\Theta(n^2)$ because of the nested `while` loop."
+      ],
+      "explanationEn": "Every index is pushed once (A) and popped at most once (B), so the total number of stack operations across the entire algorithm is at most $2n$, giving $\\Theta(n)$ worst-case time despite the inner `while` loop (C true, D false)."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q16",
+      "questionNumber": 16,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Let $G = (V, E)$ be an undirected connected graph, and let $T_{\\\\text{BFS}}$ and $T_{\\\\text{DFS}}$ be the spanning trees produced by BFS and DFS starting from the same source vertex $s$. Which of the following statements is/are ALWAYS **TRUE**?",
+      "optionsEn": [
+        "Both $T_{\\\\text{BFS}}$ and $T_{\\\\text{DFS}}$ contain exactly $|V| - 1$ edges.",
+        "For every vertex $v \\in V$, the distance from $s$ to $v$ in $T_{\\\\text{BFS}}$ is less than or equal to the distance from $s$ to $v$ in $T_{\\\\text{DFS}}$.",
+        "Every non-tree edge $(u, v) \\in E \\setminus T_{\\\\text{DFS}}$ connects an ancestor and a descendant in $T_{\\\\text{DFS}}$.",
+        "If $G$ is a tree itself, then $T_{\\\\text{BFS}}$ and $T_{\\\\text{DFS}}$ are identical."
+      ],
+      "explanationEn": "Both are spanning trees of $G$, so they have $|V| - 1$ edges (A). $T_{\\\\text{BFS}}$ preserves true shortest-path distances from $s$, which are $\\le$ any other spanning tree's path lengths (B). Undirected DFS has no cross edges, so every non-tree edge is a back edge between ancestor and descendant (C). If $G$ is already a tree, it has a unique spanning tree (itself), so $T_{\\\\text{BFS}} = T_{\\\\text{DFS}} = G$ (D)."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q17",
+      "questionNumber": 17,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "MSQ",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Medium",
+      "correctOption": null,
+      "correctOptionsList": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_index": null,
+      "correct_indices": [
+        0,
+        1,
+        3
+      ],
+      "natMin": null,
+      "natMax": null,
+      "questionTextEn": "Which of the following statements about single-source shortest path algorithms on a weighted directed graph $G = (V, E)$ is/are **TRUE**?",
+      "optionsEn": [
+        "If all edge weights are equal to a positive constant $c > 0$, BFS computes the exact shortest paths in $O(|V| + |E|)$ time.",
+        "If $G$ is a DAG (possibly containing negative edge weights), single-source shortest paths can be computed in $O(|V| + |E|)$ time by relaxing edges in topological order.",
+        "Adding a positive constant $K$ to every edge weight in $G$ preserves the shortest path between every pair of vertices.",
+        "In Bellman-Ford, if no distance changes during pass $k$ (for some $k < |V| - 1$), the algorithm can safely terminate early with correct shortest paths."
+      ],
+      "explanationEn": "Equal positive weights reduce shortest paths to minimum hops (BFS, A). DAG relaxation in topological order works even with negative weights in $O(|V| + |E|)$ time (B). Early termination in Bellman-Ford is valid because further passes would perform identical no-op relaxations (D). Adding $+K$ to every edge penalizes paths with more edges more heavily, which can change the shortest path (C false)."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q18",
+      "questionNumber": 18,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Hard",
+      "correctOption": "-2",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": -2.0,
+      "natMax": -2.0,
+      "questionTextEn": "Consider a directed weighted graph on vertices $\\{S, A, B, C, D\\}$ with edges: $S\\\\to A(6)$, $S\\\\to B(7)$, $A\\\\to B(8)$, $A\\\\to C(5)$, $A\\\\to D(-4)$, $B\\\\to C(-3)$, $B\\\\to D(9)$, $C\\\\to A(-2)$, $D\\\\to C(7)$, $D\\\\to S(2)$. Using Bellman-Ford from source $S$, what is the shortest path distance from $S$ to $D$?",
+      "optionsEn": [],
+      "explanationEn": "Trace the shortest path: $S \\\\to B$ (cost $7$), $B \\\\to C$ (cost $7 - 3 = 4$), $C \\\\to A$ (cost $4 - 2 = 2$), and $A \\\\to D$ (cost $2 - 4 = -2$). No negative-weight cycle exists, so the shortest distance from $S$ to $D$ is $-2$."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q19",
+      "questionNumber": 19,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "4",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 4.0,
+      "natMax": 4.0,
+      "questionTextEn": "An open-addressing hash table with $20$ slots currently holds $15$ keys under the uniform hashing assumption. What is the theoretical upper bound $\\dfrac{1}{1 - \\alpha}$ on the expected number of probes for an unsuccessful search?",
+      "optionsEn": [],
+      "explanationEn": "The load factor is $\\alpha = \\\\frac{n}{m} = \\\\frac{15}{20} = 0.75$. Thus the expected probe upper bound is $\\\\frac{1}{1 - \\alpha} = \\\\frac{1}{1 - 0.75} = \\\\frac{1}{0.25} = 4$."
+    },
+    {
+      "questionId": "gate_da_topic_programming_dsa_01_q20",
+      "questionNumber": 20,
+      "sectionId": "sec_da",
+      "sectionTitle": "Data Science & Artificial Intelligence",
+      "questionType": "NAT",
+      "positiveMarks": 2.0,
+      "negativeMarks": 0.0,
+      "pyqTag": "GATE DA Topic Practice",
+      "topicTag": "Programming, Data Structures & Algorithms",
+      "difficulty": "Easy",
+      "correctOption": "25",
+      "correctOptionsList": [],
+      "correct_index": null,
+      "correct_indices": [],
+      "natMin": 25.0,
+      "natMax": 25.0,
+      "questionTextEn": "What integer is printed by the following Python code?\n\n```python\na = [3, 1, 4, 1, 5]\nb = [2, 7, 1, 8, 2]\nans = sum(idx * (x - y) for idx, (x, y) in enumerate(zip(a, b), start=1) if x > y)\nprint(ans)\n```",
+      "optionsEn": [],
+      "explanationEn": "Pairs `(idx, x, y)` where `x > y`: `idx=1: (3, 2)` contributes $1 \\\\times (3 - 2) = 1$; `idx=3: (4, 1)` contributes $3 \\\\times (4 - 1) = 9$; `idx=5: (5, 2)` contributes $5 \\\\times (5 - 2) = 15$. Total $= 1 + 9 + 15 = 25$."
+    }
+  ],
+  "partId": "part_05_pdsa",
+  "part_id": "part_05_pdsa",
+  "partTitle": "Programming, Data Structures & Algorithms"
+}

@@ -1534,8 +1534,8 @@
       "questionTextEn": "Consider the grammar:\n`S -> a A b | c`\n`A -> d | ε`\nWhat are `FIRST(A)` and `FOLLOW(A)` respectively?",
       "optionsEn": [
         "FIRST(A) = {d, ε}, FOLLOW(A) = {b}",
-        "FIRST(A) = {d}, FOLLOW(A) = {b, $}",
-        "FIRST(A) = {d, ε}, FOLLOW(A) = {b, $}",
+        "FIRST(A) = {d}, FOLLOW(A) = {b, \\$}",
+        "FIRST(A) = {d, ε}, FOLLOW(A) = {b, \\$}",
         "FIRST(A) = {a, d}, FOLLOW(A) = {b}"
       ],
       "explanationEn": "`A` derives `d` or `ε`, so `FIRST(A) = {d, ε}`. The only occurrence of `A` on a RHS is `S -> a A b`, where `A` is immediately followed by terminal `b`, so `FOLLOW(A) = {b}`."
@@ -1568,7 +1568,7 @@
         "`E` is unreachable",
         "`e` belongs to both `FIRST(e S)` and `FOLLOW(S')`, creating two entries in `M[S', e]`"
       ],
-      "explanationEn": "In `S' -> e S | ε`, `FIRST(e S) = {e}` and `FOLLOW(S') = {e, $}` (since `S -> i E t S S'` puts `FOLLOW(S)` into `FOLLOW(S')` and `e` can follow `S`). Thus `M[S', e]` has both `S' -> e S` and `S' -> ε`."
+      "explanationEn": "In `S' -> e S | ε`, `FIRST(e S) = {e}` and `FOLLOW(S') = {e, \\$}` (since `S -> i E t S S'` puts `FOLLOW(S)` into `FOLLOW(S')` and `e` can follow `S`). Thus `M[S', e]` has both `S' -> e S` and `S' -> ε`."
     },
     {
       "questionId": "gate_cs_mock_01_q57",
