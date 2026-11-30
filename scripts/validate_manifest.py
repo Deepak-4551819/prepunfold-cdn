@@ -103,10 +103,11 @@ def validate():
     except subprocess.CalledProcessError:
         errors.append("KaTeX validation failed. Check katex_errors.json for details.")
 
-    # 3. Check all JSON files on disk for corruption and LaTeX formatting
+    # 3. Check all JSON files on disk for corruption, LaTeX formatting, diagramUrl, and question count parity
     disk_json_files = glob.glob("tests/**/*.json", recursive=True)
     broken_files = []
     latex_errors = []
+    json_data_by_path = {}
 
     def check_latex_field(text, field_name, file_path, qid):
         if not isinstance(text, str) or not text:
@@ -130,9 +131,11 @@ def validate():
     diagram_refs_checked = 0
 
     for f in disk_json_files:
+        clean_f = f.replace('\\', '/')
         try:
             with open(f, "r", encoding="utf-8") as jf:
                 data = json.load(jf)
+                json_data_by_path[clean_f] = data
                 for q in data.get('questions', []):
                     qid = q.get('questionId', 'unknown')
                     check_latex_field(q.get('questionTextEn', ''), 'questionTextEn', f, qid)
@@ -145,7 +148,7 @@ def validate():
                         if not clean_diag.startswith(('http://', 'https://')):
                             diagram_refs_checked += 1
                             if not clean_diag.startswith('diagrams/') or not os.path.exists(clean_diag):
-                                errors.append(f"Missing diagramUrl '{clean_diag}' for {qid} in {f.replace(chr(92), '/')}")
+                                errors.append(f"Missing diagramUrl '{clean_diag}' for {qid} in {clean_f}")
         except Exception as e:
             broken_files.append((f, str(e)))
 
@@ -153,6 +156,29 @@ def validate():
         errors.append(f"Found {len(broken_files)} broken JSON files on disk: {broken_files}")
     if latex_errors:
         errors.extend(latex_errors)
+
+    # 3b. Assert manifest_entry["totalQuestions"] == json_data["totalQuestions"] == len(json_data["questions"]) for EVERY test
+    count_checked = 0
+    for idx, t in enumerate(tests):
+        tid = t.get("test_id") or t.get("testId") or f"index_{idx}"
+        path = t.get("path") or t.get("filePath")
+        if not path:
+            continue
+        clean_path = path.replace("\\", "/")
+        data = json_data_by_path.get(clean_path)
+        if data is None:
+            continue
+
+        m_tq = t.get("totalQuestions")
+        j_tq = data.get("totalQuestions")
+        q_len = len(data.get("questions", []))
+        count_checked += 1
+
+        if m_tq is None or j_tq is None or not (m_tq == j_tq == q_len):
+            errors.append(
+                f"Question count mismatch for {tid} ({clean_path}): "
+                f"manifest totalQuestions={m_tq}, json totalQuestions={j_tq}, len(questions)={q_len}"
+            )
 
     # 4. Check tests/geography_pyq_1993_2026/ is untouched
     geo_pyq_dir = "tests/geography_pyq_1993_2026"
@@ -191,6 +217,7 @@ def validate():
         print("✅ Every path in manifest.json exists on disk.")
         print(f"✅ Every test_type is strictly in {ALLOWED_TEST_TYPES}.")
         print("✅ Every 'TOPIC' test has a valid part_id in its category parts[].")
+        print(f"✅ Every test satisfies manifest totalQuestions == json totalQuestions == len(questions) ({count_checked} tests verified).")
         print(f"✅ Every diagramUrl referenced in test JSONs exists on disk ({diagram_refs_checked} refs).")
         print(f"✅ Zero broken JSON files on disk (all {len(disk_json_files)} files valid JSON).")
         print("✅ Zero duplicate test_ids.")
