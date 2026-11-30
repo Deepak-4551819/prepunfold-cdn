@@ -142,6 +142,14 @@ def validate():
                     check_latex_field(q.get('explanationEn', ''), 'explanationEn', f, qid)
                     for i, opt in enumerate(q.get('optionsEn', [])):
                         check_latex_field(opt, f'optionsEn[{i}]', f, qid)
+                    for stem_field in ('questionTextEn', 'questionTextHi', 'question_text_en', 'question_text_hi'):
+                        stem_val = q.get(stem_field)
+                        if isinstance(stem_val, str) and 'shown above' in stem_val.lower():
+                            errors.append(f"Placeholder 'shown above' in {qid} {stem_field} in {clean_f}")
+                    for opts_field in ('optionsEn', 'optionsHi', 'options_en', 'options_hi'):
+                        for i, opt in enumerate(q.get(opts_field) or []):
+                            if isinstance(opt, str) and 'option (1)' in opt.lower():
+                                errors.append(f"Placeholder 'Option (1)' in {qid} {opts_field}[{i}] in {clean_f}")
                     diag_url = q.get('diagramUrl') or q.get('diagram_url')
                     if isinstance(diag_url, str) and diag_url.strip():
                         clean_diag = diag_url.strip().lstrip('/').replace('\\', '/')
@@ -149,6 +157,8 @@ def validate():
                             diagram_refs_checked += 1
                             if not clean_diag.startswith('diagrams/') or not os.path.exists(clean_diag):
                                 errors.append(f"Missing diagramUrl '{clean_diag}' for {qid} in {clean_f}")
+                            elif os.path.getsize(clean_diag) == 0:
+                                errors.append(f"Zero-byte diagramUrl '{clean_diag}' for {qid} in {clean_f}")
         except Exception as e:
             broken_files.append((f, str(e)))
 
@@ -174,7 +184,7 @@ def validate():
         q_len = len(data.get("questions", []))
         count_checked += 1
 
-        if m_tq is None or j_tq is None or not (m_tq == j_tq == q_len):
+        if m_tq is None or j_tq is None or m_tq != j_tq or j_tq != q_len:
             errors.append(
                 f"Question count mismatch for {tid} ({clean_path}): "
                 f"manifest totalQuestions={m_tq}, json totalQuestions={j_tq}, len(questions)={q_len}"
@@ -218,7 +228,8 @@ def validate():
         print(f"✅ Every test_type is strictly in {ALLOWED_TEST_TYPES}.")
         print("✅ Every 'TOPIC' test has a valid part_id in its category parts[].")
         print(f"✅ Every test satisfies manifest totalQuestions == json totalQuestions == len(questions) ({count_checked} tests verified).")
-        print(f"✅ Every diagramUrl referenced in test JSONs exists on disk ({diagram_refs_checked} refs).")
+        print(f"✅ Every diagramUrl referenced in test JSONs exists on disk with size > 0 ({diagram_refs_checked} refs).")
+        print("✅ Zero placeholder stems ('shown above') or placeholder options ('Option (1)') found.")
         print(f"✅ Zero broken JSON files on disk (all {len(disk_json_files)} files valid JSON).")
         print("✅ Zero duplicate test_ids.")
         print("✅ tests/geography_pyq_1993_2026/ has 83 files and is completely untouched.")
