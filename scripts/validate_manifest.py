@@ -127,6 +127,8 @@ def validate():
         if len(re.findall(r'(?<!\\)\$', t)) % 2 != 0:
             latex_errors.append(f"Unbalanced unescaped $ in {qid} {field_name} in {file_path}")
 
+    diagram_refs_checked = 0
+
     for f in disk_json_files:
         try:
             with open(f, "r", encoding="utf-8") as jf:
@@ -137,6 +139,13 @@ def validate():
                     check_latex_field(q.get('explanationEn', ''), 'explanationEn', f, qid)
                     for i, opt in enumerate(q.get('optionsEn', [])):
                         check_latex_field(opt, f'optionsEn[{i}]', f, qid)
+                    diag_url = q.get('diagramUrl') or q.get('diagram_url')
+                    if isinstance(diag_url, str) and diag_url.strip():
+                        clean_diag = diag_url.strip().lstrip('/').replace('\\', '/')
+                        if not clean_diag.startswith(('http://', 'https://')):
+                            diagram_refs_checked += 1
+                            if not clean_diag.startswith('diagrams/') or not os.path.exists(clean_diag):
+                                errors.append(f"Missing diagramUrl '{clean_diag}' for {qid} in {f.replace(chr(92), '/')}")
         except Exception as e:
             broken_files.append((f, str(e)))
 
@@ -182,7 +191,8 @@ def validate():
         print("✅ Every path in manifest.json exists on disk.")
         print(f"✅ Every test_type is strictly in {ALLOWED_TEST_TYPES}.")
         print("✅ Every 'TOPIC' test has a valid part_id in its category parts[].")
-        print("✅ Zero broken JSON files on disk (all 651 files valid JSON).")
+        print(f"✅ Every diagramUrl referenced in test JSONs exists on disk ({diagram_refs_checked} refs).")
+        print(f"✅ Zero broken JSON files on disk (all {len(disk_json_files)} files valid JSON).")
         print("✅ Zero duplicate test_ids.")
         print("✅ tests/geography_pyq_1993_2026/ has 83 files and is completely untouched.")
         print(f"✅ Active bundles: {[b['bundle_id'] for b in bundles]}")
