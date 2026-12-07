@@ -26,17 +26,52 @@ def validate():
         print(f"FAILED: Could not parse {MANIFEST_PATH}: {e}")
         sys.exit(1)
 
+    domains = manifest.get("domains", [])
     categories = manifest.get("categories", [])
     tests = manifest.get("tests", [])
     bundles = manifest.get("bundles", [])
     remote_config = manifest.get("remote_config", {})
 
     print(f"Manifest Version: {manifest.get('manifest_version')}")
+    print(f"Total Domains: {len(domains)}")
     print(f"Total Categories: {len(categories)}")
     print(f"Total Bundles: {len(bundles)}")
     print(f"Total Tests in Manifest: {len(tests)}")
 
-    # 1. Category validation & parts map
+    # 0. Domain taxonomy validation
+    if not isinstance(domains, list) or len(domains) == 0:
+        print("FAILED: manifest.json must contain a non-empty domains[] list!")
+        sys.exit(1)
+
+    domain_ids = set()
+    for idx, dom in enumerate(domains):
+        did = dom.get("id")
+        if not did or not isinstance(did, str):
+            print(f"FAILED: Domain at index {idx} has missing/invalid id!")
+            sys.exit(1)
+        if did in domain_ids:
+            print(f"FAILED: Duplicate domain id: {did}")
+            sys.exit(1)
+        domain_ids.add(did)
+
+        title_en = dom.get("titleEn")
+        title_hi = dom.get("titleHi")
+        icon = dom.get("icon")
+        sort_order = dom.get("sortOrder")
+        if not title_en or not isinstance(title_en, str) or not title_en.strip():
+            print(f"FAILED: Domain '{did}' missing valid titleEn!")
+            sys.exit(1)
+        if not title_hi or not isinstance(title_hi, str) or not title_hi.strip():
+            print(f"FAILED: Domain '{did}' missing valid titleHi!")
+            sys.exit(1)
+        if not icon or not isinstance(icon, str) or not icon.strip():
+            print(f"FAILED: Domain '{did}' missing valid icon!")
+            sys.exit(1)
+        if not isinstance(sort_order, int) or isinstance(sort_order, bool) or sort_order <= 0:
+            print(f"FAILED: Domain '{did}' missing valid positive integer sortOrder!")
+            sys.exit(1)
+
+    # 1. Category validation, domain mapping & parts map
     cat_parts_map = {}
     cat_ids = set()
     for cat in categories:
@@ -48,6 +83,18 @@ def validate():
             print(f"FAILED: Duplicate category ID: {cid}")
             sys.exit(1)
         cat_ids.add(cid)
+
+        domain_id = cat.get("domainId")
+        domain_id_snake = cat.get("domain_id")
+        if not domain_id or not domain_id_snake:
+            print(f"FAILED: Category '{cid}' missing domainId and/or domain_id!")
+            sys.exit(1)
+        if domain_id != domain_id_snake:
+            print(f"FAILED: Category '{cid}' has mismatched domainId ('{domain_id}') vs domain_id ('{domain_id_snake}')!")
+            sys.exit(1)
+        if domain_id not in domain_ids:
+            print(f"FAILED: Category '{cid}' references unknown domainId '{domain_id}' (valid: {sorted(domain_ids)})!")
+            sys.exit(1)
 
         parts = cat.get("parts", [])
         part_ids = {p.get("partId") for p in parts if p.get("partId")}
@@ -224,6 +271,7 @@ def validate():
             print(f"  ... and {len(errors) - 20} more errors")
         sys.exit(1)
     else:
+        print(f"✅ Validated {len(domains)} domains[] and confirmed all {len(categories)} categories map to valid domainIds.")
         print("✅ Every path in manifest.json exists on disk.")
         print(f"✅ Every test_type is strictly in {ALLOWED_TEST_TYPES}.")
         print("✅ Every 'TOPIC' test has a valid part_id in its category parts[].")

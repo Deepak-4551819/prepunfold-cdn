@@ -200,9 +200,56 @@ Every category in `manifest.json` includes:
 
 ---
 
-## 6. Backward Compatibility Key Mapping
+## 6. Server-Driven Exam Domains (`domains[]` & Category `domainId`)
+
+To support adding new exam streams and new top-level exam domains purely from `manifest.json` without an Android app update, `manifest.json` defines a top-level `domains[]` array and every category maps to one domain via `domainId` / `domain_id`.
+
+### Top-Level `domains[]` Schema
+```json
+"domains": [
+  {
+    "id": "ug_entrance",
+    "titleEn": "UG Entrance (JEE & NEET)",
+    "title_en": "UG Entrance (JEE & NEET)",
+    "titleHi": "यूजी प्रवेश (JEE & NEET)",
+    "title_hi": "यूजी प्रवेश (JEE & NEET)",
+    "icon": "science",
+    "sortOrder": 1,
+    "sort_order": 1,
+    "badgeEn": "FREE PYQs",
+    "badge_en": "FREE PYQs",
+    "badgeHi": "मुफ़्त PYQ",
+    "badge_hi": "मुफ़्त PYQ"
+  }
+]
+```
+
+### Supported `icon` Keys
+`domains[].icon` must use one of the supported Material icon keys:
+- `science`
+- `school`
+- `menu_book`
+- `account_balance`
+- `library_books`
+- `gavel`
+- `payments`
+- `military_tech`
+- `work`
+- `auto_stories`
+
+### Required Category `domainId` Mapping
+Every object in `categories[]` (including all future exam packs) **must** define:
+- `"domainId"` and `"domain_id"` matching a valid `id` in `domains[]`
+- `"sortOrder"` and `"sort_order"` (1-based integer ordering within its domain)
+- **Backwards compatibility:** Keep existing `"examGroup"` and `"exam_group"` fields intact so older AbhyasDesk app builds continue working without regression.
+
+---
+
+## 7. Backward Compatibility Key Mapping
 
 To support existing and upcoming app releases without breaking, the following keys are duplicated in both `snake_case` and `camelCase`:
+- `title_en` / `titleEn`, `title_hi` / `titleHi`, `sort_order` / `sortOrder`, `badge_en` / `badgeEn`, `badge_hi` / `badgeHi` (on `domains[]`)
+- `domain_id` / `domainId`, `sort_order` / `sortOrder`, `exam_group` / `examGroup` (on `categories[]`)
 - `test_id` / `testId`
 - `category_id` / `categoryId`
 - `test_type` / `testType`
@@ -218,7 +265,7 @@ To support existing and upcoming app releases without breaking, the following ke
 
 ---
 
-## 7. Automated Validation
+## 8. Automated Validation
 
 Run the validator anytime changes are made to files or manifest:
 ```bash
@@ -226,9 +273,11 @@ python scripts/validate_manifest.py
 ```
 
 The script verifies:
-1. Every path in `manifest.json` exists on disk.
-2. Every `test_type` is in `{"FULL_MOCK", "PYQ", "SECTIONAL", "TOPIC"}`.
-3. Every `"TOPIC"` test has a valid `part_id` defined in its category `parts[]`.
-4. Zero broken JSON files on disk.
-5. Zero duplicate `test_id`s.
-6. `tests/geography_pyq_1993_2026/` remains untouched with all 83 files intact.
+1. `manifest.json` has a non-empty `domains[]` list with unique `id`s and valid `titleEn`, `titleHi`, `icon`, and `sortOrder`.
+2. Every category in `categories[]` has matching `domainId` / `domain_id` mapped to a valid `domains[]` entry (0 unmapped categories).
+3. Every path in `manifest.json` exists on disk.
+4. Every `test_type` is in `{"FULL_MOCK", "PYQ", "SECTIONAL", "TOPIC"}`.
+5. Every `"TOPIC"` test has a valid `part_id` defined in its category `parts[]`.
+6. Zero broken JSON files on disk.
+7. Zero duplicate `test_id`s.
+8. `tests/geography_pyq_1993_2026/` remains untouched with all 83 files intact.

@@ -1,5 +1,5 @@
 {
-  "manifest_version": 50,
+  "manifest_version": 51,
   "remote_config": {
     "active_play_product_id": "tier_179",
     "strike_through_price": "₹499",
@@ -8,6 +8,66 @@
     "promo_subtitle": "Official PYQs + Pro Full Mocks + Sectional & Topic Tests • Detailed Explanations",
     "free_tests_unlocked_by_default": true
   },
+  "domains": [
+    {
+      "id": "ug_entrance",
+      "titleEn": "UG Entrance (JEE & NEET)",
+      "title_en": "UG Entrance (JEE & NEET)",
+      "titleHi": "यूजी प्रवेश (JEE & NEET)",
+      "title_hi": "यूजी प्रवेश (JEE & NEET)",
+      "icon": "science",
+      "sortOrder": 1,
+      "sort_order": 1,
+      "badgeEn": "FREE PYQs",
+      "badge_en": "FREE PYQs",
+      "badgeHi": "मुफ़्त PYQ",
+      "badge_hi": "मुफ़्त PYQ"
+    },
+    {
+      "id": "pg_entrance",
+      "titleEn": "PG Entrance (GATE & JAM)",
+      "title_en": "PG Entrance (GATE & JAM)",
+      "titleHi": "पीजी प्रवेश (GATE & JAM)",
+      "title_hi": "पीजी प्रवेश (GATE & JAM)",
+      "icon": "school",
+      "sortOrder": 2,
+      "sort_order": 2,
+      "badgeEn": "ENG",
+      "badge_en": "ENG",
+      "badgeHi": "ENG",
+      "badge_hi": "ENG"
+    },
+    {
+      "id": "teaching",
+      "titleEn": "Teaching Exams",
+      "title_en": "Teaching Exams",
+      "titleHi": "शिक्षण परीक्षाएँ",
+      "title_hi": "शिक्षण परीक्षाएँ",
+      "icon": "menu_book",
+      "sortOrder": 3,
+      "sort_order": 3
+    },
+    {
+      "id": "govt_civil",
+      "titleEn": "Govt. Jobs & Civil Services",
+      "title_en": "Govt. Jobs & Civil Services",
+      "titleHi": "सरकारी एवं सिविल सेवा",
+      "title_hi": "सरकारी एवं सिविल सेवा",
+      "icon": "account_balance",
+      "sortOrder": 4,
+      "sort_order": 4
+    },
+    {
+      "id": "subject_pyq_gk",
+      "titleEn": "Subject-Wise PYQs & GK",
+      "title_en": "Subject-Wise PYQs & GK",
+      "titleHi": "विषयवार PYQ एवं करंट अफेयर्स",
+      "title_hi": "विषयवार PYQ एवं करंट अफेयर्स",
+      "icon": "library_books",
+      "sortOrder": 5,
+      "sort_order": 5
+    }
+  ],
   "categories": [
     {
       "id": "geography_pyq_1993_2026",
@@ -73,7 +133,11 @@
           "topicCount": 52,
           "questionCount": 1261
         }
-      ]
+      ],
+      "domainId": "subject_pyq_gk",
+      "domain_id": "subject_pyq_gk",
+      "sortOrder": 3,
+      "sort_order": 3
     },
     {
       "id": "polity_pyq_1990_2022",
@@ -131,7 +195,11 @@
           "topicCount": 37,
           "questionCount": 2147
         }
-      ]
+      ],
+      "domainId": "subject_pyq_gk",
+      "domain_id": "subject_pyq_gk",
+      "sortOrder": 2,
+      "sort_order": 2
     },
     {
       "id": "tgt_pgt_economics",
@@ -191,7 +259,11 @@
           "title_hi": "आर्थिक विकास, भारतीय अर्थव्यवस्था एवं सांख्यिकी",
           "partId": "indian_economy"
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 1,
+      "sort_order": 1
     },
     {
       "id": "tgt_pgt_geography",
@@ -260,7 +332,11 @@
           "topicCount": 2,
           "questionCount": 1869
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 2,
+      "sort_order": 2
     },
     {
       "id": "uppcs_pre",
@@ -305,7 +381,11 @@
       "total_tests": 25,
       "totalQuestions": 3350,
       "total_questions": 3350,
-      "parts": []
+      "parts": [],
+      "domainId": "govt_civil",
+      "domain_id": "govt_civil",
+      "sortOrder": 2,
+      "sort_order": 2
     },
     {
       "id": "gate_ph",
@@ -414,7 +494,11 @@
         }
       ],
       "totalTests": 36,
-      "totalQuestions": 1440
+      "totalQuestions": 1440,
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 1,
+      "sort_order": 1
     },
     {
       "id": "ssc_gd",
@@ -437,7 +521,11 @@
       "pass_6m_sku": "tier_49",
       "pass_1y_sku": "tier_89",
       "totalTests": 1,
-      "totalQuestions": 80
+      "totalQuestions": 80,
+      "domainId": "govt_civil",
+      "domain_id": "govt_civil",
+      "sortOrder": 4,
+      "sort_order": 4
     },
     {
       "id": "ssc_chsl",
@@ -460,7 +548,11 @@
       "pass_6m_sku": "tier_49",
       "pass_1y_sku": "tier_89",
       "totalTests": 1,
-      "totalQuestions": 10
+      "totalQuestions": 10,
+      "domainId": "govt_civil",
+      "domain_id": "govt_civil",
+      "sortOrder": 5,
+      "sort_order": 5
     },
     {
       "id": "rrb_ntpc",
@@ -483,7 +575,11 @@
       "pass_6m_sku": "tier_49",
       "pass_1y_sku": "tier_89",
       "totalTests": 1,
-      "totalQuestions": 80
+      "totalQuestions": 80,
+      "domainId": "govt_civil",
+      "domain_id": "govt_civil",
+      "sortOrder": 6,
+      "sort_order": 6
     },
     {
       "id": "upsc_cse",
@@ -530,7 +626,11 @@
           "topicCount": 6,
           "questionCount": 300
         }
-      ]
+      ],
+      "domainId": "govt_civil",
+      "domain_id": "govt_civil",
+      "sortOrder": 1,
+      "sort_order": 1
     },
     {
       "id": "gate_cs",
@@ -638,7 +738,11 @@
           "topicCount": 2,
           "questionCount": 40
         }
-      ]
+      ],
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 2,
+      "sort_order": 2
     },
     {
       "id": "gate_ma",
@@ -767,7 +871,11 @@
           "topicCount": 2,
           "questionCount": 40
         }
-      ]
+      ],
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 3,
+      "sort_order": 3
     },
     {
       "id": "gate_cy",
@@ -896,7 +1004,11 @@
           "topicCount": 2,
           "questionCount": 40
         }
-      ]
+      ],
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 4,
+      "sort_order": 4
     },
     {
       "id": "gate_da",
@@ -993,7 +1105,11 @@
           "topicCount": 2,
           "questionCount": 40
         }
-      ]
+      ],
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 5,
+      "sort_order": 5
     },
     {
       "id": "jam_ph",
@@ -1082,7 +1198,11 @@
           "topicCount": 2,
           "questionCount": 40
         }
-      ]
+      ],
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 6,
+      "sort_order": 6
     },
     {
       "id": "jam_ma",
@@ -1179,7 +1299,11 @@
           "topicCount": 2,
           "questionCount": 40
         }
-      ]
+      ],
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 7,
+      "sort_order": 7
     },
     {
       "id": "jam_cy",
@@ -1276,7 +1400,11 @@
           "topicCount": 2,
           "questionCount": 40
         }
-      ]
+      ],
+      "domainId": "pg_entrance",
+      "domain_id": "pg_entrance",
+      "sortOrder": 8,
+      "sort_order": 8
     },
     {
       "id": "history_pyq_1990_2025",
@@ -1356,7 +1484,11 @@
           "topicCount": 56,
           "questionCount": 2716
         }
-      ]
+      ],
+      "domainId": "subject_pyq_gk",
+      "domain_id": "subject_pyq_gk",
+      "sortOrder": 1,
+      "sort_order": 1
     },
     {
       "categoryId": "tgt_pgt_civics",
@@ -1422,7 +1554,11 @@
           "title_hi": "भारतीय विदेश नीति एवं अंतर्राष्ट्रीय सम्बन्ध",
           "partId": "international_relations"
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 4,
+      "sort_order": 4
     },
     {
       "categoryId": "tgt_pgt_history",
@@ -1500,7 +1636,11 @@
           "topicCount": 1,
           "questionCount": 63
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 3,
+      "sort_order": 3
     },
     {
       "id": "current_affairs",
@@ -1534,7 +1674,11 @@
         "current_affairs"
       ],
       "pass_6m_sku": "tier_49",
-      "pass_1y_sku": "tier_89"
+      "pass_1y_sku": "tier_89",
+      "domainId": "subject_pyq_gk",
+      "domain_id": "subject_pyq_gk",
+      "sortOrder": 5,
+      "sort_order": 5
     },
     {
       "id": "judiciary_pyq",
@@ -1735,7 +1879,11 @@
           "topicCount": 9,
           "questionCount": 611
         }
-      ]
+      ],
+      "domainId": "govt_civil",
+      "domain_id": "govt_civil",
+      "sortOrder": 3,
+      "sort_order": 3
     },
     {
       "id": "ctet_state_tet_hindi",
@@ -1780,7 +1928,11 @@
           "title_hi": "अपठित गद्यांश एवं पद्यांश",
           "partId": "reading_comprehension"
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 5,
+      "sort_order": 5
     },
     {
       "id": "emrs_general_hindi",
@@ -1825,7 +1977,11 @@
           "title_hi": "साहित्य एवं अपठित गद्यांश",
           "partId": "emrs_literature_comprehension"
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 6,
+      "sort_order": 6
     },
     {
       "id": "general_science",
@@ -1904,7 +2060,11 @@
           "topicCount": 19,
           "questionCount": 1444
         }
-      ]
+      ],
+      "domainId": "subject_pyq_gk",
+      "domain_id": "subject_pyq_gk",
+      "sortOrder": 4,
+      "sort_order": 4
     },
     {
       "categoryId": "tgt_pgt_ncert_economics",
@@ -1943,7 +2103,11 @@
           "title_hi": "NCERT कक्षा 12 (समष्टि अर्थशास्त्र)",
           "partId": "ncert_class_12_macro"
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 7,
+      "sort_order": 7
     },
     {
       "categoryId": "tgt_pgt_ncert_history",
@@ -1982,7 +2146,11 @@
           "title_hi": "NCERT कक्षा 12 (भारतीय इतिहास के कुछ विषय I–III)",
           "partId": "ncert_class_12"
         }
-      ]
+      ],
+      "domainId": "teaching",
+      "domain_id": "teaching",
+      "sortOrder": 8,
+      "sort_order": 8
     },
     {
       "id": "jee_main",
@@ -2014,7 +2182,11 @@
       "totalTests": 8,
       "total_tests": 8,
       "totalQuestions": 600,
-      "total_questions": 600
+      "total_questions": 600,
+      "domainId": "ug_entrance",
+      "domain_id": "ug_entrance",
+      "sortOrder": 1,
+      "sort_order": 1
     },
     {
       "id": "jee_advanced",
@@ -2046,7 +2218,11 @@
       "totalTests": 6,
       "total_tests": 6,
       "totalQuestions": 300,
-      "total_questions": 300
+      "total_questions": 300,
+      "domainId": "ug_entrance",
+      "domain_id": "ug_entrance",
+      "sortOrder": 2,
+      "sort_order": 2
     },
     {
       "id": "neet_ug",
@@ -2078,7 +2254,11 @@
       "totalTests": 3,
       "total_tests": 3,
       "totalQuestions": 560,
-      "total_questions": 560
+      "total_questions": 560,
+      "domainId": "ug_entrance",
+      "domain_id": "ug_entrance",
+      "sortOrder": 3,
+      "sort_order": 3
     }
   ],
   "tests": [
@@ -39108,14 +39288,14 @@
     }
   ],
   "schemaVersion": 37,
-  "updatedAt": "2026-11-30T16:08:19Z",
-  "lastUpdated": "2026-11-30T16:08:19Z",
-  "version": 50,
+  "updatedAt": "2026-12-07T06:04:22Z",
+  "lastUpdated": "2026-12-07T06:04:22Z",
+  "version": 51,
   "totalCategories": 30,
   "totalTests": 1243,
   "totalQuestions": 105213,
   "total_tests": 1243,
-  "updated_at": "2026-11-30T16:08:19Z",
+  "updated_at": "2026-12-07T06:04:22Z",
   "bundles": [
     {
       "bundle_id": "bundle_tgt_pgt_sst",
@@ -39179,6 +39359,6 @@
       "is_active": true
     }
   ],
-  "manifestVersion": 50,
+  "manifestVersion": 51,
   "total_questions": 105213
 }
