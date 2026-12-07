@@ -131,6 +131,10 @@ Every category in `manifest.json` includes:
 ```json
 {
   "id": "tgt_pgt_economics",
+  "domainId": "teaching",
+  "domain_id": "teaching",
+  "sortOrder": 1,
+  "sort_order": 1,
   "exam_group": "teaching",
   "examGroup": "teaching",
   "unlocks_categories": ["tgt_pgt_economics"],
@@ -150,49 +154,51 @@ Every category in `manifest.json` includes:
 ### Top-Level Bundles
 `manifest.json` provides a `bundles` array:
 ```json
-"bundles": [
-  {
-    "bundle_id": "bundle_tgt_pgt_sst",
-    "bundleId": "bundle_tgt_pgt_sst",
-    "title": "TGT/PGT Social Science Combo (सामाजिक विज्ञान कॉम्बो)",
-    "titleEn": "TGT/PGT Social Science Combo (Economics, Geography, History, Civics)",
-    "titleHi": "टीजीटी/पीजीटी सामाजिक विज्ञान कॉम्बो (अर्थशास्त्र, भूगोल, इतिहास, नागरिक शास्त्र)",
-    "exam_group": "teaching",
-    "unlocks_categories": [
-      "tgt_pgt_geography",
-      "tgt_pgt_economics",
-      "tgt_pgt_history",
-      "tgt_pgt_civics"
-    ],
-    "pass_6m_sku": "tier_99",
-    "pass_6m_price": "₹99",
-    "pass_6m_strike_price": "₹249",
-    "pass_6m_days": 180,
-    "pass_1y_sku": "tier_179",
-    "pass_1y_price": "₹179",
-    "pass_1y_strike_price": "₹399",
-    "pass_1y_days": 365,
-    "is_active": true
-  },
-  {
-    "bundle_id": "bundle_all_access",
-    "bundleId": "bundle_all_access",
-    "title": "AbhyasDesk All-Access Pass (संपूर्ण एक्सेस पास)",
-    "titleEn": "AbhyasDesk All-Access Pass (All Exams & Streams)",
-    "titleHi": "अभ्यासडेस्क संपूर्ण एक्सेस पास (सभी परीक्षाएं एवं विषय)",
-    "exam_group": "all",
-    "unlocks_categories": ["*"],
-    "pass_6m_sku": "tier_179",
-    "pass_6m_price": "₹179",
-    "pass_6m_strike_price": "₹499",
-    "pass_6m_days": 180,
-    "pass_1y_sku": "tier_399",
-    "pass_1y_price": "₹399",
-    "pass_1y_strike_price": "₹999",
-    "pass_1y_days": 365,
-    "is_active": true
-  }
-]
+{
+  "bundles": [
+    {
+      "bundle_id": "bundle_tgt_pgt_sst",
+      "bundleId": "bundle_tgt_pgt_sst",
+      "title": "TGT/PGT Social Science Combo (सामाजिक विज्ञान कॉम्बो)",
+      "titleEn": "TGT/PGT Social Science Combo (Economics, Geography, History, Civics)",
+      "titleHi": "टीजीटी/पीजीटी सामाजिक विज्ञान कॉम्बो (अर्थशास्त्र, भूगोल, इतिहास, नागरिक शास्त्र)",
+      "exam_group": "teaching",
+      "unlocks_categories": [
+        "tgt_pgt_geography",
+        "tgt_pgt_economics",
+        "tgt_pgt_history",
+        "tgt_pgt_civics"
+      ],
+      "pass_6m_sku": "tier_99",
+      "pass_6m_price": "₹99",
+      "pass_6m_strike_price": "₹249",
+      "pass_6m_days": 180,
+      "pass_1y_sku": "tier_179",
+      "pass_1y_price": "₹179",
+      "pass_1y_strike_price": "₹399",
+      "pass_1y_days": 365,
+      "is_active": true
+    },
+    {
+      "bundle_id": "bundle_all_access",
+      "bundleId": "bundle_all_access",
+      "title": "AbhyasDesk All-Access Pass (संपूर्ण एक्सेस पास)",
+      "titleEn": "AbhyasDesk All-Access Pass (All Exams & Streams)",
+      "titleHi": "अभ्यासडेस्क संपूर्ण एक्सेस पास (सभी परीक्षाएं एवं विषय)",
+      "exam_group": "all",
+      "unlocks_categories": ["*"],
+      "pass_6m_sku": "tier_179",
+      "pass_6m_price": "₹179",
+      "pass_6m_strike_price": "₹499",
+      "pass_6m_days": 180,
+      "pass_1y_sku": "tier_399",
+      "pass_1y_price": "₹399",
+      "pass_1y_strike_price": "₹999",
+      "pass_1y_days": 365,
+      "is_active": true
+    }
+  ]
+}
 ```
 
 ### Remote Config Protection
@@ -206,22 +212,24 @@ To support adding new exam streams and new top-level exam domains purely from `m
 
 ### Top-Level `domains[]` Schema
 ```json
-"domains": [
-  {
-    "id": "ug_entrance",
-    "titleEn": "UG Entrance (JEE & NEET)",
-    "title_en": "UG Entrance (JEE & NEET)",
-    "titleHi": "यूजी प्रवेश (JEE & NEET)",
-    "title_hi": "यूजी प्रवेश (JEE & NEET)",
-    "icon": "science",
-    "sortOrder": 1,
-    "sort_order": 1,
-    "badgeEn": "FREE PYQs",
-    "badge_en": "FREE PYQs",
-    "badgeHi": "मुफ़्त PYQ",
-    "badge_hi": "मुफ़्त PYQ"
-  }
-]
+{
+  "domains": [
+    {
+      "id": "ug_entrance",
+      "titleEn": "UG Entrance (JEE & NEET)",
+      "title_en": "UG Entrance (JEE & NEET)",
+      "titleHi": "यूजी प्रवेश (JEE & NEET)",
+      "title_hi": "यूजी प्रवेश (JEE & NEET)",
+      "icon": "science",
+      "sortOrder": 1,
+      "sort_order": 1,
+      "badgeEn": "FREE PYQs",
+      "badge_en": "FREE PYQs",
+      "badgeHi": "मुफ़्त PYQ",
+      "badge_hi": "मुफ़्त PYQ"
+    }
+  ]
+}
 ```
 
 ### Supported `icon` Keys
