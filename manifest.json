@@ -1,12 +1,29 @@
 {
-  "manifest_version": 51,
+  "manifest_version": 52,
   "remote_config": {
     "active_play_product_id": "tier_179",
     "strike_through_price": "₹499",
     "promo_badge": "ALL-ACCESS PASS",
     "promo_title": "Unlock All Exams & Streams",
     "promo_subtitle": "Official PYQs + Pro Full Mocks + Sectional & Topic Tests • Detailed Explanations",
-    "free_tests_unlocked_by_default": true
+    "free_tests_unlocked_by_default": true,
+    "server_authoritative_free_flags": false,
+    "server_controlled_free_categories": [
+      "jee_main",
+      "jee_advanced",
+      "neet_ug",
+      "general_science",
+      "history_pyq_1990_2025"
+    ],
+    "free_test_ids": [],
+    "paid_test_ids": [],
+    "coming_soon_categories": [
+      "ssc_gd",
+      "ssc_chsl",
+      "rrb_ntpc"
+    ],
+    "live_categories": [],
+    "auto_coming_soon_max_tests": 2
   },
   "domains": [
     {
@@ -525,7 +542,10 @@
       "domainId": "govt_civil",
       "domain_id": "govt_civil",
       "sortOrder": 4,
-      "sort_order": 4
+      "sort_order": 4,
+      "coming_soon": true,
+      "coming_soon_note_en": "20+ official SSC GD Constable bilingual PYQ shifts & full mocks are launching soon.",
+      "coming_soon_note_hi": "20+ आधिकारिक SSC GD कांस्टेबल द्विभाषी PYQ शिफ्ट एवं फुल मॉक जल्द आ रहे हैं।"
     },
     {
       "id": "ssc_chsl",
@@ -552,7 +572,10 @@
       "domainId": "govt_civil",
       "domain_id": "govt_civil",
       "sortOrder": 5,
-      "sort_order": 5
+      "sort_order": 5,
+      "coming_soon": true,
+      "coming_soon_note_en": "Official SSC CHSL (10+2) Tier-1 bilingual PYQ shifts & full mocks are launching soon.",
+      "coming_soon_note_hi": "आधिकारिक SSC CHSL (10+2) टियर-1 द्विभाषी PYQ शिफ्ट एवं फुल मॉक जल्द आ रहे हैं।"
     },
     {
       "id": "rrb_ntpc",
@@ -579,7 +602,10 @@
       "domainId": "govt_civil",
       "domain_id": "govt_civil",
       "sortOrder": 6,
-      "sort_order": 6
+      "sort_order": 6,
+      "coming_soon": true,
+      "coming_soon_note_en": "Official Railway RRB NTPC & Group D bilingual CBT shifts & full mocks are launching soon.",
+      "coming_soon_note_hi": "आधिकारिक रेलवे RRB NTPC एवं ग्रुप-D द्विभाषी CBT शिफ्ट एवं फुल मॉक जल्द आ रहे हैं।"
     },
     {
       "id": "upsc_cse",
@@ -39288,14 +39314,14 @@
     }
   ],
   "schemaVersion": 37,
-  "updatedAt": "2026-12-07T06:04:22Z",
-  "lastUpdated": "2026-12-07T06:04:22Z",
-  "version": 51,
+  "updatedAt": "2026-12-07T10:23:14Z",
+  "lastUpdated": "2026-12-07T10:23:14Z",
+  "version": 52,
   "totalCategories": 30,
   "totalTests": 1243,
   "totalQuestions": 105213,
   "total_tests": 1243,
-  "updated_at": "2026-12-07T06:04:22Z",
+  "updated_at": "2026-12-07T10:23:14Z",
   "bundles": [
     {
       "bundle_id": "bundle_tgt_pgt_sst",
@@ -39359,6 +39385,6 @@
       "is_active": true
     }
   ],
-  "manifestVersion": 51,
+  "manifestVersion": 52,
   "total_questions": 105213
 }

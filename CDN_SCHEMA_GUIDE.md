@@ -204,6 +204,32 @@ Every category in `manifest.json` includes:
 ### Remote Config Protection
 `remote_config.active_play_product_id` must point to `"tier_179"` (All-Access Pass tier), ensuring global Pro passes do not undercut individual single-subject passes.
 
+### Server-Driven FREE / PRO & Coming Soon Controls
+The app defaults all unknown or unconfigured tests to **PRO** (`is_free: false`) and marks sparse categories as **Coming Soon** until papers are ready. Both behaviors are controlled dynamically via `remote_config` and per-category flags in `manifest.json`:
+
+```json
+{
+  "remote_config": {
+    "server_authoritative_free_flags": false,
+    "server_controlled_free_categories": [
+      "jee_main",
+      "jee_advanced",
+      "neet_ug",
+      "general_science",
+      "history_pyq_1990_2025"
+    ],
+    "free_test_ids": [],
+    "paid_test_ids": [],
+    "coming_soon_categories": ["ssc_gd", "ssc_chsl", "rrb_ntpc"],
+    "live_categories": [],
+    "auto_coming_soon_max_tests": 2
+  }
+}
+```
+
+- **FREE / PRO resolution priority:** `remote_config.paid_test_ids` (kill-switch) → `remote_config.free_test_ids` (allowlist) → `test.is_free` when `server_authoritative_free_flags == true`, `category.free_controlled_by_server == true`, `category_id in server_controlled_free_categories`, or `jee_*`/`neet_*` → legacy sample-hook fallback → `false` (PRO).
+- **Coming Soon resolution priority:** `category.coming_soon` (`true`/`false`) → `remote_config.live_categories` → `remote_config.coming_soon_categories` → `testCount <= auto_coming_soon_max_tests`. Categories with `coming_soon: true` may also define `coming_soon_note_en` and `coming_soon_note_hi`. When launching a Coming Soon exam with `>= 3` papers, remove `"coming_soon": true` (or set `"coming_soon": false`) and remove its ID from `coming_soon_categories`.
+
 ---
 
 ## 6. Server-Driven Exam Domains (`domains[]` & Category `domainId`)

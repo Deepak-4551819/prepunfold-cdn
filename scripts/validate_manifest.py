@@ -257,10 +257,45 @@ def validate():
         if not unlocks:
             errors.append(f"Bundle {bid} missing unlocks_categories")
 
-    # 6. Remote config active_play_product_id check
+    # 6. Remote config checks (billing + server-driven FREE/PRO & Coming Soon controls)
     active_prod = remote_config.get("active_play_product_id")
     if active_prod == "prepunfold_pro_49":
         errors.append("remote_config.active_play_product_id is still pointing to prepunfold_pro_49!")
+
+    if "server_authoritative_free_flags" in remote_config and not isinstance(remote_config["server_authoritative_free_flags"], bool):
+        errors.append("remote_config.server_authoritative_free_flags must be boolean")
+
+    sc_free_cats = remote_config.get("server_controlled_free_categories", [])
+    if not isinstance(sc_free_cats, list) or any(c not in cat_ids for c in sc_free_cats):
+        errors.append(f"remote_config.server_controlled_free_categories contains invalid category IDs: {sc_free_cats}")
+
+    free_ids = remote_config.get("free_test_ids", [])
+    paid_ids = remote_config.get("paid_test_ids", [])
+    if not isinstance(free_ids, list) or not isinstance(paid_ids, list):
+        errors.append("remote_config.free_test_ids and paid_test_ids must be lists")
+    elif set(free_ids) & set(paid_ids):
+        errors.append(f"Test IDs appear in both free_test_ids and paid_test_ids: {sorted(set(free_ids) & set(paid_ids))}")
+
+    cs_cats = remote_config.get("coming_soon_categories", [])
+    live_cats = remote_config.get("live_categories", [])
+    if not isinstance(cs_cats, list) or any(c not in cat_ids for c in cs_cats):
+        errors.append(f"remote_config.coming_soon_categories contains invalid category IDs: {cs_cats}")
+    if not isinstance(live_cats, list) or any(c not in cat_ids for c in live_cats):
+        errors.append(f"remote_config.live_categories contains invalid category IDs: {live_cats}")
+    if isinstance(cs_cats, list) and isinstance(live_cats, list) and (set(cs_cats) & set(live_cats)):
+        errors.append(f"Categories appear in both coming_soon_categories and live_categories: {sorted(set(cs_cats) & set(live_cats))}")
+
+    if "auto_coming_soon_max_tests" in remote_config:
+        max_t = remote_config["auto_coming_soon_max_tests"]
+        if not isinstance(max_t, int) or isinstance(max_t, bool) or max_t < 0:
+            errors.append(f"remote_config.auto_coming_soon_max_tests must be a non-negative integer, got: {max_t!r}")
+
+    for cat in categories:
+        cid = cat.get("id") or cat.get("categoryId")
+        if "coming_soon" in cat and cat["coming_soon"] is not None and not isinstance(cat["coming_soon"], bool):
+            errors.append(f"Category '{cid}' coming_soon must be boolean or null")
+        if "free_controlled_by_server" in cat and not isinstance(cat["free_controlled_by_server"], bool):
+            errors.append(f"Category '{cid}' free_controlled_by_server must be boolean")
 
     print("\n=== Validation Results ===")
     if errors:
