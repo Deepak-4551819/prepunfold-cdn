@@ -1,5 +1,5 @@
 {
-  "manifest_version": 52,
+  "manifest_version": 53,
   "remote_config": {
     "active_play_product_id": "tier_179",
     "strike_through_price": "₹499",
@@ -7,14 +7,8 @@
     "promo_title": "Unlock All Exams & Streams",
     "promo_subtitle": "Official PYQs + Pro Full Mocks + Sectional & Topic Tests • Detailed Explanations",
     "free_tests_unlocked_by_default": true,
-    "server_authoritative_free_flags": false,
-    "server_controlled_free_categories": [
-      "jee_main",
-      "jee_advanced",
-      "neet_ug",
-      "general_science",
-      "history_pyq_1990_2025"
-    ],
+    "server_authoritative_free_flags": true,
+    "server_controlled_free_categories": [],
     "free_test_ids": [],
     "paid_test_ids": [],
     "coming_soon_categories": [
@@ -2301,7 +2295,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_09_full_length_1.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_econ_mock_10_full_length_2",
@@ -2316,7 +2311,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_10_full_length_2.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_dsssb_pgt_2021",
@@ -2331,7 +2327,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_dsssb_pgt_2021.json",
       "totalQuestions": 168,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_econ_pyq_jssc_pgt_2018",
@@ -2346,7 +2343,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_jssc_pgt_2018.json",
       "totalQuestions": 139,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_econ_pyq_kvs_pgt_2017",
@@ -2361,7 +2359,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_kvs_pgt_2017.json",
       "totalQuestions": 90,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_kvs_pgt_2018",
@@ -2376,7 +2375,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_kvs_pgt_2018.json",
       "totalQuestions": 86,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_nvs_pgt_2022",
@@ -2391,7 +2391,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_nvs_pgt_2022.json",
       "totalQuestions": 138,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_rpsc_pgt_2022",
@@ -2406,7 +2407,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_rpsc_pgt_2022.json",
       "totalQuestions": 138,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_ukpsc_lect_2020",
@@ -2421,7 +2423,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_ukpsc_lect_2020.json",
       "totalQuestions": 148,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_pgt_2004",
@@ -2436,7 +2439,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_pgt_2004.json",
       "totalQuestions": 90,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_pgt_2005",
@@ -2451,7 +2455,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_pgt_2005.json",
       "totalQuestions": 96,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_pgt_2009",
@@ -2466,7 +2471,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_pgt_2009.json",
       "totalQuestions": 104,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_pgt_2011",
@@ -2481,7 +2487,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_pgt_2011.json",
       "totalQuestions": 107,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_pgt_2016",
@@ -2496,7 +2503,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_pgt_2016.json",
       "totalQuestions": 108,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_pgt_2021",
@@ -2511,7 +2519,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_pgt_2021.json",
       "totalQuestions": 111,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_tgt_2004",
@@ -2526,7 +2535,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_tgt_2004.json",
       "totalQuestions": 106,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_tgt_2005",
@@ -2541,7 +2551,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_tgt_2005.json",
       "totalQuestions": 54,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_tgt_2009",
@@ -2556,7 +2567,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_tgt_2009.json",
       "totalQuestions": 50,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_tgt_2011",
@@ -2571,7 +2583,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_tgt_2011.json",
       "totalQuestions": 53,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_tgt_2016",
@@ -2586,7 +2599,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_tgt_2016.json",
       "totalQuestions": 53,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_up_tgt_2021",
@@ -2601,7 +2615,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_up_tgt_2021.json",
       "totalQuestions": 54,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_pyq_uppsc_gic_2021",
@@ -2616,7 +2631,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/pyq/tgt_pgt_econ_pyq_uppsc_gic_2021.json",
       "totalQuestions": 152,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_01_microeconomics",
@@ -2632,7 +2648,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_01_microeconomics.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_econ_mock_02_macroeconomics",
@@ -2648,7 +2665,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_02_macroeconomics.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_03_money_banking",
@@ -2664,7 +2682,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_03_money_banking.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_04_public_finance",
@@ -2680,7 +2699,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_04_public_finance.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_05_international_trade",
@@ -2696,7 +2716,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_05_international_trade.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_06_growth_development",
@@ -2712,7 +2733,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_06_growth_development.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_07_indian_economy",
@@ -2728,7 +2750,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_07_indian_economy.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_08_statistics",
@@ -2744,7 +2767,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/sectional_tests/tgt_pgt_econ_mock_08_statistics.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch01_definition_and_nature",
@@ -2760,7 +2784,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch01_definition_and_nature.json",
       "totalQuestions": 141,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_econ_ch02_demand_analysis_elasticity",
@@ -2776,7 +2801,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch02_demand_analysis_elasticity.json",
       "totalQuestions": 284,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_econ_ch03_consumer_behaviour_indifference_curve",
@@ -2792,7 +2818,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch03_consumer_behaviour_indifference_curve.json",
       "totalQuestions": 369,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch04_production_function_cost_laws",
@@ -2808,7 +2835,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch04_production_function_cost_laws.json",
       "totalQuestions": 459,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch05_firm_equilibrium_market_structures",
@@ -2824,7 +2852,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch05_firm_equilibrium_market_structures.json",
       "totalQuestions": 558,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch06_distribution_profit_interest",
@@ -2840,7 +2869,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch06_distribution_profit_interest.json",
       "totalQuestions": 265,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch07_employment_multiplier_islm",
@@ -2856,7 +2886,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch07_employment_multiplier_islm.json",
       "totalQuestions": 429,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch08_trade_cycle",
@@ -2872,7 +2903,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch08_trade_cycle.json",
       "totalQuestions": 79,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch09_public_finance",
@@ -2888,7 +2920,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch09_public_finance.json",
       "totalQuestions": 71,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch10_private_public_goods",
@@ -2904,7 +2937,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch10_private_public_goods.json",
       "totalQuestions": 65,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch11_budget_fiscal_policy_economic_survey",
@@ -2920,7 +2954,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch11_budget_fiscal_policy_economic_survey.json",
       "totalQuestions": 406,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch12_taxation_tax_classification",
@@ -2936,7 +2971,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch12_taxation_tax_classification.json",
       "totalQuestions": 369,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch13_public_debt_finance_commission",
@@ -2952,7 +2988,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch13_public_debt_finance_commission.json",
       "totalQuestions": 121,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch14_value_of_money_measurement",
@@ -2968,7 +3005,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch14_value_of_money_measurement.json",
       "totalQuestions": 148,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch15_quantity_theory_of_money",
@@ -2984,7 +3022,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch15_quantity_theory_of_money.json",
       "totalQuestions": 187,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch16_inflation_phillips_curve",
@@ -3000,7 +3039,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch16_inflation_phillips_curve.json",
       "totalQuestions": 192,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch17_monetary_policy_banking",
@@ -3016,7 +3056,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch17_monetary_policy_banking.json",
       "totalQuestions": 424,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch18_monetary_institutions",
@@ -3032,7 +3073,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch18_monetary_institutions.json",
       "totalQuestions": 90,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch19_international_trade_terms_of_trade",
@@ -3048,7 +3090,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch19_international_trade_terms_of_trade.json",
       "totalQuestions": 348,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch20_exchange_rate_devaluation",
@@ -3064,7 +3107,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch20_exchange_rate_devaluation.json",
       "totalQuestions": 211,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch21_balance_of_payments",
@@ -3080,7 +3124,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch21_balance_of_payments.json",
       "totalQuestions": 159,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch22_international_economic_institutions",
@@ -3096,7 +3141,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch22_international_economic_institutions.json",
       "totalQuestions": 272,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch23_growth_development_five_year_plans",
@@ -3112,7 +3158,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch23_growth_development_five_year_plans.json",
       "totalQuestions": 520,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch24_growth_theories_welfare_economics",
@@ -3128,7 +3175,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch24_growth_theories_welfare_economics.json",
       "totalQuestions": 531,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch25_population_theory_policy",
@@ -3144,7 +3192,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch25_population_theory_policy.json",
       "totalQuestions": 177,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch26_national_income_accounting",
@@ -3160,7 +3209,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch26_national_income_accounting.json",
       "totalQuestions": 309,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch27_poverty_unemployment",
@@ -3176,7 +3226,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch27_poverty_unemployment.json",
       "totalQuestions": 173,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch28_agriculture_rural_development_food_security",
@@ -3192,7 +3243,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch28_agriculture_rural_development_food_security.json",
       "totalQuestions": 286,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch29_industrial_policy_msme",
@@ -3208,7 +3260,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch29_industrial_policy_msme.json",
       "totalQuestions": 164,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch30_statistics_central_tendency_correlation",
@@ -3224,7 +3277,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch30_statistics_central_tendency_correlation.json",
       "totalQuestions": 641,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_ch31_miscellaneous_applied_economics",
@@ -3240,7 +3294,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/topic_tests/tgt_pgt_econ_ch31_miscellaneous_applied_economics.json",
       "totalQuestions": 276,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "gate_ph_pyq_2026",
@@ -4503,8 +4558,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/sectional_tests/upsc_cse_geo_pyq_ias_special_2.json",
       "filePath": "tests/upsc/upsc_cse/sectional_tests/upsc_cse_geo_pyq_ias_special_2.json",
@@ -4597,8 +4652,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/ind_03_states_tribes/upsc_geo_ind_03_states_tribes.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/ind_03_states_tribes/upsc_geo_ind_03_states_tribes.json",
@@ -4629,8 +4684,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/ind_04_drainage_rivers/upsc_geo_ind_04_drainage_rivers.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/ind_04_drainage_rivers/upsc_geo_ind_04_drainage_rivers.json",
@@ -4661,8 +4716,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/ind_05_climate_monsoon/upsc_geo_ind_05_climate_monsoon.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/ind_05_climate_monsoon/upsc_geo_ind_05_climate_monsoon.json",
@@ -4693,8 +4748,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/ind_06_soils_vegetation_dams/upsc_geo_ind_06_soils_vegetation_dams.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/ind_06_soils_vegetation_dams/upsc_geo_ind_06_soils_vegetation_dams.json",
@@ -4725,8 +4780,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/ind_07_agriculture_crops/upsc_geo_ind_07_agriculture_crops.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/ind_07_agriculture_crops/upsc_geo_ind_07_agriculture_crops.json",
@@ -4757,8 +4812,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/ind_08_minerals_energy/upsc_geo_ind_08_minerals_energy.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/ind_08_minerals_energy/upsc_geo_ind_08_minerals_energy.json",
@@ -4789,8 +4844,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/ind_09_industries_transport/upsc_geo_ind_09_industries_transport.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/ind_09_industries_transport/upsc_geo_ind_09_industries_transport.json",
@@ -4853,8 +4908,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/world_02_geomorphology/upsc_geo_world_02_geomorphology.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/world_02_geomorphology/upsc_geo_world_02_geomorphology.json",
@@ -4885,8 +4940,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/world_03_political_straits_canals/upsc_geo_world_03_political_straits_canals.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/world_03_political_straits_canals/upsc_geo_world_03_political_straits_canals.json",
@@ -4917,8 +4972,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/world_04_oceanography_rivers/upsc_geo_world_04_oceanography_rivers.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/world_04_oceanography_rivers/upsc_geo_world_04_oceanography_rivers.json",
@@ -4949,8 +5004,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/world_05_climatology_biomes/upsc_geo_world_05_climatology_biomes.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/world_05_climatology_biomes/upsc_geo_world_05_climatology_biomes.json",
@@ -4981,8 +5036,8 @@
       "positiveMarks": 1.0,
       "negative_marks": 0.33,
       "negativeMarks": 0.33,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/upsc/upsc_cse/topic_tests/world_06_economic_resources/upsc_geo_world_06_economic_resources.json",
       "filePath": "tests/upsc/upsc_cse/topic_tests/world_06_economic_resources/upsc_geo_world_06_economic_resources.json",
@@ -10517,7 +10572,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_cgpsc_asst_prof_2016.json",
       "totalQuestions": 83,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_dsssb_pgt_2021_s1",
@@ -10532,7 +10588,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_dsssb_pgt_2021_s1.json",
       "totalQuestions": 150,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_dsssb_pgt_2021_s2",
@@ -10547,7 +10604,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_dsssb_pgt_2021_s2.json",
       "totalQuestions": 150,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_haryana_pgt_asst_2020",
@@ -10562,7 +10620,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_haryana_pgt_asst_2020.json",
       "totalQuestions": 120,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_mppsc_asst_prof_2018",
@@ -10577,7 +10636,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_mppsc_asst_prof_2018.json",
       "totalQuestions": 150,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_rpsc_lect_2020_p1",
@@ -10592,7 +10652,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_rpsc_lect_2020_p1.json",
       "totalQuestions": 141,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_rpsc_lect_2020_p2",
@@ -10607,7 +10668,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_rpsc_lect_2020_p2.json",
       "totalQuestions": 140,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_ugc_net_pol_sci_2021",
@@ -10622,7 +10684,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_ugc_net_pol_sci_2021.json",
       "totalQuestions": 120,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_uk_gic_asst_prof_2018",
@@ -10637,7 +10700,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_uk_gic_asst_prof_2018.json",
       "totalQuestions": 70,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_ukpsc_lect_2020",
@@ -10652,7 +10716,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_ukpsc_lect_2020.json",
       "totalQuestions": 150,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_lt_grade_2018",
@@ -10667,7 +10732,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_lt_grade_2018.json",
       "totalQuestions": 51,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_pgt_2000_2004",
@@ -10682,7 +10748,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_pgt_2000_2004.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_pgt_2010",
@@ -10697,7 +10764,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_pgt_2010.json",
       "totalQuestions": 65,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_pgt_2016",
@@ -10712,7 +10780,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_pgt_2016.json",
       "totalQuestions": 114,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_pgt_2021",
@@ -10727,7 +10796,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_pgt_2021.json",
       "totalQuestions": 121,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_tgt_2004_2010",
@@ -10742,7 +10812,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_tgt_2004_2010.json",
       "totalQuestions": 90,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_tgt_2016",
@@ -10757,7 +10828,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_tgt_2016.json",
       "totalQuestions": 53,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_up_tgt_2021",
@@ -10772,7 +10844,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_up_tgt_2021.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_pyq_uppsc_gdc_2021",
@@ -10787,7 +10860,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_uppsc_gdc_2021.json",
       "totalQuestions": 86,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_pyq_uppsc_gic_2021",
@@ -10802,7 +10876,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/pyq/tgt_pgt_civics_pyq_uppsc_gic_2021.json",
       "totalQuestions": 76,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_01_political_theory",
@@ -10817,7 +10892,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_01_political_theory.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_mock_02_sovereignty_rights",
@@ -10832,7 +10908,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_02_sovereignty_rights.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_03_political_ideologies",
@@ -10847,7 +10924,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_03_political_ideologies.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_04_comparative_politics",
@@ -10862,7 +10940,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_04_comparative_politics.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_05_western_thinkers",
@@ -10877,7 +10956,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_05_western_thinkers.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_06_indian_thinkers",
@@ -10892,7 +10972,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_06_indian_thinkers.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_07_indian_constitution",
@@ -10907,7 +10988,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_07_indian_constitution.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_08_union_state_govt",
@@ -10922,7 +11004,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_08_union_state_govt.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_09_public_admin",
@@ -10937,7 +11020,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_09_public_admin.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_mock_10_international_relations",
@@ -10952,7 +11036,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/sectional_tests/tgt_pgt_civics_mock_10_international_relations.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "current_affairs_2024_grand_mock_01",
@@ -11005,8 +11090,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/current_affairs/full_mocks/current_affairs_2024_grand_mock_02.json",
       "filePath": "tests/current_affairs/full_mocks/current_affairs_2024_grand_mock_02.json",
@@ -11095,8 +11180,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/current_affairs/sectional_tests/current_affairs_2024_environment_ecology.json",
       "filePath": "tests/current_affairs/sectional_tests/current_affairs_2024_environment_ecology.json",
@@ -11125,8 +11210,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/current_affairs/sectional_tests/current_affairs_2024_international_summits.json",
       "filePath": "tests/current_affairs/sectional_tests/current_affairs_2024_international_summits.json",
@@ -11155,8 +11240,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/current_affairs/sectional_tests/current_affairs_2024_national_schemes.json",
       "filePath": "tests/current_affairs/sectional_tests/current_affairs_2024_national_schemes.json",
@@ -11185,8 +11270,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/current_affairs/sectional_tests/current_affairs_2024_reports_indices.json",
       "filePath": "tests/current_affairs/sectional_tests/current_affairs_2024_reports_indices.json",
@@ -11215,8 +11300,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/current_affairs/sectional_tests/current_affairs_2024_science_defence_space.json",
       "filePath": "tests/current_affairs/sectional_tests/current_affairs_2024_science_defence_space.json",
@@ -11245,8 +11330,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/current_affairs/sectional_tests/current_affairs_2024_sports_olympics.json",
       "filePath": "tests/current_affairs/sectional_tests/current_affairs_2024_sports_olympics.json",
@@ -11268,7 +11353,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch01_varnamala.json",
       "totalQuestions": 147,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_tet_hindi_ch02_vakya_rachana_shuddhi",
@@ -11284,7 +11370,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch02_vakya_rachana_shuddhi.json",
       "totalQuestions": 77,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_tet_hindi_ch03_shabd_bhed_vilom_paryay",
@@ -11300,7 +11387,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch03_shabd_bhed_vilom_paryay.json",
       "totalQuestions": 142,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch04_sangya_sarvanam_kriya_visheshana",
@@ -11316,7 +11404,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch04_sangya_sarvanam_kriya_visheshana.json",
       "totalQuestions": 109,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch05_ling_vachan_karak_kaal_vachya",
@@ -11332,7 +11421,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch05_ling_vachan_karak_kaal_vachya.json",
       "totalQuestions": 40,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch06_upsarg_pratyay",
@@ -11348,7 +11438,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch06_upsarg_pratyay.json",
       "totalQuestions": 43,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch07_sandhi_samas",
@@ -11364,7 +11455,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch07_sandhi_samas.json",
       "totalQuestions": 90,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch08_lokokti_muhavare",
@@ -11380,7 +11472,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch08_lokokti_muhavare.json",
       "totalQuestions": 55,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch09_ras_chhand_alankar",
@@ -11396,7 +11489,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch09_ras_chhand_alankar.json",
       "totalQuestions": 56,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch10_kavi_lekhak_rachnaye",
@@ -11412,7 +11506,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch10_kavi_lekhak_rachnaye.json",
       "totalQuestions": 92,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch11_hindi_vividh",
@@ -11428,7 +11523,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch11_hindi_vividh.json",
       "totalQuestions": 77,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch12_bhasha_adhigam_arjan",
@@ -11444,7 +11540,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch12_bhasha_adhigam_arjan.json",
       "totalQuestions": 277,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch13_bhasha_adhyapan_siddhant",
@@ -11460,7 +11557,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch13_bhasha_adhyapan_siddhant.json",
       "totalQuestions": 202,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch14_bhasha_karya_sunna_bolna",
@@ -11476,7 +11574,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch14_bhasha_karya_sunna_bolna.json",
       "totalQuestions": 123,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch15_vichar_sampreshan",
@@ -11492,7 +11591,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch15_vichar_sampreshan.json",
       "totalQuestions": 182,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch16_bhasha_kaushal",
@@ -11508,7 +11608,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch16_bhasha_kaushal.json",
       "totalQuestions": 178,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch17_bodhgamayata_mulyankan",
@@ -11524,7 +11625,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch17_bodhgamayata_mulyankan.json",
       "totalQuestions": 300,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch18_adhyapan_adhigam_samagri",
@@ -11540,7 +11642,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch18_adhyapan_adhigam_samagri.json",
       "totalQuestions": 310,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch19_upcharatmak_adhyapan",
@@ -11556,7 +11659,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch19_upcharatmak_adhyapan.json",
       "totalQuestions": 91,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch20_bhasha_shikshan_vividh",
@@ -11572,7 +11676,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch20_bhasha_shikshan_vividh.json",
       "totalQuestions": 62,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_tet_hindi_ch21_apatith_anuchhed",
@@ -11588,7 +11693,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/topic_tests/ctet_tet_hindi_ch21_apatith_anuchhed.json",
       "totalQuestions": 700,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch01_varnamala",
@@ -11604,7 +11710,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch01_varnamala.json",
       "totalQuestions": 37,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_hindi_ch02_vartani_vakya_shuddhi",
@@ -11620,7 +11727,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch02_vartani_vakya_shuddhi.json",
       "totalQuestions": 194,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_hindi_ch03_sangya",
@@ -11636,7 +11744,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch03_sangya.json",
       "totalQuestions": 55,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch04_sarvanam",
@@ -11652,7 +11761,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch04_sarvanam.json",
       "totalQuestions": 27,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch05_visheshana",
@@ -11668,7 +11778,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch05_visheshana.json",
       "totalQuestions": 57,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch06_kriya",
@@ -11684,7 +11795,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch06_kriya.json",
       "totalQuestions": 24,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch07_ling_vachan",
@@ -11700,7 +11812,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch07_ling_vachan.json",
       "totalQuestions": 132,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch08_kaal_vachya",
@@ -11716,7 +11829,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch08_kaal_vachya.json",
       "totalQuestions": 19,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch09_karak",
@@ -11732,7 +11846,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch09_karak.json",
       "totalQuestions": 48,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch10_tadbhava_tatsam_utpatti",
@@ -11748,7 +11863,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch10_tadbhava_tatsam_utpatti.json",
       "totalQuestions": 55,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch11_upsarg_pratyay",
@@ -11764,7 +11880,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch11_upsarg_pratyay.json",
       "totalQuestions": 40,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch12_vilom_shabd",
@@ -11780,7 +11897,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch12_vilom_shabd.json",
       "totalQuestions": 153,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch13_paryayvachi_samanarthi",
@@ -11796,7 +11914,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch13_paryayvachi_samanarthi.json",
       "totalQuestions": 162,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch14_vakyansh_ek_shabd",
@@ -11812,7 +11931,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch14_vakyansh_ek_shabd.json",
       "totalQuestions": 84,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch15_rikt_sthan",
@@ -11828,7 +11948,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch15_rikt_sthan.json",
       "totalQuestions": 126,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch16_vakya_rachana_bhed",
@@ -11844,7 +11965,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch16_vakya_rachana_bhed.json",
       "totalQuestions": 3,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch17_sandhi",
@@ -11860,7 +11982,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch17_sandhi.json",
       "totalQuestions": 112,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch18_samas",
@@ -11876,7 +11999,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch18_samas.json",
       "totalQuestions": 59,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch19_vyavasthit_vakya_kram",
@@ -11892,7 +12016,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch19_vyavasthit_vakya_kram.json",
       "totalQuestions": 13,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch20_ras_chhand_alankar",
@@ -11908,7 +12033,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch20_ras_chhand_alankar.json",
       "totalQuestions": 10,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch21_muhavare_lokoktiya",
@@ -11924,7 +12050,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch21_muhavare_lokoktiya.json",
       "totalQuestions": 172,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch22_apatith_gadyansh",
@@ -11940,7 +12067,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch22_apatith_gadyansh.json",
       "totalQuestions": 360,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch23_hindi_bhasha_sahitya",
@@ -11956,7 +12084,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch23_hindi_bhasha_sahitya.json",
       "totalQuestions": 43,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch24_rachna_rachnakar",
@@ -11972,7 +12101,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch24_rachna_rachnakar.json",
       "totalQuestions": 47,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_hindi_ch25_vividh",
@@ -11988,7 +12118,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/topic_tests/emrs_hindi_ch25_vividh.json",
       "totalQuestions": 143,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "jam_ph_pyq_2022",
@@ -14289,8 +14420,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch04_jain_buddha_mahajanapada.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch04_jain_buddha_mahajanapada.json",
@@ -14321,8 +14452,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch05_mauryan_post_mauryan.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch05_mauryan_post_mauryan.json",
@@ -14353,8 +14484,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch06_gupta_post_gupta.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch06_gupta_post_gupta.json",
@@ -14385,8 +14516,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch07_chola_period.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch07_chola_period.json",
@@ -14417,8 +14548,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch08_foreign_invasions.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch08_foreign_invasions.json",
@@ -14449,8 +14580,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch09_ancient_misc.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch09_ancient_misc.json",
@@ -14481,8 +14612,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch10_delhi_sultanate.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch10_delhi_sultanate.json",
@@ -14513,8 +14644,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch11_mughal_empire.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch11_mughal_empire.json",
@@ -14545,8 +14676,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch12_bahmani_vijayanagara_maratha.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch12_bahmani_vijayanagara_maratha.json",
@@ -14577,8 +14708,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch13_medieval_culture.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch13_medieval_culture.json",
@@ -14609,8 +14740,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch14_medieval_society_economy.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch14_medieval_society_economy.json",
@@ -14641,8 +14772,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch15_medieval_misc.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch15_medieval_misc.json",
@@ -14673,8 +14804,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch16_east_india_company.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch16_east_india_company.json",
@@ -14705,8 +14836,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch17_modern_agriculture_trade.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch17_modern_agriculture_trade.json",
@@ -14737,8 +14868,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch18_modern_education_constitution.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch18_modern_education_constitution.json",
@@ -14769,8 +14900,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch19_revolt_1857.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch19_revolt_1857.json",
@@ -14801,8 +14932,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch20_19th_century_renaissance.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch20_19th_century_renaissance.json",
@@ -14833,8 +14964,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch21_national_movement.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch21_national_movement.json",
@@ -14865,8 +14996,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch22_gandhi_tilak_gokhale_bose.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch22_gandhi_tilak_gokhale_bose.json",
@@ -14897,8 +15028,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch23_independence.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch23_independence.json",
@@ -14929,8 +15060,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch24_post_independence.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch24_post_independence.json",
@@ -14961,8 +15092,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch25_governors_viceroys.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch25_governors_viceroys.json",
@@ -14995,8 +15126,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch26_peasant_tribal.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch26_peasant_tribal.json",
@@ -15027,8 +15158,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch27_revolutionary.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch27_revolutionary.json",
@@ -15059,8 +15190,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch28_modern_misc.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch28_modern_misc.json",
@@ -15091,8 +15222,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch29_research.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch29_research.json",
@@ -15123,8 +15254,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch30_world_history.json",
       "filePath": "tests/teaching/tgt_pgt_history/topic_tests/tgt_pgt_hist_ch30_world_history.json",
@@ -15539,8 +15670,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch03_lithosphere.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch03_lithosphere.json",
@@ -15571,8 +15702,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch04_atmosphere.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch04_atmosphere.json",
@@ -15603,8 +15734,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch05_hydrosphere.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch05_hydrosphere.json",
@@ -15635,8 +15766,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch06_biosphere.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch06_biosphere.json",
@@ -15667,8 +15798,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch07_human_settlement_geography.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch07_human_settlement_geography.json",
@@ -15699,8 +15830,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch08_economic_geography.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch08_economic_geography.json",
@@ -15731,8 +15862,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch09_indian_geography.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch09_indian_geography.json",
@@ -15763,8 +15894,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.0,
       "negativeMarks": 0.0,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch10_miscellaneous.json",
       "filePath": "tests/teaching/tgt_pgt_geography/topic_tests/tgt_pgt_geo_ch10_miscellaneous.json",
@@ -15785,7 +15916,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_11_full_length_3.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_12_full_length_4",
@@ -15800,7 +15932,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_12_full_length_4.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_13_full_length_5",
@@ -15815,7 +15948,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_13_full_length_5.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_14_full_length_6",
@@ -15830,7 +15964,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_14_full_length_6.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_15_full_length_7",
@@ -15845,7 +15980,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_15_full_length_7.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_16_full_length_8",
@@ -15860,7 +15996,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_16_full_length_8.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_17_full_length_9",
@@ -15875,7 +16012,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_17_full_length_9.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_econ_mock_18_full_length_10",
@@ -15890,7 +16028,8 @@
       "category_id": "tgt_pgt_economics",
       "filePath": "tests/teaching/tgt_pgt_economics/full_mocks/tgt_pgt_econ_mock_18_full_length_10.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_01",
@@ -15905,7 +16044,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_01.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_02",
@@ -15920,7 +16060,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_02.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_03",
@@ -15935,7 +16076,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_03.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_04",
@@ -15950,7 +16092,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_04.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_05",
@@ -15965,7 +16108,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_05.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_06",
@@ -15980,7 +16124,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_06.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_07",
@@ -15995,7 +16140,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_07.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_08",
@@ -16010,7 +16156,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_08.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_09",
@@ -16025,7 +16172,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_09.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_full_mock_10",
@@ -16040,7 +16188,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/full_mocks/tgt_pgt_civics_full_mock_10.json",
       "totalQuestions": 125,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_01_nature_state_origin",
@@ -16056,7 +16205,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_01_nature_state_origin.json",
       "totalQuestions": 236,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_topic_02_rights_liberty_sovereignty",
@@ -16072,7 +16222,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_02_rights_liberty_sovereignty.json",
       "totalQuestions": 469,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_03_ideologies_democracy",
@@ -16088,7 +16239,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_03_ideologies_democracy.json",
       "totalQuestions": 696,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_04_comparative_constitution_govt",
@@ -16104,7 +16256,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_04_comparative_constitution_govt.json",
       "totalQuestions": 381,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_topic_05_organs_elections_parties",
@@ -16120,7 +16273,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_05_organs_elections_parties.json",
       "totalQuestions": 286,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_06_western_political_thinkers",
@@ -16136,7 +16290,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_06_western_political_thinkers.json",
       "totalQuestions": 629,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_topic_07_indian_political_thinkers",
@@ -16152,7 +16307,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_07_indian_political_thinkers.json",
       "totalQuestions": 295,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_08_freedom_constitution_rights",
@@ -16168,7 +16324,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_08_freedom_constitution_rights.json",
       "totalQuestions": 602,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_topic_09_federalism_union_govt",
@@ -16184,7 +16341,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_09_federalism_union_govt.json",
       "totalQuestions": 681,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_10_state_govt_politics_parties",
@@ -16200,7 +16358,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_10_state_govt_politics_parties.json",
       "totalQuestions": 245,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_11_commissions_local_govt",
@@ -16216,7 +16375,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_11_commissions_local_govt.json",
       "totalQuestions": 363,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_civics_topic_12_public_indian_admin",
@@ -16232,7 +16392,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_12_public_indian_admin.json",
       "totalQuestions": 376,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_topic_13_foreign_policy_ir",
@@ -16248,7 +16409,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_13_foreign_policy_ir.json",
       "totalQuestions": 532,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_civics_topic_14_intl_organizations",
@@ -16264,7 +16426,8 @@
       "category_id": "tgt_pgt_civics",
       "filePath": "tests/teaching/tgt_pgt_civics/topic_tests/tgt_pgt_civics_topic_14_intl_organizations.json",
       "totalQuestions": 262,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_01",
@@ -16279,7 +16442,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_01.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_02",
@@ -16294,7 +16458,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_02.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_03",
@@ -16309,7 +16474,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_03.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_04",
@@ -16324,7 +16490,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_04.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_05",
@@ -16339,7 +16506,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_05.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_06",
@@ -16354,7 +16522,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_06.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_07",
@@ -16369,7 +16538,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_07.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_08",
@@ -16384,7 +16554,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_08.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_09",
@@ -16399,7 +16570,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_09.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_full_mock_10",
@@ -16414,7 +16586,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/full_mocks/tgt_pgt_ncert_economics_full_mock_10.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_dsssb_pgt_2018_03_07_2018_male_eco",
@@ -16429,7 +16602,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_dsssb_pgt_2018_03_07_2018_male_eco.json",
       "totalQuestions": 325,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_kvs_pgt_2018_economic",
@@ -16444,7 +16618,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_kvs_pgt_2018_economic.json",
       "totalQuestions": 173,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_dsssb_pgt_economic_17_07_2021_shift_ii",
@@ -16459,7 +16634,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_dsssb_pgt_economic_17_07_2021_shift_ii.json",
       "totalQuestions": 165,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_dsssb_pgt_2015_economic",
@@ -16474,7 +16650,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_dsssb_pgt_2015_economic.json",
       "totalQuestions": 147,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_kvs_ldce_pgt_2022_economic",
@@ -16489,7 +16666,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_kvs_ldce_pgt_2022_economic.json",
       "totalQuestions": 81,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_dsssb_pgt_2014_economic",
@@ -16504,7 +16682,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_dsssb_pgt_2014_economic.json",
       "totalQuestions": 80,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_bpsc_tre_3_0_exam_2024_11_12",
@@ -16519,7 +16698,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_bpsc_tre_3_0_exam_2024_11_12.json",
       "totalQuestions": 70,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_kvs_pgt_2023_economic_23_02_2023_shift_i",
@@ -16534,7 +16714,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_kvs_pgt_2023_economic_23_02_2023_shift_i.json",
       "totalQuestions": 67,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_bpsc_school_teacher_2023_economic",
@@ -16549,7 +16730,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_bpsc_school_teacher_2023_economic.json",
       "totalQuestions": 64,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_pyq_emrs_pgt_exam_2023",
@@ -16564,7 +16746,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/pyq/tgt_pgt_ncert_economics_pyq_emrs_pgt_exam_2023.json",
       "totalQuestions": 59,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_sectional_01_ncert_class_9_10",
@@ -16579,7 +16762,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/sectional_tests/tgt_pgt_ncert_economics_sectional_01_ncert_class_9_10.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_economics_sectional_02_ncert_class_11",
@@ -16594,7 +16778,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/sectional_tests/tgt_pgt_ncert_economics_sectional_02_ncert_class_11.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_economics_sectional_03_ncert_class_12_micro",
@@ -16609,7 +16794,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/sectional_tests/tgt_pgt_ncert_economics_sectional_03_ncert_class_12_micro.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_economics_sectional_04_ncert_class_12_macro",
@@ -16624,7 +16810,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/sectional_tests/tgt_pgt_ncert_economics_sectional_04_ncert_class_12_macro.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_eco_01_class9_economics",
@@ -16640,7 +16827,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_01_class9_economics.json",
       "totalQuestions": 107,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ncert_eco_02_class10_development",
@@ -16656,7 +16844,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_02_class10_development.json",
       "totalQuestions": 220,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ncert_eco_03_class11_ied_p1",
@@ -16672,7 +16861,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_03_class11_ied_p1.json",
       "totalQuestions": 178,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_eco_04_class11_ied_p2",
@@ -16688,7 +16878,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_04_class11_ied_p2.json",
       "totalQuestions": 230,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_eco_05_class11_statistics",
@@ -16704,7 +16895,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_05_class11_statistics.json",
       "totalQuestions": 205,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_eco_06_class12_micro_consumer",
@@ -16720,7 +16912,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_06_class12_micro_consumer.json",
       "totalQuestions": 162,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_eco_07_class12_micro_prod_market",
@@ -16736,7 +16929,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_07_class12_micro_prod_market.json",
       "totalQuestions": 223,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_eco_08_class12_macro_ni_money",
@@ -16752,7 +16946,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_08_class12_macro_ni_money.json",
       "totalQuestions": 250,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_eco_09_class12_macro_income_budget_open",
@@ -16768,7 +16963,8 @@
       "category_id": "tgt_pgt_ncert_economics",
       "filePath": "tests/teaching/tgt_pgt_ncert_economics/topic_tests/ncert_eco_09_class12_macro_income_budget_open.json",
       "totalQuestions": 245,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_01",
@@ -16783,7 +16979,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_01.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_02",
@@ -16798,7 +16995,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_02.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_03",
@@ -16813,7 +17011,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_03.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_04",
@@ -16828,7 +17027,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_04.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_05",
@@ -16843,7 +17043,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_05.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_06",
@@ -16858,7 +17059,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_06.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_07",
@@ -16873,7 +17075,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_07.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_08",
@@ -16888,7 +17091,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_08.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_09",
@@ -16903,7 +17107,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_09.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_full_mock_10",
@@ -16918,7 +17123,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/full_mocks/ctet_state_tet_hindi_full_mock_10.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_i_v_07_07_2024",
@@ -16933,7 +17139,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_i_v_07_07_2024.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_i_v_14_12_2024",
@@ -16948,7 +17155,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_i_v_14_12_2024.json",
       "totalQuestions": 59,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_i_v_21_01_2024",
@@ -16963,7 +17171,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_i_v_21_01_2024.json",
       "totalQuestions": 59,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_vi_viii_14_12_2024",
@@ -16978,7 +17187,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_vi_viii_14_12_2024.json",
       "totalQuestions": 59,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_vi_viii_15_12_2024",
@@ -16993,7 +17203,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_vi_viii_15_12_2024.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_vi_viii_20_08_2023",
@@ -17008,7 +17219,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_vi_viii_20_08_2023.json",
       "totalQuestions": 55,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_vi_viii_21_01_2024",
@@ -17023,7 +17235,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_vi_viii_21_01_2024.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_vi_viii_31_12_2021",
@@ -17038,7 +17251,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_vi_viii_31_12_2021.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_c_tet_2020_vi_viii_31_01_2021",
@@ -17053,7 +17267,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_c_tet_2020_vi_viii_31_01_2021.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_ctet_i_v_01_01_2022",
@@ -17068,7 +17283,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_ctet_i_v_01_01_2022.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_ctet_i_v_04_01_2022",
@@ -17083,7 +17299,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_ctet_i_v_04_01_2022.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_ctet_i_v_06_01_2022",
@@ -17098,7 +17315,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_ctet_i_v_06_01_2022.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_ctet_i_v_07_01_2022",
@@ -17113,7 +17331,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_ctet_i_v_07_01_2022.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_ctet_i_v_08_01_2022",
@@ -17128,7 +17347,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_ctet_i_v_08_01_2022.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_pyq_ctet_i_v_10_01_2022",
@@ -17143,7 +17363,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/pyq/ctet_state_tet_hindi_pyq_ctet_i_v_10_01_2022.json",
       "totalQuestions": 60,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_sectional_01_grammar_lit_1",
@@ -17158,7 +17379,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/sectional_tests/ctet_state_tet_hindi_sectional_01_grammar_lit_1.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_state_tet_hindi_sectional_02_grammar_lit_2",
@@ -17173,7 +17395,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/sectional_tests/ctet_state_tet_hindi_sectional_02_grammar_lit_2.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ctet_state_tet_hindi_sectional_03_pedagogy_1",
@@ -17188,7 +17411,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/sectional_tests/ctet_state_tet_hindi_sectional_03_pedagogy_1.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_sectional_04_pedagogy_2",
@@ -17203,7 +17427,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/sectional_tests/ctet_state_tet_hindi_sectional_04_pedagogy_2.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_sectional_05_pedagogy_3",
@@ -17218,7 +17443,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/sectional_tests/ctet_state_tet_hindi_sectional_05_pedagogy_3.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ctet_state_tet_hindi_sectional_06_comprehension_1",
@@ -17233,7 +17459,8 @@
       "category_id": "ctet_state_tet_hindi",
       "filePath": "tests/teaching/ctet_state_tet_hindi/sectional_tests/ctet_state_tet_hindi_sectional_06_comprehension_1.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_01",
@@ -17248,7 +17475,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_01.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_general_hindi_full_mock_02",
@@ -17263,7 +17491,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_02.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_general_hindi_full_mock_03",
@@ -17278,7 +17507,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_03.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_04",
@@ -17293,7 +17523,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_04.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_05",
@@ -17308,7 +17539,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_05.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_06",
@@ -17323,7 +17555,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_06.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_07",
@@ -17338,7 +17571,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_07.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_08",
@@ -17353,7 +17587,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_08.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_09",
@@ -17368,7 +17603,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_09.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_full_mock_10",
@@ -17383,7 +17619,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/full_mocks/emrs_general_hindi_full_mock_10.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_dsssb_grade_iv_exam_17_09_2017",
@@ -17398,7 +17635,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_dsssb_grade_iv_exam_17_09_2017.json",
       "totalQuestions": 27,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_general_hindi_pyq_dsssb_dass_grade_ii_tier_i_25_06_2017",
@@ -17413,7 +17651,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_dsssb_dass_grade_ii_tier_i_25_06_2017.json",
       "totalQuestions": 28,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_general_hindi_pyq_nvs_pgt_18_09_2019_shift_i",
@@ -17428,7 +17667,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_nvs_pgt_18_09_2019_shift_i.json",
       "totalQuestions": 37,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_dsssb_steno_grade_iii_11_06_2017",
@@ -17443,7 +17683,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_dsssb_steno_grade_iii_11_06_2017.json",
       "totalQuestions": 26,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_dsssb_ldc_30_08_2015",
@@ -17458,7 +17699,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_dsssb_ldc_30_08_2015.json",
       "totalQuestions": 33,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_dsssb_22_06_2014",
@@ -17473,7 +17715,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_dsssb_22_06_2014.json",
       "totalQuestions": 34,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_nvs_pgt_17_09_2019_shift_ii",
@@ -17488,7 +17731,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_nvs_pgt_17_09_2019_shift_ii.json",
       "totalQuestions": 34,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_dsssb_16_11_2014",
@@ -17503,7 +17747,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_dsssb_16_11_2014.json",
       "totalQuestions": 26,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_nvs_pgt_19_09_2019_shift_i",
@@ -17518,7 +17763,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_nvs_pgt_19_09_2019_shift_i.json",
       "totalQuestions": 29,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_kvs_prt_28_02_2023_shift_ii",
@@ -17533,7 +17779,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_kvs_prt_28_02_2023_shift_ii.json",
       "totalQuestions": 28,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_dsssb_forest_gaurd_exam_28_09_2014",
@@ -17548,7 +17795,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_dsssb_forest_gaurd_exam_28_09_2014.json",
       "totalQuestions": 27,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_pyq_kvs_prt_11_0_2023_shift_i",
@@ -17563,7 +17811,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/pyq/emrs_general_hindi_pyq_kvs_prt_11_0_2023_shift_i.json",
       "totalQuestions": 27,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_sectional_01_grammar_1",
@@ -17578,7 +17827,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/sectional_tests/emrs_general_hindi_sectional_01_grammar_1.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_general_hindi_sectional_02_grammar_2",
@@ -17593,7 +17843,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/sectional_tests/emrs_general_hindi_sectional_02_grammar_2.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "emrs_general_hindi_sectional_03_vocab_1",
@@ -17608,7 +17859,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/sectional_tests/emrs_general_hindi_sectional_03_vocab_1.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_sectional_04_vocab_2",
@@ -17623,7 +17875,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/sectional_tests/emrs_general_hindi_sectional_04_vocab_2.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_sectional_05_lit_comp_1",
@@ -17638,7 +17891,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/sectional_tests/emrs_general_hindi_sectional_05_lit_comp_1.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "emrs_general_hindi_sectional_06_lit_comp_2",
@@ -17653,7 +17907,8 @@
       "category_id": "emrs_general_hindi",
       "filePath": "tests/teaching/emrs_general_hindi/sectional_tests/emrs_general_hindi_sectional_06_lit_comp_2.json",
       "totalQuestions": 30,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_01",
@@ -17668,7 +17923,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_01.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_02",
@@ -17683,7 +17939,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_02.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_03",
@@ -17698,7 +17955,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_03.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_04",
@@ -17713,7 +17971,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_04.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_05",
@@ -17728,7 +17987,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_05.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_06",
@@ -17743,7 +18003,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_06.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_07",
@@ -17758,7 +18019,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_07.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_08",
@@ -17773,7 +18035,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_08.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_09",
@@ -17788,7 +18051,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_09.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_full_mock_10",
@@ -17803,7 +18067,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/full_mocks/tgt_pgt_ncert_history_full_mock_10.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_dsssb_pgt_2018_05_07_2018_shift_i_male_history",
@@ -17818,7 +18083,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_dsssb_pgt_2018_05_07_2018_shift_i_male_history.json",
       "totalQuestions": 151,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_dsssb_pgt_2018_05_07_2018_shift_ii_male_history",
@@ -17833,7 +18099,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_dsssb_pgt_2018_05_07_2018_shift_ii_male_history.json",
       "totalQuestions": 147,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_dsssb_pgt_2015_tier_ii_history",
@@ -17848,7 +18115,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_dsssb_pgt_2015_tier_ii_history.json",
       "totalQuestions": 124,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_kvs_ldce_pgt_2022_history",
@@ -17863,7 +18131,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_kvs_ldce_pgt_2022_history.json",
       "totalQuestions": 102,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_dsssb_pgt_2018_27_07_2018_shift_i_female_history",
@@ -17878,7 +18147,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_dsssb_pgt_2018_27_07_2018_shift_i_female_history.json",
       "totalQuestions": 107,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_dsssb_pgt_2014_history",
@@ -17893,7 +18163,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_dsssb_pgt_2014_history.json",
       "totalQuestions": 73,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_kvs_history_2018",
@@ -17908,7 +18179,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_kvs_history_2018.json",
       "totalQuestions": 73,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_dsssb_pgt_2021_10_07_2021_male_history",
@@ -17923,7 +18195,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_dsssb_pgt_2021_10_07_2021_male_history.json",
       "totalQuestions": 73,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_bpsc_tre_3_0_exam_2024_11_12",
@@ -17938,7 +18211,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_bpsc_tre_3_0_exam_2024_11_12.json",
       "totalQuestions": 71,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_pyq_dsssb_pgt_2021_28_06_2021_female_history",
@@ -17953,7 +18227,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/pyq/tgt_pgt_ncert_history_pyq_dsssb_pgt_2021_28_06_2021_female_history.json",
       "totalQuestions": 71,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_sectional_01_ncert_class_6_8",
@@ -17968,7 +18243,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/sectional_tests/tgt_pgt_ncert_history_sectional_01_ncert_class_6_8.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_history_sectional_02_ncert_class_9_10",
@@ -17983,7 +18259,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/sectional_tests/tgt_pgt_ncert_history_sectional_02_ncert_class_9_10.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "tgt_pgt_ncert_history_sectional_03_ncert_class_11",
@@ -17998,7 +18275,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/sectional_tests/tgt_pgt_ncert_history_sectional_03_ncert_class_11.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "tgt_pgt_ncert_history_sectional_04_ncert_class_12",
@@ -18013,7 +18291,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/sectional_tests/tgt_pgt_ncert_history_sectional_04_ncert_class_12.json",
       "totalQuestions": 100,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_01_class6_ancient",
@@ -18029,7 +18308,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_01_class6_ancient.json",
       "totalQuestions": 172,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ncert_hist_02_class7_medieval",
@@ -18045,7 +18325,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_02_class7_medieval.json",
       "totalQuestions": 215,
-      "version": 49
+      "version": 49,
+      "isFree": true
     },
     {
       "test_id": "ncert_hist_03_class8_modern_p1",
@@ -18061,7 +18342,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_03_class8_modern_p1.json",
       "totalQuestions": 207,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_04_class8_national_movement",
@@ -18077,7 +18359,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_04_class8_national_movement.json",
       "totalQuestions": 194,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_05_class9_world",
@@ -18093,7 +18376,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_05_class9_world.json",
       "totalQuestions": 309,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_06_class10_modern_world",
@@ -18109,7 +18393,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_06_class10_modern_world.json",
       "totalQuestions": 154,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_07_class11_world_themes",
@@ -18125,7 +18410,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_07_class11_world_themes.json",
       "totalQuestions": 363,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_08_class12_part1_ancient",
@@ -18141,7 +18427,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_08_class12_part1_ancient.json",
       "totalQuestions": 231,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_09_class12_part2_medieval",
@@ -18157,7 +18444,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_09_class12_part2_medieval.json",
       "totalQuestions": 142,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "ncert_hist_10_class12_part3_modern",
@@ -18173,7 +18461,8 @@
       "category_id": "tgt_pgt_ncert_history",
       "filePath": "tests/teaching/tgt_pgt_ncert_history/topic_tests/ncert_hist_10_class12_part3_modern.json",
       "totalQuestions": 239,
-      "version": 49
+      "version": 49,
+      "isFree": false
     },
     {
       "test_id": "judiciary_pyq_full_mock_01",
@@ -38183,8 +38472,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2018_csat.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2018_csat.json",
@@ -38218,8 +38507,8 @@
       "positiveMarks": 1.33,
       "negative_marks": 0.44,
       "negativeMarks": 0.44,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2018_gs1.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2018_gs1.json",
@@ -38253,8 +38542,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2019_csat.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2019_csat.json",
@@ -38288,8 +38577,8 @@
       "positiveMarks": 1.33,
       "negative_marks": 0.44,
       "negativeMarks": 0.44,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2019_gs1.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2019_gs1.json",
@@ -38323,8 +38612,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2020_csat.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2020_csat.json",
@@ -38358,8 +38647,8 @@
       "positiveMarks": 1.33,
       "negative_marks": 0.44,
       "negativeMarks": 0.44,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2020_gs1.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2020_gs1.json",
@@ -38393,8 +38682,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2021_csat.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2021_csat.json",
@@ -38428,8 +38717,8 @@
       "positiveMarks": 1.33,
       "negative_marks": 0.44,
       "negativeMarks": 0.44,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2021_gs1.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2021_gs1.json",
@@ -38463,8 +38752,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2022_csat.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2022_csat.json",
@@ -38498,8 +38787,8 @@
       "positiveMarks": 1.33,
       "negative_marks": 0.44,
       "negativeMarks": 0.44,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2022_gs1.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2022_gs1.json",
@@ -38533,8 +38822,8 @@
       "positiveMarks": 2.0,
       "negative_marks": 0.66,
       "negativeMarks": 0.66,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2023_csat.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2023_csat.json",
@@ -38568,8 +38857,8 @@
       "positiveMarks": 1.33,
       "negative_marks": 0.44,
       "negativeMarks": 0.44,
-      "is_free": true,
-      "isFree": true,
+      "is_free": false,
+      "isFree": false,
       "version": 49,
       "path": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2023_gs1.json",
       "filePath": "tests/state_psc/uppcs_pre/pyq/uppcs_pre_pyq_2023_gs1.json",
@@ -39314,14 +39603,14 @@
     }
   ],
   "schemaVersion": 37,
-  "updatedAt": "2026-12-07T10:23:14Z",
-  "lastUpdated": "2026-12-07T10:23:14Z",
-  "version": 52,
+  "updatedAt": "2026-12-10T18:13:46Z",
+  "lastUpdated": "2026-12-10T18:13:46Z",
+  "version": 53,
   "totalCategories": 30,
   "totalTests": 1243,
   "totalQuestions": 105213,
   "total_tests": 1243,
-  "updated_at": "2026-12-07T10:23:14Z",
+  "updated_at": "2026-12-10T18:13:46Z",
   "bundles": [
     {
       "bundle_id": "bundle_tgt_pgt_sst",
@@ -39385,6 +39674,6 @@
       "is_active": true
     }
   ],
-  "manifestVersion": 52,
+  "manifestVersion": 53,
   "total_questions": 105213
 }
